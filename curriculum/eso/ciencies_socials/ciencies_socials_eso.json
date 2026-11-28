@@ -6,41 +6,20 @@
     "codi_area": "CSGH",
     "decret": "175/2022",
     "data_decret": "2022-09-27",
-    "font": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/Ciencies-Socials.pdf",
-    "nota_estructura": "Les CE s'apliquen a tota l'etapa ESO. Els criteris s'organitzen per agrupament: '1r_3r' (1r, 2n i 3r ESO) i '4t'. Els sabers bàsics també estan diferenciats per agrupament.",
-    "nota_acces": "PDF no accessible via WebFetch. Contingut basat en el coneixement del Decret 175/2022 i el currículum oficial de Ciències Socials, Geografia i Història ESO.",
+    "font": "PDF oficial XTEC: Ciencies-Socials.-Geografia-i-Historia.pdf",
+    "font_url": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/Ciencies-Socials.-Geografia-i-Historia.pdf",
+    "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
+    "metode_extraccio": "PyMuPDF (curriculum/tools/materia_eso_pdf.py): criteris per columnes, sabers línia a línia — 0 IA generativa",
     "versio_schema": "1.2",
+    "data_generacio": "2026-11-28",
     "descripcio": "Les Ciències Socials a l'ESO integren la geografia, la història i altres disciplines socials per oferir a l'alumnat eines per comprendre el món en les seves dimensions espacials, temporals i socials. La matèria desenvolupa el pensament crític i la consciència ciutadana, i prepara per a la participació activa en la societat democràtica. Connecta amb la Geografia i la Història de Batxillerat i amb la formació per a la ciutadania global.\n\nEls constructes disciplinaris fonamentals inclouen el temps històric (cronologia, periodització, causalitat, canvi i continuïtat), l'espai geogràfic (paisatge, territori, escala, mapa, SIG), les fonts primàries i secundàries, i les grans estructures d'anàlisi social (economia, política, cultura, gènere). La història connecta els mons antic, medieval, modern i contemporani; la geografia treballa els sistemes naturals, la població, la urbanització i els desequilibris globals.\n\nL'enfocament pedagògic prioritza l'anàlisi de fonts, l'estudi de casos i el debat argumentat sobre problemes socials rellevants (migracions, canvi climàtic, desigualtats). El comentari de mapes, gràfics, documents i imatges, i l'elaboració de línies del temps i produccions cartogràfiques, són pràctiques habituals. Es promou l'aprenentatge per indagació i el pensament crític davant de narratives diverses i conflictives del passat i del present.",
-    "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py), del PDF oficial; competències i sabers: NO extrets del PDF oficial, pendents de refer"
+    "nota_descripcio": "Text editorial del corpus, anterior a l'extracció del PDF oficial i no revisat contra aquest. No és text del Decret."
   },
-  "competencies_clau": [
-    "CC",
-    "CCL",
-    "CP",
-    "STEM",
-    "CD",
-    "CPSAA",
-    "CE",
-    "CCEC"
-  ],
-  "blocs_sabers": [
-    "cultura_democratica_ciutadania",
-    "pensament_historic_geografic",
-    "civilitzacions_i_cultures",
-    "espai_geografic_medi",
-    "economia_i_societat",
-    "art_i_patrimoni"
-  ],
   "competencies_especifiques": [
     {
+      "id": "eso.csgh.ce1",
       "codi": "CE1",
-      "bloc_competencial": "consciencia_democratica",
-      "text": "Comprendre el funcionament dels sistemes democràtics, els valors de la ciutadania global i els drets humans, per participar activament i de manera crítica en la vida social i política.",
-      "competencies_clau": [
-        "CC",
-        "CCL",
-        "CPSAA"
-      ],
+      "text": "Cercar i tractar informació que permeti interpretar el present i el passat, aplicant els procediments de la recerca històrica i geogràfica a partir de l’anàlisi crítica de dades procedents de fonts analògiques i digitals, per transformar-ho en coneixement i comunicar-ho a través de diferents formats.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -94,19 +73,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce1"
+      }
     },
     {
+      "id": "eso.csgh.ce2",
       "codi": "CE2",
-      "bloc_competencial": "pensament_historic",
-      "text": "Aplicar el pensament històric, analitzant processos i esdeveniments del passat amb perspectiva temporal i causalitat múltiple, per comprendre el present i construir una consciència històrica crítica.",
-      "competencies_clau": [
-        "CC",
-        "CCL",
-        "CD",
-        "CCEC"
-      ],
+      "text": "Indagar i argumentar a partir de problemes socials rellevants, locals i globals, per desenvolupar un pensament crític i respectuós amb les diferències, que contribueixi a la construcció de la identitat individual i col·lectiva i a la consecució d’un present i un futur més just i inclusiu.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -166,19 +138,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce2"
+      }
     },
     {
+      "id": "eso.csgh.ce3",
       "codi": "CE3",
-      "bloc_competencial": "pensament_geographic",
-      "text": "Aplicar el pensament geogràfic per analitzar i interpretar l'espai geogràfic, les relacions entre el medi natural i les societats humanes, i els reptes territorials del món actual.",
-      "competencies_clau": [
-        "STEM",
-        "CC",
-        "CD",
-        "CPSAA"
-      ],
+      "text": "Interpretar els canvis i les continuïtats dels processos històrics, mitjançant la realització de projectes d’investigació i l’ús de fonts primàries i secundàries, per interpretar els problemes del món actual i fer propostes a favor de la pau, el benestar i el desenvolupament sostenible.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -232,19 +197,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce3"
+      }
     },
     {
+      "id": "eso.csgh.ce4",
       "codi": "CE4",
-      "bloc_competencial": "cultura_patrimoni",
-      "text": "Reconèixer i valorar la diversitat de civilitzacions, cultures i patrimonis al llarg de la història, analitzant-ne les aportacions a la humanitat, per construir una identitat respectuosa amb la pluralitat cultural.",
-      "competencies_clau": [
-        "CCEC",
-        "CC",
-        "CCL",
-        "CD"
-      ],
+      "text": "Descobrir i analitzar els elements i dinàmiques que configuren el territori, mitjançant l’estudi de casos i problemàtiques geogràfiques, per valorar els diferents paisatges i proposar alternatives de gestió territorial, amb criteris de sostenibilitat i justícia social.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -286,19 +244,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce4"
+      }
     },
     {
+      "id": "eso.csgh.ce5",
       "codi": "CE5",
-      "bloc_competencial": "economia_social",
-      "text": "Comprendre el funcionament dels sistemes econòmics i les relacions socials, analitzant les desigualtats i els mecanismes de canvi social, per participar com a ciutadans crítics i responsables.",
-      "competencies_clau": [
-        "CC",
-        "CE",
-        "CPSAA",
-        "CCL"
-      ],
+      "text": "Analitzar de forma crítica els mecanismes que han regulat la vida de les societats al llarg de la història fins a l’actualitat i la construcció dels sistemes democràtics per participar de manera respectuosa i compromesa en activitats comunitàries que promoguin la convivència, la cohesió social i l’equitat.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -352,19 +303,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce5"
+      }
     },
     {
+      "id": "eso.csgh.ce6",
       "codi": "CE6",
-      "bloc_competencial": "informacio_comunicacio_critica",
-      "text": "Cercar, seleccionar, interpretar i comunicar informació de fonts diverses sobre temes socials, geogràfics i històrics, aplicant el pensament crític per evitar la desinformació i elaborar coneixement fonamentat.",
-      "competencies_clau": [
-        "CCL",
-        "CD",
-        "CC",
-        "CPSAA"
-      ],
+      "text": "Interpretar els processos que han conformat les societats actuals en la seva diversitat i riquesa a partir de l’anàlisi de perspectives i mirades diverses per formar-se un criteri propi fonamentat i comprometre’s en la defensa dels drets humans, la llibertat i la igualtat davant les situacions d’injustícia i discriminació.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -418,19 +362,12 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce6"
+      }
     },
     {
+      "id": "eso.csgh.ce7",
       "codi": "CE7",
-      "bloc_competencial": "identitat_convivencia",
-      "text": "Construir una identitat personal i col·lectiva fonamentada en el coneixement de la pròpia cultura i dels altres pobles, per viure en societats diverses i promoure la convivència intercultural.",
-      "competencies_clau": [
-        "CC",
-        "CPSAA",
-        "CCL",
-        "CCEC"
-      ],
+      "text": "Identificar els fonaments que sostenen les identitats personals i col·lectives des d’una perspectiva intercultural, respectant els sentiments de pertinença, i valorar les diverses manifestacions culturals i artístiques i el patrimoni material i immaterial per contribuir a la cohesió social i als valors que emanen d’una ciutadania europea responsable i solidària.",
       "criteris_avaluacio": {
         "ESO_2N": [
           {
@@ -490,1036 +427,1701 @@
             "clau_origen": "ESO34"
           }
         ]
-      },
-      "id": "eso.csgh.ce7"
+      }
+    },
+    {
+      "id": "eso.csgh.ce8",
+      "codi": "CE8",
+      "text": "Analitzar les formes de vida i els fets i fenòmens socials, passats i presents, des de la perspectiva de gènere, i comprometre’s en la igualtat d’oportunitats, la participació efectiva i la responsabilitat compartida de totes les persones en la societat i l’entorn, superar estereotips i rebutjar qualsevol forma de discriminació i violència.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.csgh.c12.ca8.1",
+            "codi": "CA8.1",
+            "text": "Relacionar alguns canvis en els hàbits de vida tradicional i el treball domèstic i contrastar-los amb l’actualitat, identificant les pràctiques compatibles amb la salut, la sostenibilitat, la dignitat i el respecte, i assumir responsabilitats i compromisos en l’àmbit familiar, l’entorn escolar i la comunitat.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca8.2",
+            "codi": "CA8.2",
+            "text": "Identificar els reptes en relació amb la corresponsabilitat en el treball reproductiu i comunitari entre homes i dones, remarcant-ne la importància per al funcionament de les societats.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca8.3",
+            "codi": "CA8.3",
+            "text": "Identificar les limitacions socials i culturals que han impedit que les persones puguin desenvolupar aspiracions al llarg de diferents generacions i reconèixer la riquesa que aporten els vincles intergeneracionals.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca8.4",
+            "codi": "CA8.4",
+            "text": "Prendre consciència de les causes que han relegat les dones a un rol secundari al llarg de la història i emprendre accions per valorar, dignificar i visibilitzar determinades aportacions com a font de riquesa per a tothom.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca8.5",
+            "codi": "CA8.5",
+            "text": "Identificar i rebutjar les violències i les actituds irracionals i discriminatòries envers persones i col·lectius, amb una atenció especial a la diversitat d’identitats i expressions de gènere i diversitat afectivosexual.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.csgh.c34.ca8.1",
+            "codi": "CA8.1",
+            "text": "Reconèixer els diferents moviments, causes i lideratges que han lluitat i treballen per a l’eliminació de la desigualtat i la discriminació per raó de gènere i d’opció afectivosexual en l’àmbit local i les seves connexions internacionals.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.csgh.c34.ca8.2",
+            "codi": "CA8.2",
+            "text": "Reconèixer les aportacions dels valors, habilitats i actituds que fomenten la convivència i els sentiments de comunitat exercides per les dones en diferents àmbits socials, econòmics i polítics.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.csgh.c34.ca8.3",
+            "codi": "CA8.3",
+            "text": "Justificar el principi d’igualtat entre homes i dones en l’àmbit laboral, analitzant críticament la desigualtat en la distribució, gestió i retribució del treball i els reptes en la conciliació familiar i la redistribució dels treballs de cures.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.csgh.c34.ca8.4",
+            "codi": "CA8.4",
+            "text": "Adoptar un paper actiu i compromès amb l’entorn, a partir de l’anàlisi crítica de la realitat econòmica i social, i els reptes pendents perquè les persones puguin desenvolupar les seves aspiracions, superant estereotips i prejudicis, de manera respectuosa amb la dignitat humana.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.csgh.ce9",
+      "codi": "CE9",
+      "text": "Valorar críticament les dinàmiques d’interdependència entre diferents factors dins un món globalitzat i les desigualtats i conflictes que es generen, i relacionar les problemàtiques locals i globals per proposar alternatives basades en la cultura de la pau i adquirir compromisos que permetin la consecució d’un món més solidari i sostenible.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.csgh.c12.ca9.1",
+            "codi": "CA9.1",
+            "text": "Analitzar aspectes del funcionament de l’economia en el món, destacant la interdependència entre països, i el seu impacte en la realitat econòmica de l’entorn proper, i les desigualtats que generen, posant èmfasi en els col·lectius més vulnerables.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca9.2",
+            "codi": "CA9.2",
+            "text": "Interpretar el paper dels moviments de població a escala global i local i conèixer les situacions que impulsen les persones a migrar per causes econòmiques o a desplaçar-se per buscar refugi.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca9.3",
+            "codi": "CA9.3",
+            "text": "Analitzar i entendre l’evolució dels factors que generen conflictes violents, i les estratègies econòmiques, polítiques i socials per prevenir-los.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.csgh.c12.ca9.4",
+            "codi": "CA9.4",
+            "text": "Reconèixer les contribucions històriques i actuals a la solució pacífica dels conflictes, la negociació i la transformació social, política, econòmica i cultural en entorns inclusius.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.csgh.c34.ca9.1",
+            "codi": "CA9.1",
+            "text": "Reconèixer els compromisos internacionals a favor de la pau, la seguretat de la mobilitat humana i la cooperació que es desenvolupen des de les institucions i des d’altres entitats no governamentals i de la societat civil.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.csgh.c34.ca9.2",
+            "codi": "CA9.2",
+            "text": "Interpretar la interdependència entre el passat i el present i reflexionar sobre la capacitat de decisió personal i col·lectiva com a subjectes històrics, adquirint compromisos per actuar en la millora de l’entorn proper.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.csgh.c34.ca9.3",
+            "codi": "CA9.3",
+            "text": "Aplicar estratègies basades en la cultura de la pau, la seguretat humana i la resiliència en la resolució dels conflictes que puguin sorgir en l’entorn escolar i comunitari.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
     }
   ],
-  "sabers_basics": {
-    "1r_3r": {
-      "cultura_democratica_ciutadania": {
-        "descripcio": "Coneixement i pràctica dels valors democràtics, els drets humans i les formes de participació ciutadana en els àmbits local, nacional i global.",
-        "subapartats": {
-          "democracia_i_drets": [
-            "La democràcia: origen, principis i valors fonamentals. Diferències entre règims democràtics i autoritaris.",
-            "Els drets humans: Declaració Universal (1948), generacions de drets. Mecanismes de protecció internacionals.",
-            "La Constitució espanyola (1978): estructura, drets i deures fonamentals. L'Estatut d'Autonomia de Catalunya.",
-            "Igualtat de gènere: drets de les dones al llarg de la història. Feminisme i lluites per la igualtat. Violència de gènere i mecanismes de protecció."
-          ],
-          "institucions_i_participacio": [
-            "Organització política d'Espanya: estat, comunitats autònomes i municipis. Les institucions catalanes (Parlament, Govern, Síndic de Greuges).",
-            "La Unió Europea: orígens, institucions principals i polítiques comunes. Catalunya i Europa.",
-            "Organitzacions internacionals: ONU i els seus organismes especialitzats. El paper de Catalunya i Espanya al món.",
-            "Formes de participació ciutadana: eleccions, referèndums, associacionisme, voluntariat, moviments socials."
-          ]
-        }
-      },
-      "pensament_historic_1r3r": {
-        "descripcio": "Coneixement dels grans processos i civilitzacions de la Història Antiga, Medieval i Moderna, amb especial atenció a Catalunya, Espanya i Europa.",
-        "subapartats": {
-          "prehistoria_i_antiguitat": [
-            "La Prehistòria: periodització, evolució humana i principals avenços (agricultura, metal·lúrgia, escriptura). Els grups humans a la Prehistòria.",
-            "Les primeres civilitzacions: Mesopotàmia (sumeris, babilonis, assiris) i Egipte. Organització política, social, econòmica i cultural.",
-            "Grècia antiga: polis, democràcia atenesa, cultura i filosofia grega. La conquesta macedònica i l'hel·lenisme.",
-            "Roma: de la República a l'Imperi. Organització política, dret romà, romanització de la Península Ibèrica. Herència de Roma.",
-            "El món hispànic antic: ibers, celtes, fenicis, grecs i cartaginesos a la Península. La romanització."
-          ],
-          "edat_mitjana": [
-            "La fi de l'Imperi Romà i els regnes germànics. L'Islam: origen, expansió i Al-Àndalus.",
-            "L'Europa feudal: sistema feudal, l'Església medieval, les croades, les universitats i la cultura medieval.",
-            "La Corona d'Aragó i la Corona de Castella: formació, expansió territorial, institucions i cultura.",
-            "Catalunya medieval: el Casal de Barcelona, les Corts catalanes, la cultura i la llengua catalanes. El dret català.",
-            "La crisi del segle XIV: la Pesta Negra i les seves conseqüències econòmiques, socials i demogràfiques."
-          ],
-          "edat_moderna": [
-            "El Renaixement: orígens, característiques, principals figures i obres. L'humanisme i la seva influència.",
-            "Els grans descobriments geogràfics: causes, expedicions principals i conseqüències per a Europa i els pobles conquistats.",
-            "La Monarquia Hispànica: els Reis Catòlics, Carles I i Felip II. L'Imperi colonial espanyol. Catalunya en la Monarquia Hispànica.",
-            "La Reforma i la Contrarreforma religiosa: causes, principals figures i conseqüències polítiques i culturals.",
-            "La Catalunya del segle XVII: la Guerra dels Segadors, el Tractat dels Pirineus i les seves conseqüències."
-          ]
-        }
-      },
-      "espai_geografic_1r3r": {
-        "descripcio": "Estudi de les característiques físiques i humanes del territori, amb especial atenció a Catalunya, Espanya i Europa, i les seves relacions amb el medi natural.",
-        "subapartats": {
-          "representacio_espai": [
-            "La representació de la Terra: mapes, globus, projeccions cartogràfiques. Escala, orientació i coordenades geogràfiques.",
-            "Tipus de mapes: físics, polítics, temàtics, climàtics. Lectura i interpretació de mapes.",
-            "Tecnologies d'informació geogràfica: SIG, Google Maps, imatges de satèl·lit, geoposicionament (GPS)."
-          ],
-          "medi_fisic": [
-            "El relleu terrestre: continents, oceans, principals formes de relleu (muntanyes, planes, serres, valls, deltes). El relleu de Catalunya, Espanya i Europa.",
-            "Clima: elements i factors climàtics. Principals climes del món i d'Europa. El clima mediterrani i les seves característiques.",
-            "Rius i hidrografia: conques hidrogràfiques de la Península Ibèrica i Catalunya. Rius principals d'Europa.",
-            "Vegetació i sòls: biomes principals. La vegetació mediterrània i els problemes d'erosió i desertificació."
-          ],
-          "poblacio_i_societat": [
-            "La població mundial: distribució, creixement, estructura (piràmides de població) i moviments migratoris.",
-            "La població de Catalunya i Espanya: evolució, estructura, densitat i distribució. L'envelliment demogràfic.",
-            "Els moviments migratoris actuals: causes, tipologia i conseqüències per als països d'origen i destí.",
-            "Urbanisme: el procés d'urbanització. Morfologia i funcions de les ciutats. Les àrees metropolitanes. Barcelona i el sistema urbà català."
-          ],
-          "activitats_economiques": [
-            "Sectors econòmics: primari, secundari i terciari. Localització i característiques a Catalunya i Espanya.",
-            "L'agricultura i la ramaderia: tipus, transformació i reptes de la globalització alimentària.",
-            "La indústria: factors de localització, principals sectors industrials a Catalunya i Espanya. Reconversió industrial.",
-            "El comerç i el turisme: comerç interior i exterior, balança comercial. El turisme com a activitat econòmica i el seu impacte territorial.",
-            "Medi ambient i economia: impacte de les activitats econòmiques. Desenvolupament sostenible i economia verda."
-          ]
-        }
-      },
-      "art_i_patrimoni_1r3r": {
-        "descripcio": "Reconeixement i valoració de les principals manifestacions artístiques i del patrimoni cultural al llarg de la història, amb especial atenció a Catalunya.",
-        "subapartats": {
-          "art_historie": [
-            "Art de les primeres civilitzacions: arquitectura, escultura i pintura a Mesopotàmia i Egipte.",
-            "Art grec i romà: ordres arquitectònics, escultura i mosaics. Monuments clau a Catalunya (Empúries, Tarragona).",
-            "Art medieval: art romànic i gòtic a Catalunya. Principals monuments i obres d'art.",
-            "Art renaixentista: característiques, principals artistes (Leonardo, Miquel Àngel, Rafael) i obres mestres.",
-            "El patrimoni cultural català: monuments UNESCO, museus, tradicions i elements de cultura popular."
-          ]
-        }
-      }
+  "blocs_sabers": [
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "introduccio": null
     },
-    "4t": {
-      "historia_contemporania": {
-        "descripcio": "Estudi dels grans processos i transformacions del món contemporani (segles XVIII-XXI), amb especial atenció a Catalunya, Espanya i les relacions internacionals.",
-        "subapartats": {
-          "revolucions_i_liberalisme": [
-            "La Il·lustració: pensadors principals, ideals i influència en les revolucions posteriors.",
-            "Les revolucions liberals: la Revolució Francesa (1789), causes, etapes, conseqüències i llegat. La independència dels EUA.",
-            "Les revolucions liberals a Espanya i Catalunya al segle XIX: Constitucions, carlisme, federalisme i catalanisme polític.",
-            "La Revolució Industrial: causes, fases, impacte social i econòmic. La qüestió obrera i el moviment sindical.",
-            "La industrialització a Catalunya: el Vapor, el tèxtil, l'anarquisme i el socialisme. El catalanisme econòmic i cultural."
-          ],
-          "imperialisme_guerres_mundials": [
-            "L'imperialisme i el colonialisme: causes, àrees colonitzades, conseqüències per als pobles colonitzats. La Conferència de Berlín (1884-85).",
-            "La Primera Guerra Mundial (1914-1918): causes, bàndols, batalles principals, conseqüències i els tractats de pau. La pau impossible.",
-            "La Revolució Russa (1917): causes, etapes i creació de l'URSS. L'estalinisme.",
-            "El període d'entreguerres: la crisi del 29, l'ascens dels feixismes (Itàlia i Alemanya), la Segona República espanyola i la Guerra Civil.",
-            "La Segona Guerra Mundial (1939-1945): causes, fases, principals batalles. L'Holocaust i el genocidi. Les conseqüències de la guerra."
-          ],
-          "mon_contemporani": [
-            "La Guerra Freda: bloc occidental i bloc soviètic. Crises principals (Berlín, Corea, Cuba, Vietnam). La descolonització.",
-            "La Transició espanyola (1975-1982): de la dictadura a la democràcia. La Constitució del 1978 i l'Estatut de Catalunya.",
-            "El final de la Guerra Freda: caiguda del Mur de Berlín (1989), dissolució de l'URSS i conseqüències.",
-            "El món del segle XXI: globalització, noves tecnologies, terrorisme internacional, crisi de 2008, pandèmia de la COVID-19.",
-            "Els reptes del món actual: canvi climàtic, desigualtats globals, migracions, crisi democràtica, intel·ligència artificial."
-          ]
-        }
-      },
-      "geografia_mundial": {
-        "descripcio": "Anàlisi de les grans regions i desequilibris del món actual, les dinàmiques demogràfiques, els sistemes econòmics globals i els reptes mediambientals.",
-        "subapartats": {
-          "desequilibris_mundials": [
-            "La divisió entre el Nord Global i el Sud Global: indicadors de desenvolupament (IDH, PIB, esperança de vida). Causes i conseqüències.",
-            "Les grans regions mundials: Àfrica, Àsia, Amèrica i Oceania. Característiques físiques, demogràfiques i econòmiques.",
-            "Les migracions internacionals actuals: causes, rutes principals, problemàtiques humanitàries. Refugiats i desplaçats.",
-            "La cooperació al desenvolupament: organismes i projectes. La crítica a l'ajuda internacional i les noves formes de cooperació."
-          ],
-          "economia_global": [
-            "La globalització econòmica: actors, fluxos comercials i financers, cadenes de subministrament globals.",
-            "Les empreses multinacionals: poder i impacte en les economies locals. El comerç just i el consum responsable.",
-            "Els recursos naturals al món: energia (fòssils i renovables), aigua, minerals. La geopolítica dels recursos.",
-            "Els models de desenvolupament econòmic: capitalisme, economia social de mercat, economies emergents (BRICS).",
-            "L'economia circular i el desenvolupament sostenible: Agenda 2030 i els Objectius de Desenvolupament Sostenible (ODS)."
-          ],
-          "reptes_ambientals_globals": [
-            "El canvi climàtic: causes (emissió de gasos d'efecte hivernacle), evidències científiques, conseqüències territorials i socials. Acords internacionals (París 2015).",
-            "La pèrdua de biodiversitat: sis extinció massiva, causes i conseqüències. Àrees protegides i accions globals.",
-            "La crisi de l'aigua: distribució desigual, sobreexplotació d'aqüífers, contaminació. Conflictes i solucions.",
-            "La gestió de residus i l'economia circular: producció de residus, reciclatge, reducció. Contaminació dels oceans (plàstics)."
-          ]
-        }
-      },
-      "cultura_societat_contemporania": {
-        "descripcio": "Anàlisi de les transformacions culturals, socials i identitàries del món contemporani, incloent els moviments socials, els drets humans i els reptes de la diversitat.",
-        "subapartats": {
-          "moviments_socials": [
-            "El feminisme: onades feministes, principals reivindicacions, avenços legals i reptes actuals. Perspectiva de gènere en la Història.",
-            "Els moviments per la descolonització i els drets civils: Gandhi, Luther King, Mandela. L'anticolonialisme i la lluita per la igualtat.",
-            "Els moviments ecologistes i per la pau: orígens, reivindicacions i impacte polític.",
-            "Els moviments LGTBI+: historia, drets reconeguts i reptes actuals a escala global."
-          ],
-          "cultura_i_identitat_global": [
-            "La cultura de masses i la indústria cultural: cinema, música, esport. Globalització cultural i homogeneïtzació.",
-            "Internet i les xarxes socials: impacte en la cultura, la política i la societat. Desinformació i fake news. Privacitat i seguretat digital.",
-            "Les identitats nacionals i culturals en el món globalitzat: tensió entre globalització i diversitat cultural. El cas català en el context europeu.",
-            "Religions al món actual: principals religions i la seva distribució geogràfica. Secularització i fonamentalismes. Llibertat de consciència i respecte mutu."
-          ],
-          "art_contemporani_patrimoni": [
-            "L'art dels segles XIX i XX: realisme, impressionisme, avantguardes (cubisme, surrealisme, abstracció). La fotografia i el cinema com a arts.",
-            "L'arquitectura contemporània: funcionalisme, arquitectura del segle XX. El Modernisme català i els seus representants (Gaudí, Domènech i Montaner).",
-            "El patrimoni mundial de la UNESCO: criteris de selecció, exemples catalans i espanyols. Reptes de conservació en el context del turisme massiu.",
-            "La cultura popular catalana: festes, tradicions, llengua i identitat. El paper de la cultura en la construcció de la identitat nacional."
-          ]
-        }
-      }
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "introduccio": null
     }
-  },
+  ],
+  "sabers": [
+    {
+      "cicle": "general",
+      "contingut": "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos on es pot desenvolupar el seu aprenentatge competencial. Els i les docents poden incorporar contextos alternatius si ho consideren pertinent. Per facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria, o de les diferents matèries coordinades en un àmbit, a partir de situacions. Les situacions permeten programar el curs de qualsevol nivell, matèria o àmbit a partir d’una col·lecció o seqüència de reptes, contextos, circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds amb les capacitats que sustenten l’enfocament competencial dels aprenentatges. Això modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions. Primer i segon A. Reptes del món actual ● Objectius de desenvolupament sostenible. - Debat sobre els dilemes del món actual, punt de partida per al pensament crític i el desenvolupament de judicis propis. - Valoració de les accions, tant individuals com col·lectives, que permeten avançar en la implantació de l’Agenda 2030. ● Ubicació espacial. - Representació de l’espai, orientació i escales. - Utilització de recursos digitals i tecnologies de la informació geogràfica (TIG) en l’elaboració i interpretació de mapes, esquemes, imatges i gràfics de diferent tipologia. ● Emergència climàtica. - Reconeixement dels elements i factors que condicionen el clima i el seu impacte sobre les activitats humanes. - Identificació, prevenció i resiliència de la població davant de les catàstrofes naturals i els efectes del canvi climàtic, tot incidint en els beneficis d’incloure els joves en la gestió dels desastres mediambientals. ● Biodiversitat, recursos naturals i desigualtat. - Identificació dels processos, dinàmiques i amenaces dels ecosistemes planetaris. Valoració de la riquesa i conservació del patrimoni natural. - Anàlisi de l’acció humana en l’alteració dels ecosistemes i descripció de casos que se’n deriven, especialment en entorns propers, cercant causes i conseqüències. - Diferenciació dels recursos renovables i no renovables, anàlisi de la seva distribució desigual i identificació d’algunes conseqüències i tensions que se’n deriven. ● Prevenció de riscos. - Identificació dels principals riscos d’origen natural com inundacions, incendis o epidèmies, i d’origen tecnològic, com el nuclear, el químic o la contaminació d’aigües. - Caracterització de les accions encaminades a prevenir aquests riscos. ● Tecnologies de la informació i societat del coneixement. - Maneig i utilització segura de dispositius, aplicacions informàtiques i plataformes digitals, valorant les seves aportacions a la geografia i la història. - Cerca, tractament de la informació i elaboració de coneixement. - Introducció als objectius i estratègies de les ciències socials i ús dels seus procediments, termes i conceptes en la formació de persones amb capacitat crítica. ● Desafiaments demogràfics al món actual. - Estudi de la composició i estructures demogràfiques a diferents escales. - Aplicació dels conceptes bàsics de demografia a la comprensió de dinàmiques demogràfiques actuals i els moviments migratoris, analitzant les seves causes i conseqüències. - Identificació dels factors que expliquen la desigual distribució de la població i anàlisi dels desafiaments, oportunitats i problemes actuals de viure al camp i a les ciutats. ● Concentració i distribució de la riquesa. - Representació i maneres de percebre la desigualtat. - Conscienciació i accions per a l’accés universal als béns bàsics i per a un repartiment just de la riquesa que permeti avançar cap a una societat més equitativa. - Reflexió sobre la qüestió del mínim vital. ● Igualtat de gènere. - Valoració i denúncia de situacions discriminatòries de les nenes i de les dones al món. - Qüestionament dels rols de gènere i la seva manifestació en tots els àmbits de la societat i la cultura, inclòs l’entorn escolar. B. Societats i territoris ● Mètodes de les ciències socials. - Recerca i metodologies per a la construcció del coneixement de les ciències socials. - Identificació i ús de les fonts històriques, arqueològiques i geogràfiques i la seva valoració com a patrimoni col·lectiu. - Participació en projectes conjuntament amb arxius, biblioteques i museus. ● Cronologia i temps històric. - Construcció i interpretació de línies del temps. - Aplicació de les variables històriques de canvi, continuïtat i simultaneïtat per a la comprensió de l’evolució de la humanitat com un procés no lineal. ● Origen de la humanitat. - Anàlisi multidisciplinària de l’origen de l’ésser humà i del sorgiment de les primeres formes d’organització social. - Estudi de les grans migracions humanes i el naixement de les primeres cultures. ● Primeres civilitzacions. - Interpretacions històriques del sorgiment de les civilitzacions i la influència dels condicionants geogràfics. - Reconeixement de les grans rutes comercials i les estratègies pel control dels recursos a l’antiguitat. ● Origen i evolució de l’organització social. - Valoració de les desigualtats socials i les disputes pel poder des de l’antiguitat i en diferents contextos històrics. - Anàlisi de formes d’organització política del món antic, medieval i modern: democràcies, repúbliques, imperis i regnes. - Interpretació de la seva evolució i comparació entre algunes formes d’organització política, incidint en els aspectes referits a la desigualtat entre els grups socials. ● Les arrels de la cultura occidental. - Identificació del llegat cultural del món clàssic, del judeocristià i de la civilització islàmica i valoració de les seves aportacions a Europa. - Anàlisi de les petjades d’aquest llegat en el patrimoni material i immaterial. ● Religió i organització social. - Anàlisi de les relacions entre religió i poder en el context del sorgiment de les grans religions politeistes i monoteistes, així com el paper de l’Església en la configuració de cultures i mentalitats. - Descripció de les persecucions i conflictes per motius religiosos i ideològics, i paral·lelismes amb fets o situacions de l’actualitat. ● Evolució dels sistemes econòmics i dels models d’organització social. - Valoració crítica de la distribució desigual dels recursos i del treball des de la prehistòria fins a l’edat moderna. - Comparació amb situacions i fets de l’actualitat. ● Territori i paisatge. - Anàlisi de l’evolució de la ciutat i el món rural al llarg de la història. - Valoració i conservació dels components ambientals, històrics, artístics i culturals del paisatge. ● Violència i conflictes armats. - Identificació de les causes i conseqüències d’alguns conflictes en diferents èpoques històriques. - Valoració de la necessitat de trobar solucions dialogades als problemes. ● L’ampliació del món conegut i les civilitzacions no europees. - Contextualització dels grans viatges, descobriments i sistemes d’intercanvi en l’edat moderna. - Reflexió sobre la geopolítica i les disputes per l’hegemonia, incidint en les seves conseqüències. - Valoració crítica de la visió eurocèntrica del món. ● Les persones invisibilitzades de la història. - Conscienciació sobre la marginació, segregació, control i submissió de les dones, els esclaus i altres col·lectius en la història de la humanitat. - Posada en valor del protagonisme individual i col·lectiu de les dones al llarg de la història. - Reconeixement de la resistència a l’opressió com a dret fonamental dels pobles. ● Evolució de les expressions artístiques i culturals. - Anàlisi i valoració de la diversitat i riquesa de les expressions artístiques i culturals a partir de fonts diverses i de l’observació directa i indirecta dels estils i obres. - Conscienciació sobre el respecte i conservació del patrimoni material i immaterial. ● Ciència, medicina i avenços tecnològics. - Reconeixement de la lluita contra epidèmies i pandèmies, i comparació amb fets i situacions de l’actualitat. - Contrast i anàlisi crítica de les supersticions i desinformacions davant les explicacions racionals i empíriques. ● El llegat històric. - Reflexió sobre la construcció d’identitats a partir de l’herència cultural i els processos històrics viscuts en una comunitat i territori. - Aplicació dels coneixements històrics a la comprensió i identificació d’alguns dels problemes de l’actualitat. C. Compromís cívic ● Dignitat humana i drets universals. - Reconeixement dels drets i deures individuals i col·lectius, identificant i rebutjant les situacions de desigualtat, injustícia i discriminació. - Comparació dels drets de l’infant actuals amb la situació dels infants i joves en altres èpoques històriques. ● Alteritat. - Respecte i acceptació de l’altre, incorporant visions i perspectives contraposades d’un relat o d’una interpretació. - Defensa de comportaments no discriminatoris i contraris a qualsevol actitud diferenciadora i segregadora. ● Igualtat de gènere. - Reconeixement i denúncia del masclisme en la història i l’actualitat. - Posicionament a favor de manifestacions i conductes no sexistes. ● Convivència cívica i cultura democràtica. - Identificació dels trets fonamentals de les societats democràtiques, valorant les consecucions de la democràcia com a sistema polític. - Participació en projectes comunitaris de l’entorn, mostrant empatia i accions de suport a col·lectius en situacions de pobresa, vulnerabilitat i exclusió social. - Interès davant els reptes i problemes d’actualitat a l’àmbit local i global, deixant-ne constància mitjançant produccions diverses. ● Consciència ambiental. - Implicació en la defensa de la biodiversitat i la protecció del medi ambient. - Recerca d’actuacions orientades a aconseguir una mobilitat sostenible. ● Conservació i defensa del patrimoni històric, artístic i cultural. - Compromís per la defensa i preservació del llegat artístic i cultural, distingint-ne la diversitat, així com de la memòria històrica en la seva pluralitat. ● Les xarxes socials. - Conscienciació sobre la seguretat i prevenció dels riscos i perills de l’ús de les tecnologies de la informació i de la comunicació. - Reflexió sobre les maneres de participar en les xarxes socials. ● Gestió de les emocions. - Identificació de les emocions pròpies i dels altres, i la seva importància en comportaments individuals i col·lectius. ● Ús del temps de lleure i hàbits de salut i de consum. - Caracterització i reflexió sobre diferents formes de vida i l’ús del temps de lleure en el passat i en el present, i reconeixement d’hàbits saludables. ● Ciutadania europea i cooperació internacional. - Consideració de diferents idees i actituds en el projecte de construcció d’una ciutadania europea i global inclusiva i solidària, des del diàleg i l’empatia. Tercer i quart A. Reptes del món actual ● Objectius de desenvolupament sostenible. - Identificació dels reptes de desenvolupament sostenible i de les accions que permeten avançar en l’Agenda 2030. - Reconeixement dels moviments, causes i lideratges en pro de l’emergència climàtica, la sostenibilitat i l’equitat en diferents moments i llocs del planeta i des de perspectives diverses. ● Consciència global i sostenibilitat. - Identificació de les característiques del sistema-món i de la interdependència entre països. - Relació entre factors naturals i antròpics a la Terra. - Adquisició d’estils de vida respectuosos amb els recursos, saludables i socialment compromesos. ● Tècniques i mètodes de recerca de les ciències socials. - Anàlisi de textos, interpretació i elaboració de mapes, esquemes i síntesis, representació de gràfics i interpretació d’imatges a través de mitjans digitals accessibles. - Aplicació de tècniques d’informació geogràfica i d’anàlisi espacial en la interpretació d’alguns fenòmens. - Ús de mitjans, gèneres i formats digitals diversos per crear continguts i comunicar resultats de recerques. ● Societat de la informació i cultura mediàtica. - Cerca, tractament de la informació, ús de dades en entorns digitals, interpretació de les fonts i avaluació de la fiabilitat. - Anàlisi i valoració dels arguments que sustenten els diferents posicionaments davant de fets i fenòmens. - Identificació de les notícies falses i enganyoses. - Ús de mitjans audiovisuals per crear produccions personals i col·lectives i comunicar recerques. ● Migracions i interculturalitat. - Reconeixement dels factors de diversitat social, etnicocultural i de gènere i la seva contribució a la cultura i a la societat. - Identificació de les característiques de les cultures originàries d’indrets sotmesos a la dominació i a l’aculturació. - Participació en activitats que promoguin actituds de respecte envers persones i col·lectius per mitjà del diàleg i d’una aproximació intercultural. ● Global i local. - Aplicació dels mètodes de recerca de les ciències socials en l’anàlisi problematitzada i multicausal de fenòmens de l’entorn i dels seus vincles amb fenòmens globals. - Establiment d’anàlisis comparades de l’espai natural, rural i urbà, la seva evolució i els reptes de futur. ● Economia i sostenibilitat. - Identificació de les estructures econòmiques al món actual, els canvis dels sectors productius i el funcionament del mercat. - Reconeixement dels límits del creixement econòmic i les desigualtats generades en l’àmbit global i local. - Caracterització de les energies renovables i de l’economia circular. - Proposta d’alternatives des d’una perspectiva ecosocial. ● Geopolítica, conflictes i cultura de la pau. - Identificació dels focus de conflicte en el món actual i les seves causes, així com de les conseqüències del comerç d’armes. - Valoració del diàleg i de la cooperació com a formes pacífiques de resolució de conflictes. - Col·laboració en la prevenció i resolució de conflictes des d’un enfocament restauratiu en entorns escolars i comunitaris. ● Desigualtats i justícia social. - Identificació de les desigualtats i injustícies en el context local i global. - Participació en projectes que promoguin el respecte i la solidaritat amb persones i col·lectius desfavorits de l’entorn i la cohesió social. ● Equitat de gènere i d’opcions afectivosexuals. - Reconeixement dels moviments, causes i lideratges en pro de l’equitat de gènere i d’opció afectivosexual. - Participació en debats i projectes per a l’eliminació de les desigualtats, discriminacions i violències. B. Societats i territoris ● Recerca en les ciències socials. - Aplicació de metodologies de recerca en l’anàlisi i interpretació de problemes socials rellevants, individualment i en equip. - Comunicació argumentada dels resultats obtinguts. - Ús específic del lèxic relatiu als àmbits històric, artístic i geogràfic. ● Fiabilitat de les fonts. - Ús de fonts històriques i geogràfiques per a la construcció del coneixement sobre el passat recent i fenòmens actuals. - Contrast i valoració crítica d’informacions diferents, incloses les dels mitjans de comunicació, sobre un mateix fet o fenomen, valorant solucions i alternatives als problemes. ● Consciència històrica. - Elaboració de judicis propis i argumentats davant de problemes d’actualitat contextualitzats històricament, i defensa i exposició crítica a través de presentacions i debats. - Establiment de relacions entre la cronologia històrica general i la història familiar, comunitària i local. ● Transformació i revolució. - Anàlisi de les permanències i canvis a l’època contemporània. - Interpretació de les transicions, revolucions i resistències a la Catalunya i l’Espanya contemporànies i els seus lligams internacionals. ● La construcció de les democràcies. - Establiment de relacions multicausals en la construcció de les democràcies modernes i els orígens dels totalitarismes en el segle XX: la lluita per la llibertat, la igualtat i els drets humans. - Interpretació dels processos d’evolució i d’involució i dels reptes pendents de l’actual democràcia. ● Sistemes econòmics i desigualtat. - Interpretació dels fonaments del sistema capitalista i la seva relació amb el colonialisme i l’imperialisme. - Anàlisi crítica de les noves formes de subordinació econòmica i cultural. - Identificació de les principals fites de les lluites socials i laborals contemporànies i els reptes pendents de l’estat del benestar. ● Població, territori i recursos. - Interpretació de les transformacions del territori per l’acció humana i la distribució desigual dels recursos i del treball. - Anàlisi dels cicles demogràfics mundials i locals i de les migracions al llarg de la història i en el món actual. ● Sostenibilitat i producció d’aliments. - Reconeixement dels factors implicats en el canvi climàtic, les seves conseqüències i de les mesures per revertir-lo a escala global i local. - Conceptualització de la sobirania alimentària, valorant el consum responsable i de proximitat. - Establiment de relacions entre l’equitat i el desenvolupament sostenible. ● Conflictes i violències al món actual. - Establiment de relacions causals en alguns conflictes i violències del segle XX i XXI i de les seves conseqüències en el present. - Caracterització dels genocidis i dels crims contra la humanitat. - Valoració de la cultura de la pau i de la mediació com a formes de gestió dels conflictes. ● Geopolítica i globalització. - Identificació dels fonaments geoestratègics des de la segona meitat del segle XX fins a l’actualitat: la política de blocs, els conflictes de la descolonització i el paper dels organismes internacionals. - Valoració de la interdependència dins el sistema-món. ● Catalunya i Espanya a l’època contemporània. - Contextualització de les principals transformacions polítiques, econòmiques, socials i culturals, incidint en la Segona República, la guerra, el franquisme i la transició democràtica. - Identificació de les lluites i moviments socials i d’emancipació nacional. ● Paisatge i territori. - Interpretació de les transformacions del territori i del paisatge a Catalunya i Espanya: causes de la despoblació i de la concentració urbana i conseqüències de la petjada humana. - Actitud proactiva en la preservació dels paisatges i reconeixement dels programes de protecció. - Identificació dels reptes en la gestió del territori a Catalunya. ● Perspectiva de gènere. - Identificació dels moviments, causes i lideratges que treballen per a l’equitat i la no- discriminació per raó de gènere i d’opció afectiva i sexual al llarg dels segles XX i XXI. - Reconeixement de les aportacions de les dones en diferents àmbits socials, culturals, artístics, econòmics i polítics. ● Cultura, arts i patrimoni. - Caracterització d’algunes manifestacions artístiques i culturals que conformen la diversitat del món actual. - Actitud proactiva i respectuosa per la conservació del patrimoni material i immaterial de l’entorn. - Coneixement dels espais i organismes que vetllen per la conservació i difusió dels elements del patrimoni natural i artisticocultural. ● Salut, ciència i tecnologia. - Descobriment de les grans fites en la transformació científica i tecnològica. - Establiment de relacions entre la ciència i la tecnologia, la dimensió ètica i social i la sostenibilitat. - Identificació dels reptes de la societat de la informació i de la seva relació amb els canvis culturals i socials. - Reconeixement del dret individual i col·lectiu a la salut i al benestar. ● La Unió Europea dins el món. - Caracterització dels principals fets del procés de constitució de la Unió Europea i de les seves institucions. - Identificació dels reptes de la Unió Europea dins el sistema-món. - Participació en projectes amb estudiants de països europeus. ● Normes i lleis per garantir els drets individuals i col·lectius. - Coneixement dels principals ordenaments jurídics d’àmbit autonòmic, estatal, europeu i internacional com a garants de drets i llibertats per a l’exercici de la ciutadania. ● La memòria democràtica. - Distinció i complementarietat entre la història i la memòria. - Preservació de les memòries plurals de persones i col·lectius de l’entorn proper. - Valoració de la funció de la memòria històrica en la construcció del futur. C. Compromís cívic local i global ● Dignitat humana i drets universals. - Identificació de les principals fites en la Declaració Universal dels Drets Humans i dels reptes pendents. - Debat dels problemes que afecten la dignitat de les persones, superant estereotips i prejudicis. ● Pluralitat i riquesa culturals. - Reconeixement del concepte plurinacional de l’estat i de la necessitat de preservació de les llengües i les cultures com a font de riquesa compartida. ● Cultura i inclusió. - Participació en mesures i accions a favor de la igualtat i de la plena inclusió. - Actitud oberta i receptiva davant de formes culturals diverses i, en especial, de col·lectius minoritzats. ● Equitat de gènere. - Reconeixement de les principals fites en la lluita per la igualtat real de dones i homes i dels marcs legislatius. - Identificació dels principals motius de discriminació per raó de sexe i d’orientació sexual a Catalunya i Espanya. - Posicionament de rebuig de la violència masclista, homòfoba i transfòbica. ● Responsabilitat ecosocial. - Assumpció de compromisos davant dels objectius del desenvolupament sostenible per mitjà d’accions que generin valor afegit. - Implicació en la defensa i la protecció del medi ambient i dels paisatges a través de la participació en projectes comunitaris i en la difusió de les accions. ● Ciutadania i compromís cívic. - Ús de la mediació i de la gestió pacífica dels conflictes en l’àmbit escolar i comunitari. - Col·laboració en projectes de l’entorn proper que lluitin per l’equitat i la no discriminació. - Reconeixement del caràcter inacabat de la lluita pels drets humans i la democràcia. ● El patrimoni cultural i artístic. - Participació en accions de posada en valor i difusió del patrimoni local amb actitud col·laborativa i emprenedora. ● Ciutadania ètica digital. - Reflexió crítica sobre les oportunitats i els reptes de la societat de la informació i de les xarxes socials. - Ús responsable, col·laboratiu i ètic de les plataformes virtuals. - Actitud oberta a l’aprenentatge permanent al llarg de la vida. ● Les cures i la comunitat. - Assumpció de responsabilitats individuals i col·lectives per contribuir a la cura i al benestar dels membres de la comunitat escolar i de l’entorn. - Participació en activitats intergeneracionals i de voluntariat. ● Benestar i sensibilitat. - Expressió de les emocions a partir d’un concepte assertiu sobre la pròpia imatge i de la sensibilitat i el respecte per la diversitat. - Superació dels estereotips i els prejudicis i actitud oberta per incorporar les experiències i sabers dels altres. - Consolidació d’hàbits de salut física i mental, individuals i col·lectius."
+    }
+  ],
   "sabers_items": [
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "democracia_i_drets",
-      "text": "La democràcia: origen, principis i valors fonamentals. Diferències entre règims democràtics i autoritaris",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.01"
+      "id": "eso.csgh.c12.s.b01.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Objectius de desenvolupament sostenible",
+      "text": "Debat sobre els dilemes del món actual, punt de partida per al pensament crític i el desenvolupament de judicis propis",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "democracia_i_drets",
-      "text": "Els drets humans: Declaració Universal (1948), generacions de drets. Mecanismes de protecció internacionals",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.02"
+      "id": "eso.csgh.c12.s.b01.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Objectius de desenvolupament sostenible",
+      "text": "Valoració de les accions, tant individuals com col·lectives, que permeten avançar en la implantació de l’Agenda 2030",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "democracia_i_drets",
-      "text": "La Constitució espanyola (1978): estructura, drets i deures fonamentals. L'Estatut d'Autonomia de Catalunya",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.03"
+      "id": "eso.csgh.c12.s.b01.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Ubicació espacial",
+      "text": "Representació de l’espai, orientació i escales",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "democracia_i_drets",
-      "text": "Igualtat de gènere: drets de les dones al llarg de la història. Feminisme i lluites per la igualtat. Violència de gènere i mecanismes de protecció",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.04"
+      "id": "eso.csgh.c12.s.b01.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Ubicació espacial",
+      "text": "Utilització de recursos digitals i tecnologies de la informació geogràfica (TIG) en l’elaboració i interpretació de mapes, esquemes, imatges i gràfics de diferent tipologia",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "institucions_i_participacio",
-      "text": "Organització política d'Espanya: estat, comunitats autònomes i municipis. Les institucions catalanes (Parlament, Govern, Síndic de Greuges)",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.05"
+      "id": "eso.csgh.c12.s.b01.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Emergència climàtica",
+      "text": "Reconeixement dels elements i factors que condicionen el clima i el seu impacte sobre les activitats humanes",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "institucions_i_participacio",
-      "text": "La Unió Europea: orígens, institucions principals i polítiques comunes. Catalunya i Europa",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.06"
+      "id": "eso.csgh.c12.s.b01.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Emergència climàtica",
+      "text": "Identificació, prevenció i resiliència de la població davant de les catàstrofes naturals i els efectes del canvi climàtic, tot incidint en els beneficis d’incloure els joves en la gestió dels desastres mediambientals",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "institucions_i_participacio",
-      "text": "Organitzacions internacionals: ONU i els seus organismes especialitzats. El paper de Catalunya i Espanya al món",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.07"
+      "id": "eso.csgh.c12.s.b01.07",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Biodiversitat, recursos naturals i desigualtat",
+      "text": "Identificació dels processos, dinàmiques i amenaces dels ecosistemes planetaris. Valoració de la riquesa i conservació del patrimoni natural",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "cultura_democratica_ciutadania",
-      "subapartat": "institucions_i_participacio",
-      "text": "Formes de participació ciutadana: eleccions, referèndums, associacionisme, voluntariat, moviments socials",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b01.08"
+      "id": "eso.csgh.c12.s.b01.08",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Biodiversitat, recursos naturals i desigualtat",
+      "text": "Anàlisi de l’acció humana en l’alteració dels ecosistemes i descripció de casos que se’n deriven, especialment en entorns propers, cercant causes i conseqüències",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "prehistoria_i_antiguitat",
-      "text": "La Prehistòria: periodització, evolució humana i principals avenços (agricultura, metal·lúrgia, escriptura). Els grups humans a la Prehistòria",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.01"
+      "id": "eso.csgh.c12.s.b01.09",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Biodiversitat, recursos naturals i desigualtat",
+      "text": "Diferenciació dels recursos renovables i no renovables, anàlisi de la seva distribució desigual i identificació d’algunes conseqüències i tensions que se’n deriven",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "prehistoria_i_antiguitat",
-      "text": "Les primeres civilitzacions: Mesopotàmia (sumeris, babilonis, assiris) i Egipte. Organització política, social, econòmica i cultural",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.02"
+      "id": "eso.csgh.c12.s.b01.10",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Prevenció de riscos",
+      "text": "Identificació dels principals riscos d’origen natural com inundacions, incendis o epidèmies, i d’origen tecnològic, com el nuclear, el químic o la contaminació d’aigües",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "prehistoria_i_antiguitat",
-      "text": "Grècia antiga: polis, democràcia atenesa, cultura i filosofia grega. La conquesta macedònica i l'hel·lenisme",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.03"
+      "id": "eso.csgh.c12.s.b01.11",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Prevenció de riscos",
+      "text": "Caracterització de les accions encaminades a prevenir aquests riscos",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "prehistoria_i_antiguitat",
-      "text": "Roma: de la República a l'Imperi. Organització política, dret romà, romanització de la Península Ibèrica. Herència de Roma",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.04"
+      "id": "eso.csgh.c12.s.b01.12",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tecnologies de la informació i societat del coneixement",
+      "text": "Maneig i utilització segura de dispositius, aplicacions informàtiques i plataformes digitals, valorant les seves aportacions a la geografia i la història",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "prehistoria_i_antiguitat",
-      "text": "El món hispànic antic: ibers, celtes, fenicis, grecs i cartaginesos a la Península. La romanització",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.05"
+      "id": "eso.csgh.c12.s.b01.13",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tecnologies de la informació i societat del coneixement",
+      "text": "Cerca, tractament de la informació i elaboració de coneixement",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_mitjana",
-      "text": "La fi de l'Imperi Romà i els regnes germànics. L'Islam: origen, expansió i Al-Àndalus",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.06"
+      "id": "eso.csgh.c12.s.b01.14",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tecnologies de la informació i societat del coneixement",
+      "text": "Introducció als objectius i estratègies de les ciències socials i ús dels seus procediments, termes i conceptes en la formació de persones amb capacitat crítica",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_mitjana",
-      "text": "L'Europa feudal: sistema feudal, l'Església medieval, les croades, les universitats i la cultura medieval",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.07"
+      "id": "eso.csgh.c12.s.b01.15",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Desafiaments demogràfics al món actual",
+      "text": "Estudi de la composició i estructures demogràfiques a diferents escales",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_mitjana",
-      "text": "La Corona d'Aragó i la Corona de Castella: formació, expansió territorial, institucions i cultura",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.08"
+      "id": "eso.csgh.c12.s.b01.16",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Desafiaments demogràfics al món actual",
+      "text": "Aplicació dels conceptes bàsics de demografia a la comprensió de dinàmiques demogràfiques actuals i els moviments migratoris, analitzant les seves causes i conseqüències",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_mitjana",
-      "text": "Catalunya medieval: el Casal de Barcelona, les Corts catalanes, la cultura i la llengua catalanes. El dret català",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.09"
+      "id": "eso.csgh.c12.s.b01.17",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Desafiaments demogràfics al món actual",
+      "text": "Identificació dels factors que expliquen la desigual distribució de la població i anàlisi dels desafiaments, oportunitats i problemes actuals de viure al camp i a les ciutats",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_mitjana",
-      "text": "La crisi del segle XIV: la Pesta Negra i les seves conseqüències econòmiques, socials i demogràfiques",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.10"
+      "id": "eso.csgh.c12.s.b01.18",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Concentració i distribució de la riquesa",
+      "text": "Representació i maneres de percebre la desigualtat",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_moderna",
-      "text": "El Renaixement: orígens, característiques, principals figures i obres. L'humanisme i la seva influència",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.11"
+      "id": "eso.csgh.c12.s.b01.19",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Concentració i distribució de la riquesa",
+      "text": "Conscienciació i accions per a l’accés universal als béns bàsics i per a un repartiment just de la riquesa que permeti avançar cap a una societat més equitativa",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_moderna",
-      "text": "Els grans descobriments geogràfics: causes, expedicions principals i conseqüències per a Europa i els pobles conquistats",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.12"
+      "id": "eso.csgh.c12.s.b01.20",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Concentració i distribució de la riquesa",
+      "text": "Reflexió sobre la qüestió del mínim vital",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_moderna",
-      "text": "La Monarquia Hispànica: els Reis Catòlics, Carles I i Felip II. L'Imperi colonial espanyol. Catalunya en la Monarquia Hispànica",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.13"
+      "id": "eso.csgh.c12.s.b01.21",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Igualtat de gènere",
+      "text": "Valoració i denúncia de situacions discriminatòries de les nenes i de les dones al món",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_moderna",
-      "text": "La Reforma i la Contrarreforma religiosa: causes, principals figures i conseqüències polítiques i culturals",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.14"
+      "id": "eso.csgh.c12.s.b01.22",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Igualtat de gènere",
+      "text": "Qüestionament dels rols de gènere i la seva manifestació en tots els àmbits de la societat i la cultura, inclòs l’entorn escolar",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "pensament_historic_1r3r",
-      "subapartat": "edat_moderna",
-      "text": "La Catalunya del segle XVII: la Guerra dels Segadors, el Tractat dels Pirineus i les seves conseqüències",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b02.15"
+      "id": "eso.csgh.c12.s.b02.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Mètodes de les ciències socials",
+      "text": "Recerca i metodologies per a la construcció del coneixement de les ciències socials",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "representacio_espai",
-      "text": "La representació de la Terra: mapes, globus, projeccions cartogràfiques. Escala, orientació i coordenades geogràfiques",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.01"
+      "id": "eso.csgh.c12.s.b02.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Mètodes de les ciències socials",
+      "text": "Identificació i ús de les fonts històriques, arqueològiques i geogràfiques i la seva valoració com a patrimoni col·lectiu",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "representacio_espai",
-      "text": "Tipus de mapes: físics, polítics, temàtics, climàtics. Lectura i interpretació de mapes",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.02"
+      "id": "eso.csgh.c12.s.b02.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Mètodes de les ciències socials",
+      "text": "Participació en projectes conjuntament amb arxius, biblioteques i museus",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "representacio_espai",
-      "text": "Tecnologies d'informació geogràfica: SIG, Google Maps, imatges de satèl·lit, geoposicionament (GPS)",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.03"
+      "id": "eso.csgh.c12.s.b02.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Cronologia i temps històric",
+      "text": "Construcció i interpretació de línies del temps",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "medi_fisic",
-      "text": "El relleu terrestre: continents, oceans, principals formes de relleu (muntanyes, planes, serres, valls, deltes). El relleu de Catalunya, Espanya i Europa",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.04"
+      "id": "eso.csgh.c12.s.b02.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Cronologia i temps històric",
+      "text": "Aplicació de les variables històriques de canvi, continuïtat i simultaneïtat per a la comprensió de l’evolució de la humanitat com un procés no lineal",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "medi_fisic",
-      "text": "Clima: elements i factors climàtics. Principals climes del món i d'Europa. El clima mediterrani i les seves característiques",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.05"
+      "id": "eso.csgh.c12.s.b02.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Origen de la humanitat",
+      "text": "Anàlisi multidisciplinària de l’origen de l’ésser humà i del sorgiment de les primeres formes d’organització social",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "medi_fisic",
-      "text": "Rius i hidrografia: conques hidrogràfiques de la Península Ibèrica i Catalunya. Rius principals d'Europa",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.06"
+      "id": "eso.csgh.c12.s.b02.07",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Origen de la humanitat",
+      "text": "Estudi de les grans migracions humanes i el naixement de les primeres cultures",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "medi_fisic",
-      "text": "Vegetació i sòls: biomes principals. La vegetació mediterrània i els problemes d'erosió i desertificació",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.07"
+      "id": "eso.csgh.c12.s.b02.08",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Primeres civilitzacions",
+      "text": "Interpretacions històriques del sorgiment de les civilitzacions i la influència dels condicionants geogràfics",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "poblacio_i_societat",
-      "text": "La població mundial: distribució, creixement, estructura (piràmides de població) i moviments migratoris",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.08"
+      "id": "eso.csgh.c12.s.b02.09",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Primeres civilitzacions",
+      "text": "Reconeixement de les grans rutes comercials i les estratègies pel control dels recursos a l’antiguitat",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "poblacio_i_societat",
-      "text": "La població de Catalunya i Espanya: evolució, estructura, densitat i distribució. L'envelliment demogràfic",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.09"
+      "id": "eso.csgh.c12.s.b02.10",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Origen i evolució de l’organització social",
+      "text": "Valoració de les desigualtats socials i les disputes pel poder des de l’antiguitat i en diferents contextos històrics",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "poblacio_i_societat",
-      "text": "Els moviments migratoris actuals: causes, tipologia i conseqüències per als països d'origen i destí",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.10"
+      "id": "eso.csgh.c12.s.b02.11",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Origen i evolució de l’organització social",
+      "text": "Anàlisi de formes d’organització política del món antic, medieval i modern: democràcies, repúbliques, imperis i regnes",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "poblacio_i_societat",
-      "text": "Urbanisme: el procés d'urbanització. Morfologia i funcions de les ciutats. Les àrees metropolitanes. Barcelona i el sistema urbà català",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.11"
+      "id": "eso.csgh.c12.s.b02.12",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Origen i evolució de l’organització social",
+      "text": "Interpretació de la seva evolució i comparació entre algunes formes d’organització política, incidint en els aspectes referits a la desigualtat entre els grups socials",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "activitats_economiques",
-      "text": "Sectors econòmics: primari, secundari i terciari. Localització i característiques a Catalunya i Espanya",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.12"
+      "id": "eso.csgh.c12.s.b02.13",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Les arrels de la cultura occidental",
+      "text": "Identificació del llegat cultural del món clàssic, del judeocristià i de la civilització islàmica i valoració de les seves aportacions a Europa",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "activitats_economiques",
-      "text": "L'agricultura i la ramaderia: tipus, transformació i reptes de la globalització alimentària",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.13"
+      "id": "eso.csgh.c12.s.b02.14",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Les arrels de la cultura occidental",
+      "text": "Anàlisi de les petjades d’aquest llegat en el patrimoni material i immaterial",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "activitats_economiques",
-      "text": "La indústria: factors de localització, principals sectors industrials a Catalunya i Espanya. Reconversió industrial",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.14"
+      "id": "eso.csgh.c12.s.b02.15",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Religió i organització social",
+      "text": "Anàlisi de les relacions entre religió i poder en el context del sorgiment de les grans religions politeistes i monoteistes, així com el paper de l’Església en la configuració de cultures i mentalitats",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "activitats_economiques",
-      "text": "El comerç i el turisme: comerç interior i exterior, balança comercial. El turisme com a activitat econòmica i el seu impacte territorial",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.15"
+      "id": "eso.csgh.c12.s.b02.16",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Religió i organització social",
+      "text": "Descripció de les persecucions i conflictes per motius religiosos i ideològics, i paral·lelismes amb fets o situacions de l’actualitat",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "espai_geografic_1r3r",
-      "subapartat": "activitats_economiques",
-      "text": "Medi ambient i economia: impacte de les activitats econòmiques. Desenvolupament sostenible i economia verda",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b03.16"
+      "id": "eso.csgh.c12.s.b02.17",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Evolució dels sistemes econòmics i dels models d’organització social",
+      "text": "Valoració crítica de la distribució desigual dels recursos i del treball des de la prehistòria fins a l’edat moderna",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "art_i_patrimoni_1r3r",
-      "subapartat": "art_historie",
-      "text": "Art de les primeres civilitzacions: arquitectura, escultura i pintura a Mesopotàmia i Egipte",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b04.01"
+      "id": "eso.csgh.c12.s.b02.18",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Evolució dels sistemes econòmics i dels models d’organització social",
+      "text": "Comparació amb situacions i fets de l’actualitat",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "art_i_patrimoni_1r3r",
-      "subapartat": "art_historie",
-      "text": "Art grec i romà: ordres arquitectònics, escultura i mosaics. Monuments clau a Catalunya (Empúries, Tarragona)",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b04.02"
+      "id": "eso.csgh.c12.s.b02.19",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Territori i paisatge",
+      "text": "Anàlisi de l’evolució de la ciutat i el món rural al llarg de la història",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "art_i_patrimoni_1r3r",
-      "subapartat": "art_historie",
-      "text": "Art medieval: art romànic i gòtic a Catalunya. Principals monuments i obres d'art",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b04.03"
+      "id": "eso.csgh.c12.s.b02.20",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Territori i paisatge",
+      "text": "Valoració i conservació dels components ambientals, històrics, artístics i culturals del paisatge",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "art_i_patrimoni_1r3r",
-      "subapartat": "art_historie",
-      "text": "Art renaixentista: característiques, principals artistes (Leonardo, Miquel Àngel, Rafael) i obres mestres",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b04.04"
+      "id": "eso.csgh.c12.s.b02.21",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Violència i conflictes armats",
+      "text": "Identificació de les causes i conseqüències d’alguns conflictes en diferents èpoques històriques",
+      "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "art_i_patrimoni_1r3r",
-      "subapartat": "art_historie",
-      "text": "El patrimoni cultural català: monuments UNESCO, museus, tradicions i elements de cultura popular",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false,
-      "id": "eso.csgh.c13.s.b04.05"
+      "id": "eso.csgh.c12.s.b02.22",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Violència i conflictes armats",
+      "text": "Valoració de la necessitat de trobar solucions dialogades als problemes",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c12.s.b02.23",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "L’ampliació del món conegut i les civilitzacions no europees",
+      "text": "Contextualització dels grans viatges, descobriments i sistemes d’intercanvi en l’edat moderna",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.24",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "L’ampliació del món conegut i les civilitzacions no europees",
+      "text": "Reflexió sobre la geopolítica i les disputes per l’hegemonia, incidint en les seves conseqüències",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.25",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "L’ampliació del món conegut i les civilitzacions no europees",
+      "text": "Valoració crítica de la visió eurocèntrica del món",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.26",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Les persones invisibilitzades de la història",
+      "text": "Conscienciació sobre la marginació, segregació, control i submissió de les dones, els esclaus i altres col·lectius en la història de la humanitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.27",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Les persones invisibilitzades de la història",
+      "text": "Posada en valor del protagonisme individual i col·lectiu de les dones al llarg de la història",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.28",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Les persones invisibilitzades de la història",
+      "text": "Reconeixement de la resistència a l’opressió com a dret fonamental dels pobles",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.29",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Evolució de les expressions artístiques i culturals",
+      "text": "Anàlisi i valoració de la diversitat i riquesa de les expressions artístiques i culturals a partir de fonts diverses i de l’observació directa i indirecta dels estils i obres",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.30",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Evolució de les expressions artístiques i culturals",
+      "text": "Conscienciació sobre el respecte i conservació del patrimoni material i immaterial",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.31",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Ciència, medicina i avenços tecnològics",
+      "text": "Reconeixement de la lluita contra epidèmies i pandèmies, i comparació amb fets i situacions de l’actualitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.32",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Ciència, medicina i avenços tecnològics",
+      "text": "Contrast i anàlisi crítica de les supersticions i desinformacions davant les explicacions racionals i empíriques",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.33",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "El llegat històric",
+      "text": "Reflexió sobre la construcció d’identitats a partir de l’herència cultural i els processos històrics viscuts en una comunitat i territori",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b02.34",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "El llegat històric",
+      "text": "Aplicació dels coneixements històrics a la comprensió i identificació d’alguns dels problemes de l’actualitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Dignitat humana i drets universals",
+      "text": "Reconeixement dels drets i deures individuals i col·lectius, identificant i rebutjant les situacions de desigualtat, injustícia i discriminació",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Dignitat humana i drets universals",
+      "text": "Comparació dels drets de l’infant actuals amb la situació dels infants i joves en altres èpoques històriques",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Alteritat",
+      "text": "Respecte i acceptació de l’altre, incorporant visions i perspectives contraposades d’un relat o d’una interpretació",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Alteritat",
+      "text": "Defensa de comportaments no discriminatoris i contraris a qualsevol actitud diferenciadora i segregadora",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Igualtat de gènere",
+      "text": "Reconeixement i denúncia del masclisme en la història i l’actualitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Igualtat de gènere",
+      "text": "Posicionament a favor de manifestacions i conductes no sexistes",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.07",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Convivència cívica i cultura democràtica",
+      "text": "Identificació dels trets fonamentals de les societats democràtiques, valorant les consecucions de la democràcia com a sistema polític",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.08",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Convivència cívica i cultura democràtica",
+      "text": "Participació en projectes comunitaris de l’entorn, mostrant empatia i accions de suport a col·lectius en situacions de pobresa, vulnerabilitat i exclusió social",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.09",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Convivència cívica i cultura democràtica",
+      "text": "Interès davant els reptes i problemes d’actualitat a l’àmbit local i global, deixant-ne constància mitjançant produccions diverses",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.10",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Consciència ambiental",
+      "text": "Implicació en la defensa de la biodiversitat i la protecció del medi ambient",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.11",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Consciència ambiental",
+      "text": "Recerca d’actuacions orientades a aconseguir una mobilitat sostenible",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.12",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Conservació i defensa del patrimoni històric, artístic i cultural",
+      "text": "Compromís per la defensa i preservació del llegat artístic i cultural, distingint-ne la diversitat, així com de la memòria històrica en la seva pluralitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.13",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Les xarxes socials",
+      "text": "Conscienciació sobre la seguretat i prevenció dels riscos i perills de l’ús de les tecnologies de la informació i de la comunicació",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.14",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Les xarxes socials",
+      "text": "Reflexió sobre les maneres de participar en les xarxes socials",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.15",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Gestió de les emocions",
+      "text": "Identificació de les emocions pròpies i dels altres, i la seva importància en comportaments individuals i col·lectius",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.16",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Ús del temps de lleure i hàbits de salut i de consum",
+      "text": "Caracterització i reflexió sobre diferents formes de vida i l’ús del temps de lleure en el passat i en el present, i reconeixement d’hàbits saludables",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c12.s.b03.17",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Compromís cívic",
+      "subapartat": "Ciutadania europea i cooperació internacional",
+      "text": "Consideració de diferents idees i actituds en el projecte de construcció d’una ciutadania europea i global inclusiva i solidària, des del diàleg i l’empatia",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b01.01",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "revolucions_i_liberalisme",
-      "text": "La Il·lustració: pensadors principals, ideals i influència en les revolucions posteriors",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.01"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Objectius de desenvolupament sostenible",
+      "text": "Identificació dels reptes de desenvolupament sostenible i de les accions que permeten avançar en l’Agenda 2030",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.02",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "revolucions_i_liberalisme",
-      "text": "Les revolucions liberals: la Revolució Francesa (1789), causes, etapes, conseqüències i llegat. La independència dels EUA",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.02"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Objectius de desenvolupament sostenible",
+      "text": "Reconeixement dels moviments, causes i lideratges en pro de l’emergència climàtica, la sostenibilitat i l’equitat en diferents moments i llocs del planeta i des de perspectives diverses",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.03",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "revolucions_i_liberalisme",
-      "text": "Les revolucions liberals a Espanya i Catalunya al segle XIX: Constitucions, carlisme, federalisme i catalanisme polític",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.03"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Consciència global i sostenibilitat",
+      "text": "Identificació de les característiques del sistema-món i de la interdependència entre països",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.04",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "revolucions_i_liberalisme",
-      "text": "La Revolució Industrial: causes, fases, impacte social i econòmic. La qüestió obrera i el moviment sindical",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.04"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Consciència global i sostenibilitat",
+      "text": "Relació entre factors naturals i antròpics a la Terra",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.05",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "revolucions_i_liberalisme",
-      "text": "La industrialització a Catalunya: el Vapor, el tèxtil, l'anarquisme i el socialisme. El catalanisme econòmic i cultural",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.05"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Consciència global i sostenibilitat",
+      "text": "Adquisició d’estils de vida respectuosos amb els recursos, saludables i socialment compromesos",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.06",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "imperialisme_guerres_mundials",
-      "text": "L'imperialisme i el colonialisme: causes, àrees colonitzades, conseqüències per als pobles colonitzats. La Conferència de Berlín (1884-85)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.06"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tècniques i mètodes de recerca de les ciències socials",
+      "text": "Anàlisi de textos, interpretació i elaboració de mapes, esquemes i síntesis, representació de gràfics i interpretació d’imatges a través de mitjans digitals accessibles",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.07",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "imperialisme_guerres_mundials",
-      "text": "La Primera Guerra Mundial (1914-1918): causes, bàndols, batalles principals, conseqüències i els tractats de pau. La pau impossible",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.07"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tècniques i mètodes de recerca de les ciències socials",
+      "text": "Aplicació de tècniques d’informació geogràfica i d’anàlisi espacial en la interpretació d’alguns fenòmens",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.08",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "imperialisme_guerres_mundials",
-      "text": "La Revolució Russa (1917): causes, etapes i creació de l'URSS. L'estalinisme",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.08"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Tècniques i mètodes de recerca de les ciències socials",
+      "text": "Ús de mitjans, gèneres i formats digitals diversos per crear continguts i comunicar resultats de recerques",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.09",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "imperialisme_guerres_mundials",
-      "text": "El període d'entreguerres: la crisi del 29, l'ascens dels feixismes (Itàlia i Alemanya), la Segona República espanyola i la Guerra Civil",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.09"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Societat de la informació i cultura mediàtica",
+      "text": "Cerca, tractament de la informació, ús de dades en entorns digitals, interpretació de les fonts i avaluació de la fiabilitat",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.10",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "imperialisme_guerres_mundials",
-      "text": "La Segona Guerra Mundial (1939-1945): causes, fases, principals batalles. L'Holocaust i el genocidi. Les conseqüències de la guerra",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.10"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Societat de la informació i cultura mediàtica",
+      "text": "Anàlisi i valoració dels arguments que sustenten els diferents posicionaments davant de fets i fenòmens",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.11",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "mon_contemporani",
-      "text": "La Guerra Freda: bloc occidental i bloc soviètic. Crises principals (Berlín, Corea, Cuba, Vietnam). La descolonització",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.11"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Societat de la informació i cultura mediàtica",
+      "text": "Identificació de les notícies falses i enganyoses",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.12",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "mon_contemporani",
-      "text": "La Transició espanyola (1975-1982): de la dictadura a la democràcia. La Constitució del 1978 i l'Estatut de Catalunya",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.12"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Societat de la informació i cultura mediàtica",
+      "text": "Ús de mitjans audiovisuals per crear produccions personals i col·lectives i comunicar recerques",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.13",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "mon_contemporani",
-      "text": "El final de la Guerra Freda: caiguda del Mur de Berlín (1989), dissolució de l'URSS i conseqüències",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.13"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Migracions i interculturalitat",
+      "text": "Reconeixement dels factors de diversitat social, etnicocultural i de gènere i la seva contribució a la cultura i a la societat",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.14",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "mon_contemporani",
-      "text": "El món del segle XXI: globalització, noves tecnologies, terrorisme internacional, crisi de 2008, pandèmia de la COVID-19",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.14"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Migracions i interculturalitat",
+      "text": "Identificació de les característiques de les cultures originàries d’indrets sotmesos a la dominació i a l’aculturació",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.15",
       "nivell": "4t",
-      "bloc": "historia_contemporania",
-      "subapartat": "mon_contemporani",
-      "text": "Els reptes del món actual: canvi climàtic, desigualtats globals, migracions, crisi democràtica, intel·ligència artificial",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b01.15"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Migracions i interculturalitat",
+      "text": "Participació en activitats que promoguin actituds de respecte envers persones i col·lectius per mitjà del diàleg i d’una aproximació intercultural",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.16",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "desequilibris_mundials",
-      "text": "La divisió entre el Nord Global i el Sud Global: indicadors de desenvolupament (IDH, PIB, esperança de vida). Causes i conseqüències",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.01"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Global i local",
+      "text": "Aplicació dels mètodes de recerca de les ciències socials en l’anàlisi problematitzada i multicausal de fenòmens de l’entorn i dels seus vincles amb fenòmens globals",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.17",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "desequilibris_mundials",
-      "text": "Les grans regions mundials: Àfrica, Àsia, Amèrica i Oceania. Característiques físiques, demogràfiques i econòmiques",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.02"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Global i local",
+      "text": "Establiment d’anàlisis comparades de l’espai natural, rural i urbà, la seva evolució i els reptes de futur",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.18",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "desequilibris_mundials",
-      "text": "Les migracions internacionals actuals: causes, rutes principals, problemàtiques humanitàries. Refugiats i desplaçats",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.03"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Economia i sostenibilitat",
+      "text": "Identificació de les estructures econòmiques al món actual, els canvis dels sectors productius i el funcionament del mercat",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.19",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "desequilibris_mundials",
-      "text": "La cooperació al desenvolupament: organismes i projectes. La crítica a l'ajuda internacional i les noves formes de cooperació",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.04"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Economia i sostenibilitat",
+      "text": "Reconeixement dels límits del creixement econòmic i les desigualtats generades en l’àmbit global i local",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.20",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "economia_global",
-      "text": "La globalització econòmica: actors, fluxos comercials i financers, cadenes de subministrament globals",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.05"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Economia i sostenibilitat",
+      "text": "Caracterització de les energies renovables i de l’economia circular",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.21",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "economia_global",
-      "text": "Les empreses multinacionals: poder i impacte en les economies locals. El comerç just i el consum responsable",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.06"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Economia i sostenibilitat",
+      "text": "Proposta d’alternatives des d’una perspectiva ecosocial",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.22",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "economia_global",
-      "text": "Els recursos naturals al món: energia (fòssils i renovables), aigua, minerals. La geopolítica dels recursos",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.07"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Geopolítica, conflictes i cultura de la pau",
+      "text": "Identificació dels focus de conflicte en el món actual i les seves causes, així com de les conseqüències del comerç d’armes",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.23",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "economia_global",
-      "text": "Els models de desenvolupament econòmic: capitalisme, economia social de mercat, economies emergents (BRICS)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.08"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Geopolítica, conflictes i cultura de la pau",
+      "text": "Valoració del diàleg i de la cooperació com a formes pacífiques de resolució de conflictes",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.24",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "economia_global",
-      "text": "L'economia circular i el desenvolupament sostenible: Agenda 2030 i els Objectius de Desenvolupament Sostenible (ODS)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.09"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Geopolítica, conflictes i cultura de la pau",
+      "text": "Col·laboració en la prevenció i resolució de conflictes des d’un enfocament restauratiu en entorns escolars i comunitaris",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.25",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "reptes_ambientals_globals",
-      "text": "El canvi climàtic: causes (emissió de gasos d'efecte hivernacle), evidències científiques, conseqüències territorials i socials. Acords internacionals (París 2015)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.10"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Desigualtats i justícia social",
+      "text": "Identificació de les desigualtats i injustícies en el context local i global",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.26",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "reptes_ambientals_globals",
-      "text": "La pèrdua de biodiversitat: sis extinció massiva, causes i conseqüències. Àrees protegides i accions globals",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.11"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Desigualtats i justícia social",
+      "text": "Participació en projectes que promoguin el respecte i la solidaritat amb persones i col·lectius desfavorits de l’entorn i la cohesió social",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.27",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "reptes_ambientals_globals",
-      "text": "La crisi de l'aigua: distribució desigual, sobreexplotació d'aqüífers, contaminació. Conflictes i solucions",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.12"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Equitat de gènere i d’opcions afectivosexuals",
+      "text": "Reconeixement dels moviments, causes i lideratges en pro de l’equitat de gènere i d’opció afectivosexual",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b01.28",
       "nivell": "4t",
-      "bloc": "geografia_mundial",
-      "subapartat": "reptes_ambientals_globals",
-      "text": "La gestió de residus i l'economia circular: producció de residus, reciclatge, reducció. Contaminació dels oceans (plàstics)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b02.13"
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Reptes del món actual",
+      "subapartat": "Equitat de gènere i d’opcions afectivosexuals",
+      "text": "Participació en debats i projectes per a l’eliminació de les desigualtats, discriminacions i violències",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.01",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "moviments_socials",
-      "text": "El feminisme: onades feministes, principals reivindicacions, avenços legals i reptes actuals. Perspectiva de gènere en la Història",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.01"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Recerca en les ciències socials",
+      "text": "Aplicació de metodologies de recerca en l’anàlisi i interpretació de problemes socials rellevants, individualment i en equip",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.02",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "moviments_socials",
-      "text": "Els moviments per la descolonització i els drets civils: Gandhi, Luther King, Mandela. L'anticolonialisme i la lluita per la igualtat",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.02"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Recerca en les ciències socials",
+      "text": "Comunicació argumentada dels resultats obtinguts",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.03",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "moviments_socials",
-      "text": "Els moviments ecologistes i per la pau: orígens, reivindicacions i impacte polític",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.03"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Recerca en les ciències socials",
+      "text": "Ús específic del lèxic relatiu als àmbits històric, artístic i geogràfic",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.04",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "moviments_socials",
-      "text": "Els moviments LGTBI+: historia, drets reconeguts i reptes actuals a escala global",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.04"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Fiabilitat de les fonts",
+      "text": "Ús de fonts històriques i geogràfiques per a la construcció del coneixement sobre el passat recent i fenòmens actuals",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.05",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "cultura_i_identitat_global",
-      "text": "La cultura de masses i la indústria cultural: cinema, música, esport. Globalització cultural i homogeneïtzació",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.05"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Fiabilitat de les fonts",
+      "text": "Contrast i valoració crítica d’informacions diferents, incloses les dels mitjans de comunicació, sobre un mateix fet o fenomen, valorant solucions i alternatives als problemes",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.06",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "cultura_i_identitat_global",
-      "text": "Internet i les xarxes socials: impacte en la cultura, la política i la societat. Desinformació i fake news. Privacitat i seguretat digital",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.06"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Consciència històrica",
+      "text": "Elaboració de judicis propis i argumentats davant de problemes d’actualitat contextualitzats històricament, i defensa i exposició crítica a través de presentacions i debats",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.07",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "cultura_i_identitat_global",
-      "text": "Les identitats nacionals i culturals en el món globalitzat: tensió entre globalització i diversitat cultural. El cas català en el context europeu",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.07"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Consciència històrica",
+      "text": "Establiment de relacions entre la cronologia històrica general i la història familiar, comunitària i local",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.08",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "cultura_i_identitat_global",
-      "text": "Religions al món actual: principals religions i la seva distribució geogràfica. Secularització i fonamentalismes. Llibertat de consciència i respecte mutu",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.08"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Transformació i revolució",
+      "text": "Anàlisi de les permanències i canvis a l’època contemporània",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.09",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "art_contemporani_patrimoni",
-      "text": "L'art dels segles XIX i XX: realisme, impressionisme, avantguardes (cubisme, surrealisme, abstracció). La fotografia i el cinema com a arts",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.09"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Transformació i revolució",
+      "text": "Interpretació de les transicions, revolucions i resistències a la Catalunya i l’Espanya contemporànies i els seus lligams internacionals",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.10",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "art_contemporani_patrimoni",
-      "text": "L'arquitectura contemporània: funcionalisme, arquitectura del segle XX. El Modernisme català i els seus representants (Gaudí, Domènech i Montaner)",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.10"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La construcció de les democràcies",
+      "text": "Establiment de relacions multicausals en la construcció de les democràcies modernes i els orígens dels totalitarismes en el segle XX: la lluita per la llibertat, la igualtat i els drets humans",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.11",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "art_contemporani_patrimoni",
-      "text": "El patrimoni mundial de la UNESCO: criteris de selecció, exemples catalans i espanyols. Reptes de conservació en el context del turisme massiu",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.11"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La construcció de les democràcies",
+      "text": "Interpretació dels processos d’evolució i d’involució i dels reptes pendents de l’actual democràcia",
+      "academic_avancat": false
     },
     {
+      "id": "eso.csgh.c34.s.b02.12",
       "nivell": "4t",
-      "bloc": "cultura_societat_contemporania",
-      "subapartat": "art_contemporani_patrimoni",
-      "text": "La cultura popular catalana: festes, tradicions, llengua i identitat. El paper de la cultura en la construcció de la identitat nacional",
-      "nivell_norm": "ESO_C2",
-      "academic_avancat": false,
-      "id": "eso.csgh.c4.s.b03.12"
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sistemes econòmics i desigualtat",
+      "text": "Interpretació dels fonaments del sistema capitalista i la seva relació amb el colonialisme i l’imperialisme",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.13",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sistemes econòmics i desigualtat",
+      "text": "Anàlisi crítica de les noves formes de subordinació econòmica i cultural",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.14",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sistemes econòmics i desigualtat",
+      "text": "Identificació de les principals fites de les lluites socials i laborals contemporànies i els reptes pendents de l’estat del benestar",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.15",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Població, territori i recursos",
+      "text": "Interpretació de les transformacions del territori per l’acció humana i la distribució desigual dels recursos i del treball",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.16",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Població, territori i recursos",
+      "text": "Anàlisi dels cicles demogràfics mundials i locals i de les migracions al llarg de la història i en el món actual",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.17",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sostenibilitat i producció d’aliments",
+      "text": "Reconeixement dels factors implicats en el canvi climàtic, les seves conseqüències i de les mesures per revertir-lo a escala global i local",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.18",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sostenibilitat i producció d’aliments",
+      "text": "Conceptualització de la sobirania alimentària, valorant el consum responsable i de proximitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.19",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Sostenibilitat i producció d’aliments",
+      "text": "Establiment de relacions entre l’equitat i el desenvolupament sostenible",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.20",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Conflictes i violències al món actual",
+      "text": "Establiment de relacions causals en alguns conflictes i violències del segle XX i XXI i de les seves conseqüències en el present",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.21",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Conflictes i violències al món actual",
+      "text": "Caracterització dels genocidis i dels crims contra la humanitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.22",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Conflictes i violències al món actual",
+      "text": "Valoració de la cultura de la pau i de la mediació com a formes de gestió dels conflictes",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.23",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Geopolítica i globalització",
+      "text": "Identificació dels fonaments geoestratègics des de la segona meitat del segle XX fins a l’actualitat: la política de blocs, els conflictes de la descolonització i el paper dels organismes internacionals",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.24",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Geopolítica i globalització",
+      "text": "Valoració de la interdependència dins el sistema-món",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.25",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Catalunya i Espanya a l’època contemporània",
+      "text": "Contextualització de les principals transformacions polítiques, econòmiques, socials i culturals, incidint en la Segona República, la guerra, el franquisme i la transició democràtica",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.26",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Catalunya i Espanya a l’època contemporània",
+      "text": "Identificació de les lluites i moviments socials i d’emancipació nacional",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.27",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Paisatge i territori",
+      "text": "Interpretació de les transformacions del territori i del paisatge a Catalunya i Espanya: causes de la despoblació i de la concentració urbana i conseqüències de la petjada humana",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.28",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Paisatge i territori",
+      "text": "Actitud proactiva en la preservació dels paisatges i reconeixement dels programes de protecció",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.29",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Paisatge i territori",
+      "text": "Identificació dels reptes en la gestió del territori a Catalunya",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.30",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Perspectiva de gènere",
+      "text": "Identificació dels moviments, causes i lideratges que treballen per a l’equitat i la no-discriminació per raó de gènere i d’opció afectiva i sexual al llarg dels segles XX i XXI",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.31",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Perspectiva de gènere",
+      "text": "Reconeixement de les aportacions de les dones en diferents àmbits socials, culturals, artístics, econòmics i polítics",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.32",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Cultura, arts i patrimoni",
+      "text": "Caracterització d’algunes manifestacions artístiques i culturals que conformen la diversitat del món actual",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.33",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Cultura, arts i patrimoni",
+      "text": "Actitud proactiva i respectuosa per la conservació del patrimoni material i immaterial de l’entorn",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.34",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Cultura, arts i patrimoni",
+      "text": "Coneixement dels espais i organismes que vetllen per la conservació i difusió dels elements del patrimoni natural i artisticocultural",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.35",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Salut, ciència i tecnologia",
+      "text": "Descobriment de les grans fites en la transformació científica i tecnològica",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.36",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Salut, ciència i tecnologia",
+      "text": "Establiment de relacions entre la ciència i la tecnologia, la dimensió ètica i social i la sostenibilitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.37",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Salut, ciència i tecnologia",
+      "text": "Identificació dels reptes de la societat de la informació i de la seva relació amb els canvis culturals i socials",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.38",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Salut, ciència i tecnologia",
+      "text": "Reconeixement del dret individual i col·lectiu a la salut i al benestar",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.39",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La Unió Europea dins el món",
+      "text": "Caracterització dels principals fets del procés de constitució de la Unió Europea i de les seves institucions",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.40",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La Unió Europea dins el món",
+      "text": "Identificació dels reptes de la Unió Europea dins el sistema-món",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.41",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La Unió Europea dins el món",
+      "text": "Participació en projectes amb estudiants de països europeus",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.42",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "Normes i lleis per garantir els drets individuals i col·lectius",
+      "text": "Coneixement dels principals ordenaments jurídics d’àmbit autonòmic, estatal, europeu i internacional com a garants de drets i llibertats per a l’exercici de la ciutadania",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.43",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La memòria democràtica",
+      "text": "Distinció i complementarietat entre la història i la memòria",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.44",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La memòria democràtica",
+      "text": "Preservació de les memòries plurals de persones i col·lectius de l’entorn proper",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b02.45",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Societats i territoris",
+      "subapartat": "La memòria democràtica",
+      "text": "Valoració de la funció de la memòria històrica en la construcció del futur",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Dignitat humana i drets universals",
+      "text": "Identificació de les principals fites en la Declaració Universal dels Drets Humans i dels reptes pendents",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Dignitat humana i drets universals",
+      "text": "Debat dels problemes que afecten la dignitat de les persones, superant estereotips i prejudicis",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Pluralitat i riquesa culturals",
+      "text": "Reconeixement del concepte plurinacional de l’estat i de la necessitat de preservació de les llengües i les cultures com a font de riquesa compartida",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Cultura i inclusió",
+      "text": "Participació en mesures i accions a favor de la igualtat i de la plena inclusió",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Cultura i inclusió",
+      "text": "Actitud oberta i receptiva davant de formes culturals diverses i, en especial, de col·lectius minoritzats",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Equitat de gènere",
+      "text": "Reconeixement de les principals fites en la lluita per la igualtat real de dones i homes i dels marcs legislatius",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.07",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Equitat de gènere",
+      "text": "Identificació dels principals motius de discriminació per raó de sexe i d’orientació sexual a Catalunya i Espanya",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.08",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Equitat de gènere",
+      "text": "Posicionament de rebuig de la violència masclista, homòfoba i transfòbica",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.09",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Responsabilitat ecosocial",
+      "text": "Assumpció de compromisos davant dels objectius del desenvolupament sostenible per mitjà d’accions que generin valor afegit",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.10",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Responsabilitat ecosocial",
+      "text": "Implicació en la defensa i la protecció del medi ambient i dels paisatges a través de la participació en projectes comunitaris i en la difusió de les accions",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.11",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania i compromís cívic",
+      "text": "Ús de la mediació i de la gestió pacífica dels conflictes en l’àmbit escolar i comunitari",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.12",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania i compromís cívic",
+      "text": "Col·laboració en projectes de l’entorn proper que lluitin per l’equitat i la no discriminació",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.13",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania i compromís cívic",
+      "text": "Reconeixement del caràcter inacabat de la lluita pels drets humans i la democràcia",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.14",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "El patrimoni cultural i artístic",
+      "text": "Participació en accions de posada en valor i difusió del patrimoni local amb actitud col·laborativa i emprenedora",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.15",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania ètica digital",
+      "text": "Reflexió crítica sobre les oportunitats i els reptes de la societat de la informació i de les xarxes socials",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.16",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania ètica digital",
+      "text": "Ús responsable, col·laboratiu i ètic de les plataformes virtuals",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.17",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Ciutadania ètica digital",
+      "text": "Actitud oberta a l’aprenentatge permanent al llarg de la vida",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.18",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Les cures i la comunitat",
+      "text": "Assumpció de responsabilitats individuals i col·lectives per contribuir a la cura i al benestar dels membres de la comunitat escolar i de l’entorn",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.19",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Les cures i la comunitat",
+      "text": "Participació en activitats intergeneracionals i de voluntariat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.20",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Benestar i sensibilitat",
+      "text": "Expressió de les emocions a partir d’un concepte assertiu sobre la pròpia imatge i de la sensibilitat i el respecte per la diversitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.21",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Benestar i sensibilitat",
+      "text": "Superació dels estereotips i els prejudicis i actitud oberta per incorporar les experiències i sabers dels altres",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.csgh.c34.s.b03.22",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Compromís cívic local i global",
+      "subapartat": "Benestar i sensibilitat",
+      "text": "Consolidació d’hàbits de salut física i mental, individuals i col·lectius",
+      "academic_avancat": false
     }
   ],
   "te_sabers": true,
   "_validacio": {
-    "metode": "frase sencera present al PDF oficial (criteris extrets per columnes amb PyMuPDF)",
+    "metode": "fitxer refet sencer des del PDF oficial; frase sencera de cada criteri i de cada saber present al PDF",
     "data": "2026-11-28",
-    "criteris": 56,
-    "criteris_no_trobats": [],
-    "criteris_units_entre_pagines": [
-      "eso.csgh.c12.ca1.3",
-      "eso.csgh.c34.ca1.3",
-      "eso.csgh.c12.ca2.1",
-      "eso.csgh.c34.ca2.1"
-    ],
-    "sabers": 84,
-    "sabers_no_trobats": [
-      "eso.csgh.c13.s.b01.01",
-      "eso.csgh.c13.s.b01.02",
-      "eso.csgh.c13.s.b01.03",
-      "eso.csgh.c13.s.b01.04",
-      "eso.csgh.c13.s.b01.05",
-      "eso.csgh.c13.s.b01.06",
-      "eso.csgh.c13.s.b01.07",
-      "eso.csgh.c13.s.b01.08",
-      "eso.csgh.c13.s.b02.01",
-      "eso.csgh.c13.s.b02.02",
-      "eso.csgh.c13.s.b02.03",
-      "eso.csgh.c13.s.b02.04",
-      "eso.csgh.c13.s.b02.05",
-      "eso.csgh.c13.s.b02.06",
-      "eso.csgh.c13.s.b02.07",
-      "eso.csgh.c13.s.b02.08",
-      "eso.csgh.c13.s.b02.09",
-      "eso.csgh.c13.s.b02.10",
-      "eso.csgh.c13.s.b02.11",
-      "eso.csgh.c13.s.b02.12",
-      "eso.csgh.c13.s.b02.13",
-      "eso.csgh.c13.s.b02.14",
-      "eso.csgh.c13.s.b02.15",
-      "eso.csgh.c13.s.b03.01",
-      "eso.csgh.c13.s.b03.02",
-      "eso.csgh.c13.s.b03.03",
-      "eso.csgh.c13.s.b03.04",
-      "eso.csgh.c13.s.b03.05",
-      "eso.csgh.c13.s.b03.06",
-      "eso.csgh.c13.s.b03.07",
-      "eso.csgh.c13.s.b03.08",
-      "eso.csgh.c13.s.b03.09",
-      "eso.csgh.c13.s.b03.10",
-      "eso.csgh.c13.s.b03.11",
-      "eso.csgh.c13.s.b03.12",
-      "eso.csgh.c13.s.b03.13",
-      "eso.csgh.c13.s.b03.14",
-      "eso.csgh.c13.s.b03.15",
-      "eso.csgh.c13.s.b03.16",
-      "eso.csgh.c13.s.b04.01",
-      "eso.csgh.c13.s.b04.02",
-      "eso.csgh.c13.s.b04.03",
-      "eso.csgh.c13.s.b04.04",
-      "eso.csgh.c13.s.b04.05",
-      "eso.csgh.c4.s.b01.01",
-      "eso.csgh.c4.s.b01.02",
-      "eso.csgh.c4.s.b01.03",
-      "eso.csgh.c4.s.b01.04",
-      "eso.csgh.c4.s.b01.05",
-      "eso.csgh.c4.s.b01.06",
-      "eso.csgh.c4.s.b01.07",
-      "eso.csgh.c4.s.b01.08",
-      "eso.csgh.c4.s.b01.09",
-      "eso.csgh.c4.s.b01.10",
-      "eso.csgh.c4.s.b01.11",
-      "eso.csgh.c4.s.b01.12",
-      "eso.csgh.c4.s.b01.13",
-      "eso.csgh.c4.s.b01.14",
-      "eso.csgh.c4.s.b01.15",
-      "eso.csgh.c4.s.b02.01",
-      "eso.csgh.c4.s.b02.02",
-      "eso.csgh.c4.s.b02.03",
-      "eso.csgh.c4.s.b02.04",
-      "eso.csgh.c4.s.b02.05",
-      "eso.csgh.c4.s.b02.06",
-      "eso.csgh.c4.s.b02.07",
-      "eso.csgh.c4.s.b02.08",
-      "eso.csgh.c4.s.b02.09",
-      "eso.csgh.c4.s.b02.10",
-      "eso.csgh.c4.s.b02.11",
-      "eso.csgh.c4.s.b02.12",
-      "eso.csgh.c4.s.b02.13",
-      "eso.csgh.c4.s.b03.01",
-      "eso.csgh.c4.s.b03.02",
-      "eso.csgh.c4.s.b03.03",
-      "eso.csgh.c4.s.b03.04",
-      "eso.csgh.c4.s.b03.05",
-      "eso.csgh.c4.s.b03.06",
-      "eso.csgh.c4.s.b03.07",
-      "eso.csgh.c4.s.b03.08",
-      "eso.csgh.c4.s.b03.09",
-      "eso.csgh.c4.s.b03.10",
-      "eso.csgh.c4.s.b03.11",
-      "eso.csgh.c4.s.b03.12"
-    ],
     "pdf": "Ciencies-Socials.-Geografia-i-Historia.pdf",
     "capcalera_columnes": [
       "1r i 2n",
       "3r i 4t"
     ],
-    "competencies_identiques_al_pdf": "0 de 7 (el PDF en té 9)",
-    "criteris_del_pdf_sense_competencia_al_corpus": 16
+    "competencies": 9,
+    "criteris": 72,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [
+      "eso.csgh.c12.ca1.3",
+      "eso.csgh.c34.ca1.3",
+      "eso.csgh.c12.ca2.1",
+      "eso.csgh.c34.ca2.1",
+      "eso.csgh.c12.ca8.4",
+      "eso.csgh.c34.ca8.4",
+      "eso.csgh.c34.ca9.2"
+    ],
+    "sabers": 168,
+    "sabers_no_trobats": []
   }
 }

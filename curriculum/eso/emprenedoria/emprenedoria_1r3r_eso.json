@@ -1,0 +1,356 @@
+{
+  "meta": {
+    "familia": "lomloe",
+    "etapa": "eso",
+    "area_materia": "Emprenedoria (1r a 3r)",
+    "codi_area": "EMP13",
+    "decret": "175/2022",
+    "data_decret": "2022-09-27",
+    "font": "PDF oficial XTEC: Emprenedoria-1r-3r.pdf",
+    "font_url": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/Emprenedoria-1r-3r.pdf",
+    "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
+    "metode_extraccio": "PyMuPDF (curriculum/tools/materia_eso_pdf.py): criteris per columnes, sabers línia a línia — 0 IA generativa",
+    "versio_schema": "1.2",
+    "data_generacio": "2026-11-28",
+    "nota_estructura": "Matèria optativa de 1r a 3r. La de 4t té competències diferents: és a emprenedoria_eso.json.",
+    "descripcio": "L'Emprenedoria a l'ESO és una matèria optativa que desenvolupa la competència emprenedora i les habilitats per identificar oportunitats, dissenyar projectes i actuar amb iniciativa i autonomia. No es limita al negoci o la empresa: conrea l'emprenedoria personal, social i comunitària, formant ciutadans capaços de transformar idees en accions amb impacte real. Connecta amb Tecnologia, Ciències Socials i el conjunt de les competències clau de la LOMLOE.\n\nEls constructes clau inclouen la ideació (brainstorming, design thinking, mapa d'empatia), el model de negoci (Canvas, proposta de valor, segments de clients, fonts d'ingressos), el prototipat i la validació (MVP, feedback d'usuari, iteració), el treball en equip i la distribució de rols, i la comunicació persuasiva (elevator pitch, presentació davant d'inversors). El pensament creatiu, la resolució de problemes i la tolerància al fracàs com a part del procés emprenedor són eixos transversals.\n\nL'enfocament pedagògic és actiu i basat en projectes reals o simulats: l'alumnat crea microempreses, participa en reptes del territori i presenta els seus projectes a audiències reals. La metodologia combina el treball en equip, el rol de mentor extern (empresari, entitat social, expert) i la reflexió sobre el procés. L'avaluació és essencialment competencial: valora l'autonomia, la creativitat, el treball cooperatiu i la capacitat de presentar i defensar una idea.",
+    "nota_descripcio": "Text editorial del corpus, anterior a l'extracció del PDF oficial i no revisat contra aquest. No és text del Decret."
+  },
+  "competencies_especifiques": [
+    {
+      "id": "eso.emp13.ce1",
+      "codi": "CE1",
+      "text": "Analitzar i valorar aptituds, reconeixent les fortaleses i debilitats pròpies i dels altres, gestionant de forma eficaç les emocions i destreses necessàries per promoure una actitud vital emprenedora davant entorns incerts, canviants i globalitzats, amb la creació d’un projecte personal que generi valor per als altres.",
+      "criteris_avaluacio": {
+        "ESO_C1": [
+          {
+            "id": "eso.emp13.c13.ca1.1",
+            "codi": "CA1.1",
+            "text": "Crear un projecte personal original i generador de valor per als altres amb una projecció emprenedora, partint de la valoració crítica sobre les pròpies aptituds i adaptant-se a entorns globals.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca1.2",
+            "codi": "CA1.2",
+            "text": "Utilitzar estratègies d’anàlisi raonada de les fortaleses i debilitats personals, socials, acadèmiques i professionals, així com la iniciativa i creativitat pròpia i dels altres.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca1.3",
+            "codi": "CA1.3",
+            "text": "Gestionar de forma eficaç les emocions i destreses personals, desenvolupant actituds creatives i innovadores.",
+            "clau_origen": "ESO13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.emp13.ce2",
+      "codi": "CE2",
+      "text": "Col·laborar eficaçment amb altres persones i constituir dinàmiques de treball en diferents contextos, utilitzant estratègies de formació d’equips des del diàleg, l’equitat, el respecte a la diversitat i la inclusió per desenvolupar idees emprenedores.",
+      "criteris_avaluacio": {
+        "ESO_C1": [
+          {
+            "id": "eso.emp13.c13.ca2.1",
+            "codi": "CA2.1",
+            "text": "Posar en pràctica habilitats socials, de comunicació oberta, motivació, lideratge i de cooperació tant de manera presencial com a distància en diferents contextos de treball en equip per desenvolupar idees emprenedores.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca2.2",
+            "codi": "CA2.2",
+            "text": "Formar equips de treball mixtos basats en el diàleg, l’equitat, el respecte a la diversitat i la inclusió, partint de la identificació dels recursos humans necessaris i visualitzant les metes comunes per desenvolupar idees emprenedores.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca2.3",
+            "codi": "CA2.3",
+            "text": "Valorar i respectar les aportacions dels altres en els treballs de grup i acceptar les decisions preses de forma col·lectiva per desenvolupar idees emprenedores.",
+            "clau_origen": "ESO13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.emp13.ce3",
+      "codi": "CE3",
+      "text": "Promoure actuacions locals i globals compromeses amb la societat i l’entorn, amb visió creativa, emprenedora i compromesa per contribuir al desenvolupament sostenible.",
+      "criteris_avaluacio": {
+        "ESO_C1": [
+          {
+            "id": "eso.emp13.c13.ca3.1",
+            "codi": "CA3.1",
+            "text": "Proposar actuacions locals i globals de cura de l’entorn natural, social, cultural i artístic, amb visió creativa i emprenedora.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca3.2",
+            "codi": "CA3.2",
+            "text": "Gestionar problemes vinculats a l’entorn, proposant solucions sostenibles mitjançant projectes individuals i/o col·lectius que es tradueixin en una millora col·lectiva.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca3.3",
+            "codi": "CA3.3",
+            "text": "Afrontar els reptes relacionats amb el desenvolupament sostenible, amb compromís i actitud de servei als altres, incentivant una ètica ecològica.",
+            "clau_origen": "ESO13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.emp13.ce4",
+      "codi": "CE4",
+      "text": "Analitzar i contrastar informació de diferents fonts i suports, a través de mètodes de recerca, amb rigor i sentit crític, per detectar necessitats i oportunitats en un món global i divers.",
+      "criteris_avaluacio": {
+        "ESO_C1": [
+          {
+            "id": "eso.emp13.c13.ca4.1",
+            "codi": "CA4.1",
+            "text": "Cercar, seleccionar i contrastar informació, amb rigor, criteris ètics i de fonts fiables, orals, impreses o digitals, sobre temes d’interès i/o actualitat presents a l’entorn global i divers.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca4.2",
+            "codi": "CA4.2",
+            "text": "Identificar, amb sentit crític, necessitats i oportunitats presents en l’àmbit personal, social, cultural, artístic i econòmic.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca4.3",
+            "codi": "CA4.3",
+            "text": "Utilitzar de manera autònoma mètodes d’obtenció d’informació, organització, emmagatzematge i recuperació d’aquesta informació, valorant críticament i respectant la propietat intel·lectual dels continguts que s’utilitzen.",
+            "clau_origen": "ESO13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.emp13.ce5",
+      "codi": "CE5",
+      "text": "Seleccionar els recursos disponibles en el procés de disseny de les idees o solucions emprenedores, creatives i sostenibles, utilitzant metodologies àgils i actives d’ideació amb sentit ètic i solidari, per donar una resposta sostenible a les necessitats i demandes de la societat.",
+      "criteris_avaluacio": {
+        "ESO_C1": [
+          {
+            "id": "eso.emp13.c13.ca5.1",
+            "codi": "CA5.1",
+            "text": "Idear solucions emprenedores originals, viables i sostenibles que satisfacin les necessitats i aprofitin les oportunitats identificades.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca5.2",
+            "codi": "CA5.2",
+            "text": "Aplicar les metodologies àgils en el procés individual i col·lectiu d’ideació de solucions emprenedores.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.emp13.c13.ca5.3",
+            "codi": "CA5.3",
+            "text": "Avaluar l’impacte que aquestes solucions emprenedores puguin generar en l’entorn personal, social, cultural i econòmic, amb sentit ètic i solidari.",
+            "clau_origen": "ESO13"
+          }
+        ]
+      }
+    }
+  ],
+  "blocs_sabers": [
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "B. L’entorn com a font d’idees i oportunitats",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "introduccio": null
+    }
+  ],
+  "sabers": [
+    {
+      "cicle": "general",
+      "contingut": "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos en què es pot desenvolupar el seu aprenentatge competencial. Els i les docents poden incorporar contextos alternatius si ho consideren pertinent. Per facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria o de les diferents matèries coordinades en un àmbit, a partir de situacions. Les situacions permeten programar el curs de qualsevol nivell, matèria o àmbit a partir d’una col·lecció o seqüència de reptes, contextos, circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds amb les capacitats que sustenten l’enfocament competencial dels aprenentatges. Això modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants de les situacions. A. El perfil competencial de l’emprenedor: iniciativa i creativitat - Anàlisi de les característiques del perfil emprenedor en la societat d’avui i de demà. Desenvolupament de la pròpia marca personal en la societat digital. - Valoració de les aportacions de les principals dones emprenedores al món. - Utilització d’estratègies d’ideació i foment de la creativitat per a la creació d’idees innovadores a l’aula. - Creació del portafolis i la carpeta d’aprenentatge com a estratègies d’aprenentatge personal, en recerques experimentals o estudis observacionals formulats a l’aula. - Desenvolupament de la motivació i el lideratge com a elements de la iniciativa emprenedora. - Demostració d’una comunicació eficaç per argumentar i opinar amb criteri en aspectes d’emprenedoria, tant amb les persones de l’escola com amb les de fora. B. L’entorn com a font d’idees i oportunitats - Anàlisi del funcionament dels mercats en l’entorn local i global com a font d’oportunitats. Coneixement i valoració del funcionament del sector financer en l’activitat emprenedora. - Relació entre la petjada ecològica i l’economia circular, i justificació de la necessitat de l’economia col·laborativa i l’economia social i solidària amb la perspectiva de la sostenibilitat. - Valoració del comerç just i el consum ètic en un context de lliure comerç. Argumentació sobre la responsabilitat social de l’empresa com a generadora de valor per a la societat. Incorporació dels objectius de desenvolupament sostenible (ODS) al desenvolupament local i global. - Ús d’estratègies de recerca, selecció i gestió d’informació procedent de fonts diverses de l’entorn econòmic, empresarial, social, cultural i artístic, per informar la presa de decisions emprenedores. C. Realització del projecte emprenedor - Identificació de reptes com a objectiu per desenvolupar un projecte emprenedor. - Valoració del paper de l’empresa com a productora de béns i serveis, i com a generadora de llocs de treball. - Organització i gestió dels recursos humans, materials i financers de les entitats emprenedores. El paper de les dones emprenedores. - Valoració de les finances ètiques, el mecenatge i el crowdfunding com a fonts de finançament i captació de recursos financers per a les entitats. - Control i gestió de les finances de l’emprenedor —diners, ingressos i despeses, endeutament, risc financer i assegurances— per a l’equilibri financer del projecte. - Planificació, gestió i execució d’un projecte emprenedor —del repte al prototip— a través de metodologies àgils. - Presentació i difusió del prototip a la societat. - Valoració dels drets de propietat intel·lectual sobre el prototip. Reconeixement, al llarg del procés creatiu, de les decisions, drets i obligacions de l’usuari com a consumidor i destinatari final del prototip."
+    }
+  ],
+  "sabers_items": [
+    {
+      "id": "eso.emp13.c13.s.b01.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Anàlisi de les característiques del perfil emprenedor en la societat d’avui i de demà. Desenvolupament de la pròpia marca personal en la societat digital",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b01.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Valoració de les aportacions de les principals dones emprenedores al món",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b01.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Utilització d’estratègies d’ideació i foment de la creativitat per a la creació d’idees innovadores a l’aula",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b01.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Creació del portafolis i la carpeta d’aprenentatge com a estratègies d’aprenentatge personal, en recerques experimentals o estudis observacionals formulats a l’aula",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b01.05",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Desenvolupament de la motivació i el lideratge com a elements de la iniciativa emprenedora",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b01.06",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "A. El perfil competencial de l’emprenedor: iniciativa i creativitat",
+      "subapartat": null,
+      "text": "Demostració d’una comunicació eficaç per argumentar i opinar amb criteri en aspectes d’emprenedoria, tant amb les persones de l’escola com amb les de fora",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b02.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "B. L’entorn com a font d’idees i oportunitats",
+      "subapartat": null,
+      "text": "Anàlisi del funcionament dels mercats en l’entorn local i global com a font d’oportunitats. Coneixement i valoració del funcionament del sector financer en l’activitat emprenedora",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b02.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "B. L’entorn com a font d’idees i oportunitats",
+      "subapartat": null,
+      "text": "Relació entre la petjada ecològica i l’economia circular, i justificació de la necessitat de l’economia col·laborativa i l’economia social i solidària amb la perspectiva de la sostenibilitat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b02.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "B. L’entorn com a font d’idees i oportunitats",
+      "subapartat": null,
+      "text": "Valoració del comerç just i el consum ètic en un context de lliure comerç. Argumentació sobre la responsabilitat social de l’empresa com a generadora de valor per a la societat. Incorporació dels objectius de desenvolupament sostenible (ODS) al desenvolupament local i global",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b02.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "B. L’entorn com a font d’idees i oportunitats",
+      "subapartat": null,
+      "text": "Ús d’estratègies de recerca, selecció i gestió d’informació procedent de fonts diverses de l’entorn econòmic, empresarial, social, cultural i artístic, per informar la presa de decisions emprenedores",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Identificació de reptes com a objectiu per desenvolupar un projecte emprenedor",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Valoració del paper de l’empresa com a productora de béns i serveis, i com a generadora de llocs de treball",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Organització i gestió dels recursos humans, materials i financers de les entitats emprenedores. El paper de les dones emprenedores",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Valoració de les finances ètiques, el mecenatge i el crowdfunding com a fonts de finançament i captació de recursos financers per a les entitats",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.05",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Control i gestió de les finances de l’emprenedor —diners, ingressos i despeses, endeutament, risc financer i assegurances— per a l’equilibri financer del projecte",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.06",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Planificació, gestió i execució d’un projecte emprenedor —del repte al prototip— a través de metodologies àgils",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.07",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Presentació i difusió del prototip a la societat",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.emp13.c13.s.b03.08",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
+      "bloc": "C. Realització del projecte emprenedor",
+      "subapartat": null,
+      "text": "Valoració dels drets de propietat intel·lectual sobre el prototip. Reconeixement, al llarg del procés creatiu, de les decisions, drets i obligacions de l’usuari com a consumidor i destinatari final del prototip",
+      "academic_avancat": false
+    }
+  ],
+  "te_sabers": true,
+  "_validacio": {
+    "metode": "fitxer refet sencer des del PDF oficial; frase sencera de cada criteri i de cada saber present al PDF",
+    "data": "2026-11-28",
+    "pdf": "Emprenedoria-1r-3r.pdf",
+    "capcalera_columnes": [],
+    "competencies": 5,
+    "criteris": 15,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [],
+    "sabers": 18,
+    "sabers_no_trobats": []
+  }
+}

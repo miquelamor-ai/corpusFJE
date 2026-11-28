@@ -5,905 +5,1044 @@
     "area_materia": "Anglès - Llengua Estrangera",
     "codi_area": "ANG",
     "decret": "175/2022",
-    "data_decret": "2022-08-22",
-    "font": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/Angles-Llengua-Estrangera-ESO.pdf",
+    "data_decret": "2022-09-27",
+    "font": "PDF oficial XTEC: Llengua-estrangera.pdf",
+    "font_url": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/Llengua-estrangera.pdf",
+    "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
+    "metode_extraccio": "PyMuPDF (curriculum/tools/materia_eso_pdf.py): criteris per columnes, sabers línia a línia — 0 IA generativa",
     "versio_schema": "1.2",
-    "descripcio": "L'Anglès a l'ESO és la matèria que consolida la competència plurilingüe de l'alumnat en la llengua estrangera de major projecció internacional. Desenvolupa la capacitat de comunicar-se oralment i per escrit en contextos reals i significatius, i constitueix una eina imprescindible tant per a la continuïtat acadèmica al Batxillerat i la universitat com per a la vida personal, professional i ciutadana en un món globalitzat.\n\nEl treball s'articula entorn de les cinc activitats de llengua: comprensió lectora, expressió escrita, comprensió oral, expressió i interacció oral, i mediació lingüística. Els constructes clau inclouen la competència comunicativa (gramatical, sociolingüística, discursiva i estratègica), el vocabulari en context, les funcions lingüístiques (descriure, argumentar, narrar, persuadir) i la consciència intercultural. La gramàtica s'aborda de manera funcional i integrada, no com a fi en si mateixa.\n\nL'enfocament pedagògic és comunicatiu i orientat a la tasca (task-based learning): l'alumne aprèn la llengua usant-la en situacions autèntiques o simulades. El treball per projectes, l'ús de textos multimèdia reals (vídeos, podcasts, xarxes socials), i la interacció entre iguals en anglès formen el nucli metodològic. L'avaluació combina proves de comprensió i expressió amb l'observació de la participació i les rúbriques de producció oral i escrita."
+    "data_generacio": "2026-11-28",
+    "descripcio": "L'Anglès a l'ESO és la matèria que consolida la competència plurilingüe de l'alumnat en la llengua estrangera de major projecció internacional. Desenvolupa la capacitat de comunicar-se oralment i per escrit en contextos reals i significatius, i constitueix una eina imprescindible tant per a la continuïtat acadèmica al Batxillerat i la universitat com per a la vida personal, professional i ciutadana en un món globalitzat.\n\nEl treball s'articula entorn de les cinc activitats de llengua: comprensió lectora, expressió escrita, comprensió oral, expressió i interacció oral, i mediació lingüística. Els constructes clau inclouen la competència comunicativa (gramatical, sociolingüística, discursiva i estratègica), el vocabulari en context, les funcions lingüístiques (descriure, argumentar, narrar, persuadir) i la consciència intercultural. La gramàtica s'aborda de manera funcional i integrada, no com a fi en si mateixa.\n\nL'enfocament pedagògic és comunicatiu i orientat a la tasca (task-based learning): l'alumne aprèn la llengua usant-la en situacions autèntiques o simulades. El treball per projectes, l'ús de textos multimèdia reals (vídeos, podcasts, xarxes socials), i la interacció entre iguals en anglès formen el nucli metodològic. L'avaluació combina proves de comprensió i expressió amb l'observació de la participació i les rúbriques de producció oral i escrita.",
+    "nota_descripcio": "Text editorial del corpus, anterior a l'extracció del PDF oficial i no revisat contra aquest. No és text del Decret."
   },
-  "competencies_clau": [
-    "CCL",
-    "CP",
-    "CPSAA",
-    "CE",
-    "CCEC"
-  ],
   "competencies_especifiques": [
     {
+      "id": "eso.ang.ce1",
       "codi": "CE1",
-      "text": "Comprendre i interpretar textos orals i multimodals en anglès de tipologia i grau de complexitat diversos, identificant les idees principals i secundàries, la intenció comunicativa i el context de producció, per a fins comunicatius i d'aprenentatge en situacions de la vida quotidiana i acadèmica.",
+      "text": "Descriure i valorar la diversitat lingüística i cultural a partir del reconeixement de les llengües de l’alumnat i la realitat plurilingüe, pluricultural i intercultural, per afavorir la transferència lingüística, identificar i rebutjar estereotips i prejudicis lingüístics i valorar aquesta diversitat com a font de riquesa cultural.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca1.1",
             "codi": "CA1.1",
-            "text": "Comprendre la informació global i específica de textos orals senzills i semisenzills (diàlegs, monòlegs, notícies, instruccions), identificant les idees principals.",
-            "clau_origen": "1r_3r"
+            "text": "Acceptar i adequar-se a la diversitat lingüística, cultural i artística pròpia de països on es parla la llengua estrangera com a font d’enriquiment personal, mostrant interès per compartir elements culturals i lingüístics que fomentin la sostenibilitat i la democràcia.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca1.2",
             "codi": "CA1.2",
-            "text": "Inferir el significat de paraules desconegudes a partir del context i dels coneixements previs.",
-            "clau_origen": "1r_3r"
+            "text": "Participar de manera empàtica i respectuosa en situacions interculturals, construint vincles entre les diferents llengües i cultures, rebutjant qualsevol tipus de discriminació, prejudici i estereotip en contextos comunicatius quotidians.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca1.3",
             "codi": "CA1.3",
-            "text": "Identificar la intenció comunicativa i el registre en textos orals de tipologia diversa (formal/informal, descriptiu/narratiu/instructiu).",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA1.4",
-            "text": "Comprendre textos audiovisuals autèntics adaptats (vídeos, podcasts, cançons), reconeixent les idees principals amb suport visual.",
-            "clau_origen": "1r_3r"
+            "text": "Aplicar, de forma guiada, estratègies per explicar i apreciar la diversitat lingüística, cultural i artística.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca1.1",
             "codi": "CA1.1",
-            "text": "Comprendre textos orals i audiovisuals de complexitat B1-B2 (conferències, entrevistes, debats, reportatges), identificant arguments i punts de vista.",
-            "clau_origen": "4t"
+            "text": "Valorar críticament la diversitat lingüística, cultural i artística pròpia de països on es parla la llengua estrangera, en relació amb els drets humans, i adequar-se a aquesta diversitat, tot afavorint el desenvolupament d’una cultura compartida i una ciutadania compromesa amb la sostenibilitat i els valors democràtics.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca1.2",
             "codi": "CA1.2",
-            "text": "Reconèixer actituds, intencions i matisos emocionals en el discurs oral, incloent elements implícits i ironia senzilla.",
-            "clau_origen": "4t"
+            "text": "Participar de manera adequada, empàtica i respectuosa en situacions interculturals, construint vincles entre les diferents llengües i cultures, rebutjant qualsevol tipus de discriminació, prejudici i estereotip en contextos comunicatius quotidians, i proposant vies de solució a aquells factors socioculturals que dificulten la comunicació.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca1.3",
             "codi": "CA1.3",
-            "text": "Avaluar de forma crítica la fiabilitat i la intenció de missatges orals en anglès dels mitjans de comunicació i les xarxes socials.",
-            "clau_origen": "4t"
+            "text": "Aplicar estratègies per defensar i apreciar la diversitat lingüística, cultural i artística.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     },
     {
+      "id": "eso.ang.ce2",
       "codi": "CE2",
-      "text": "Expressar-se i interactuar oralment en anglès en situacions comunicatives diverses, amb pronunciació, fluïdesa i correcció adequades al nivell, aplicant estratègies d'interacció, negociació del significat i reparació de la comunicació per facilitar l'entesa.",
+      "text": "Comprendre i interpretar textos orals i multimodals, en la llengua estàndard, recollint el sentit general i la informació més rellevant, la seva forma i el seu contingut, per construir coneixement, formar-se opinió i eixamplar les possibilitats de gaudi i lleure.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca2.1",
             "codi": "CA2.1",
-            "text": "Participar en interaccions orals breus i estructurades sobre temes coneguts, amb pronunciació intel·ligible i fluïdesa adequada al nivell.",
-            "clau_origen": "1r_3r"
+            "text": "Interpretar i analitzar el sentit global i la informació específica i explícita de textos orals i multimodals breus i senzills sobre temes freqüents i quotidians, de rellevància personal i pròxims a la seva experiència, propis dels àmbits de les relacions interpersonals, de l’aprenentatge, dels mitjans de comunicació i de la ficció, expressats de forma clara i en la llengua estàndard a través de diversos suports.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca2.2",
             "codi": "CA2.2",
-            "text": "Expressar-se oralment per narrar, descriure i opinar sobre temes d'interès personal i acadèmic, amb vocabulari i estructures adequades al nivell A2-B1.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA2.3",
-            "text": "Utilitzar estratègies de comunicació bàsiques: demanar aclariments, reformular, usar perífrasis per superar buits lèxics.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA2.4",
-            "text": "Adaptar el registre i el to de la comunicació oral al context i al destinatari en situacions simulades i reals.",
-            "clau_origen": "1r_3r"
+            "text": "Seleccionar, organitzar i aplicar de manera guiada les estratègies i els coneixements més adequats en situacions comunicatives quotidianes per comprendre el sentit general, la informació essencial i els detalls més rellevants dels textos; interpretar elements no verbals, i cercar i seleccionar informació.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca2.1",
             "codi": "CA2.1",
-            "text": "Participar en debats i discussions en anglès sobre temes d'interès social, cultural o acadèmic, argumentant posicions i replicant amb respecte.",
-            "clau_origen": "4t"
+            "text": "Extreure i analitzar el sentit global i les idees principals, i seleccionar informació pertinent de textos orals i multimodals sobre temes quotidians, de rellevància personal o d’interès públic propers a la seva experiència expressats de manera clara i en la llengua estàndard a través de diversos suports.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca2.2",
             "codi": "CA2.2",
-            "text": "Realitzar exposicions orals elaborades i estructurades sobre temes complexos, amb suport multimodal i adaptació a l'audiència.",
-            "clau_origen": "4t"
+            "text": "Interpretar i valorar el contingut i els trets discursius de textos progressivament més complexos propis dels àmbits de les relacions interpersonals, dels mitjans de comunicació social i de l’aprenentatge, i també de textos literaris adequats al nivell de maduresa de l’alumnat.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca2.3",
             "codi": "CA2.3",
-            "text": "Demostrar fluïdesa i correcció suficients per a la comunicació espontània, gestionant els errors de forma autònoma.",
-            "clau_origen": "4t"
+            "text": "Seleccionar, organitzar i aplicar les estratègies i els coneixements més adequats en cada situació comunicativa per comprendre el sentit general, la informació essencial i els detalls més rellevants dels textos; inferir significats i interpretar elements no verbals, i cercar, seleccionar i gestionar informació veraç.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     },
     {
+      "id": "eso.ang.ce3",
       "codi": "CE3",
-      "text": "Comprendre i interpretar textos escrits i multimodals en anglès de tipologia diversa, aplicant estratègies de lectura eficaces, identificant les idees clau, els referents culturals i la intenció de l'autor, per a fins comunicatius, d'estudi i d'oci.",
+      "text": "Produir textos orals i multimodals amb coherència, claredat i registre adequats, atenent les convencions pròpies dels diferents gèneres discursius, i participar en interaccions orals variades, amb autonomia, per expressar idees, sentiments i conceptes, construir coneixement i establir vincles personals.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca3.1",
             "codi": "CA3.1",
-            "text": "Llegir i comprendre textos escrits de tipologia diversa (narració, descripció, instrucció, carta, correu) de nivell A2-B1, identificant la informació rellevant.",
-            "clau_origen": "1r_3r"
+            "text": "Expressar oralment textos breus, senzills, estructurats, comprensibles i adequats a la situació comunicativa sobre temes quotidians i freqüents, de rellevància per a l’alumnat, per tal de descriure, narrar i informar sobre temes concrets, en diferents suports, utilitzant de forma guiada recursos verbals i no verbals, així com estratègies de planificació i control de la producció.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca3.2",
             "codi": "CA3.2",
-            "text": "Aplicar estratègies de lectura (skimming, scanning, inferència) per comprendre textos sense necessitat de comprendre totes les paraules.",
-            "clau_origen": "1r_3r"
+            "text": "Aplicar de forma guiada coneixements i estratègies per planificar, produir i revisar textos comprensibles, coherents i adequats a les intencions comunicatives, les característiques contextuals i la tipologia textual, amb ajuda dels recursos físics o digitals més adequats en funció de la tasca i les necessitats de cada moment, tenint en compte el destinatari del text.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca3.3",
             "codi": "CA3.3",
-            "text": "Identificar els elements de cohesió textual (connectors, pronoms, sinonímia) i la seva funció en la construcció del sentit.",
-            "clau_origen": "1r_3r"
+            "text": "Participar en situacions interactives breus i senzilles sobre temes quotidians, de rellevància personal i pròxims a la seva experiència, a través de diversos suports, utilitzant recursos com ara la repetició, el ritme pausat o el llenguatge no verbal, i mostrant empatia i respecte per la cortesia lingüística i l’etiqueta digital, així com per les diferents necessitats, idees, inquietuds, iniciatives i motivacions dels interlocutors.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca3.4",
             "codi": "CA3.4",
-            "text": "Llegir textos literaris senzills adaptats o originals, identificant personatges, argument i ambientació i expressant la valoració personal.",
-            "clau_origen": "1r_3r"
+            "text": "Utilitzar, de forma guiada i en entorns propers, estratègies adequades per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, sol·licitar i formular aclariments i explicacions.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca3.1",
             "codi": "CA3.1",
-            "text": "Analitzar textos escrits de tipologia complexa (assaig, article d'opinió, text literari, informe), identificant l'estructura argumentativa i els recursos retòrics.",
-            "clau_origen": "4t"
+            "text": "Expressar oralment textos senzills, estructurats, comprensibles, coherents i adequats a la situació comunicativa sobre temes quotidians, de rellevància personal o d’interès públic proper a la seva experiència, per tal de descriure, narrar, argumentar i informar, en diferents suports, utilitzant recursos verbals i no verbals, així com estratègies de planificació, control, compensació i cooperació.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca3.2",
             "codi": "CA3.2",
-            "text": "Fer una lectura crítica i interpretativa de textos escrits en anglès, avaluant la solidesa dels arguments i la fiabilitat de les fonts.",
-            "clau_origen": "4t"
+            "text": "Aplicar coneixements i estratègies per planificar, produir, revisar i cooperar en l’elaboració de textos coherents, cohesionats i adequats a les intencions comunicatives, les característiques contextuals, els aspectes socioculturals i la tipologia textual, usant els recursos físics o digitals més adequats en funció de la tasca i de les necessitats de l’audiència o el destinatari del text.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca3.3",
             "codi": "CA3.3",
-            "text": "Llegir obres literàries en anglès (originals o adaptades al nivell B1-B2), analitzant-ne els elements formals i temàtics.",
-            "clau_origen": "4t"
+            "text": "Participar i col·laborar activament, a través de diversos suports, en situacions interactives sobre temes quotidians, de rellevància personal o d’interès públic propers a la seva experiència, mostrant iniciativa, empatia i respecte per la cortesia lingüística i l’etiqueta digital, així com per les diferents necessitats, idees, inquietuds, iniciatives i motivacions dels interlocutors.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca3.4",
             "codi": "CA3.4",
-            "text": "Comparar textos de tradicions culturals diferents, identificant valors, actituds i referents culturals específics.",
-            "clau_origen": "4t"
+            "text": "Utilitzar estratègies adequades per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, sol·licitar i formular aclariments i explicacions, reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     },
     {
+      "id": "eso.ang.ce4",
       "codi": "CE4",
-      "text": "Produir textos escrits i multimodals en anglès, coherents i adequats al propòsit, al destinatari i al gènere, planificant, textualitzant i revisant la producció pròpia, amb atenció a la correcció gramatical i lèxica, en formats analògics i digitals.",
+      "text": "Comprendre, interpretar i analitzar, amb sentit crític i diferents propòsits de lectura, textos escrits i multimodals reconeixent el sentit global i les idees principals i secundàries, identificant la intenció de l’emissor, reflexionant sobre el contingut i la forma i avaluant-ne la qualitat i fiabilitat, per tal de construir coneixement i donar resposta a necessitats i interessos comunicatius diversos.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca4.1",
             "codi": "CA4.1",
-            "text": "Planificar i escriure textos breus i estructurats de tipologia variada (missatge, email, ressenya, narració), adequats al propòsit i al destinatari.",
-            "clau_origen": "1r_3r"
+            "text": "Comprendre i interpretar el sentit global, l’estructura, la informació més rellevant i la intenció de l’emissor de textos escrits i multimodals senzills de diferents àmbits que responguin a diferents propòsits de lectura, realitzant les inferències necessàries.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca4.2",
             "codi": "CA4.2",
-            "text": "Usar el vocabulari i les estructures gramaticals de nivell A2-B1 amb un grau de correcció suficient per a la comunicació eficaç.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA4.3",
-            "text": "Aplicar les convencions ortogràfiques i de puntuació de l'anglès en la producció escrita.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA4.4",
-            "text": "Revisar i corregir els textos propis, identificant errors gramaticals, lèxics i ortogràfics habituals.",
-            "clau_origen": "1r_3r"
+            "text": "Valorar la forma i el contingut de textos senzills avaluant-ne la qualitat, la fiabilitat i la idoneïtat de canal utilitzat, així com l’eficàcia dels procediments comunicatius emprats.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca4.1",
             "codi": "CA4.1",
-            "text": "Produir textos escrits de tipologia complexa (assaig, informe, article, narració extensa), amb estructura clara, argumentació desenvolupada i estil adequat.",
-            "clau_origen": "4t"
+            "text": "Comprendre i interpretar el sentit global, l’estructura, la informació més rellevant i la intenció de l’emissor de textos escrits i multimodals de certa complexitat, que responguin a diferents propòsits de lectura, realitzant les inferències necessàries.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca4.2",
             "codi": "CA4.2",
-            "text": "Demostrar domini de les estructures gramaticals de nivell B1-B2 i riquesa lèxica en la producció escrita.",
-            "clau_origen": "4t"
-          },
-          {
-            "codi": "CA4.3",
-            "text": "Crear textos multimodals en anglès (bloc, presentació digital, vídeo comentat), integrant recursos verbals i no verbals.",
-            "clau_origen": "4t"
-          },
-          {
-            "codi": "CA4.4",
-            "text": "Revisar i editar textos propis i aliens amb criteris de correcció, cohesió i adequació avançats.",
-            "clau_origen": "4t"
+            "text": "Valorar críticament el contingut i la forma de textos de certa complexitat, avaluant-ne la qualitat, la fiabilitat i la idoneïtat de canal utilitzat, així com l’eficàcia dels procediments lingüístics emprats.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     },
     {
+      "id": "eso.ang.ce5",
       "codi": "CE5",
-      "text": "Mediar en situacions comunicatives que requereixen la transmissió, la interpretació o l'adaptació de textos orals i escrits entre el català, el castellà i l'anglès, seleccionant les estratègies més adequades al context i facilitant la comprensió intercultural.",
+      "text": "Produir textos escrits i multimodals amb adequació, coherència i cohesió, aplicant estratègies elementals de planificació, redacció, revisió, correcció i edició, amb regulació dels iguals i autoregulació progressivament autònoma, i atenent les convencions pròpies del gènere discursiu triat, per construir coneixement i donar resposta de manera informada, eficaç i creativa a demandes comunicatives concretes.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca5.1",
             "codi": "CA5.1",
-            "text": "Transmetre oralment o per escrit la informació essencial d'un text breu en anglès cap al català o castellà i viceversa.",
-            "clau_origen": "1r_3r"
+            "text": "Organitzar i redactar textos breus i comprensibles, amb claredat, coherència, cohesió i adequació a la situació comunicativa proposada, seguint pautes establertes, a través d’eines analògiques i digitals, sobre assumptes quotidians i freqüents, de rellevància per a l’alumnat i pròxims a la seva experiència.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca5.2",
             "codi": "CA5.2",
-            "text": "Adaptar textos escrits senzills a un altre registre o destinatari, identificant les diferències culturals i lingüístiques rellevants.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA5.3",
-            "text": "Facilitar la comunicació entre persones que parlen llenguatges o varietats diferents en situacions quotidianes simples.",
-            "clau_origen": "1r_3r"
+            "text": "Aplicar de forma guiada coneixements i estratègies per planificar, produir i revisar textos comprensibles, coherents i adequats a les intencions comunicatives, les característiques contextuals i la tipologia textual, usant, de manera progressivament autònoma, els recursos físics o digitals més adequats en funció de la tasca i les necessitats de cada moment, tenint en compte la persona a qui va dirigit el text.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca5.1",
             "codi": "CA5.1",
-            "text": "Realitzar tasques de mediació complexes: resum, paràfrasi, explicació i adaptació de textos llargs o especialitzats entre llenguatges.",
-            "clau_origen": "4t"
+            "text": "Redactar i difondre textos d’extensió mitjana amb acceptable claredat, coherència, cohesió, correcció i adequació a la situació comunicativa proposada, a la tipologia textual i a les eines analògiques i digitals utilitzades, sobre assumptes quotidians, de rellevància personal o d’interès públic pròxims a la seva experiència, respectant la propietat intel·lectual i evitant el plagi.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca5.2",
             "codi": "CA5.2",
-            "text": "Actuar com a mediador intercultural en situacions diverses, identificant i explicant les diferències culturals rellevants.",
-            "clau_origen": "4t"
+            "text": "Aplicar coneixements i estratègies per a planificar, produir, revisar i cooperar en l’elaboració de textos coherents, cohesionats i adequats a les intencions comunicatives, les característiques contextuals, els aspectes socioculturals i la tipologia textual, usant els recursos físics o digitals més adequats en funció de la tasca i de les necessitats de l’audiència o del lector potencial a qui s’adreça el text.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     },
     {
+      "id": "eso.ang.ce6",
       "codi": "CE6",
-      "text": "Reflexionar sobre el funcionament de la llengua anglesa i els mecanismes d'aprenentatge lingüístic, aplicant estratègies metacognitives per regular el propi progrés, valorant la diversitat lingüística i cultural del món anglòfon i la seva relació amb la pròpia identitat.",
+      "text": "Cercar, seleccionar i contrastar informació procedent de diferents fonts de manera progressivament autònoma, avaluant-ne la fiabilitat i pertinència en funció dels objectius de lectura i evitant els riscos de manipulació i desinformació, i integrar-la i transformar-la en coneixement, per comunicar-la, adoptant un punt de vista crític, personal i respectuós amb la propietat intel·lectual.",
       "criteris_avaluacio": {
-        "ESO_C1": [
+        "ESO_2N": [
           {
+            "id": "eso.ang.c12.ca6.1",
             "codi": "CA6.1",
-            "text": "Identificar similituds i diferències entre l'anglès i les altres llengües del repertori lingüístic personal.",
-            "clau_origen": "1r_3r"
+            "text": "Aplicar estratègies de cerca d’informació (localització, selecció i contrast), en diferents fonts, incloses les digitals, calibrant-ne la fiabilitat i pertinència en funció dels objectius de lectura, sobre temes d’interès acadèmic, personal, ecològic i social, de forma progressivament autònoma, a la xarxa i a les biblioteques, valorant críticament el resultat de la cerca.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca6.2",
             "codi": "CA6.2",
-            "text": "Usar eines de consulta (diccionaris, gramàtiques, aplicacions digitals) per resoldre dubtes lingüístics de forma autònoma.",
-            "clau_origen": "1r_3r"
+            "text": "Elaborar treballs d’investigació i comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació individual o grupal, organitzant la informació, integrant-la en esquemes propis i reelaborant-la, i adoptant un punt de vista crític i respectuós amb els principis de propietat intel·lectual, sobre temes d’interès acadèmic, personal, ecològic i social, que incloguin els Objectius de desenvolupament sostenible.",
+            "clau_origen": "ESO12"
           },
           {
+            "id": "eso.ang.c12.ca6.3",
             "codi": "CA6.3",
-            "text": "Reflexionar sobre el propi procés d'aprenentatge de la llengua estrangera, identificant punts forts i aspectes a millorar.",
-            "clau_origen": "1r_3r"
-          },
-          {
-            "codi": "CA6.4",
-            "text": "Mostrar curiositat i respecte per les cultures anglòfones, establint connexions amb la pròpia realitat cultural.",
-            "clau_origen": "1r_3r"
+            "text": "Adoptar hàbits d’ús crític, segur, sostenible i saludable de les tecnologies digitals en relació amb la cerca i la comunicació de la informació.",
+            "clau_origen": "ESO12"
           }
         ],
-        "ESO_C2": [
+        "ESO_4T": [
           {
+            "id": "eso.ang.c34.ca6.1",
             "codi": "CA6.1",
-            "text": "Analitzar el funcionament gramatical de l'anglès en profunditat i establir transferències positives amb les altres llengües del repertori.",
-            "clau_origen": "4t"
+            "text": "Aplicar estratègies de cerca d’informació (localització, selecció i contrast), en diferents fonts, incloses les digitals, calibrant-ne la fiabilitat i pertinència en funció dels objectius de lectura, sobre temes d’interès acadèmic, personal, ecològic i social, de forma autònoma, a la xarxa i a la biblioteca, valorant críticament el resultat de la cerca.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca6.2",
             "codi": "CA6.2",
-            "text": "Elaborar un pla personal de millora lingüística, identificant recursos, estratègies i metes d'aprenentatge a curt i llarg termini.",
-            "clau_origen": "4t"
+            "text": "Elaborar treballs d’investigació i comunicar de forma creativa i respectant els drets de la propietat intel·lectual, els resultats d’un procés d’investigació, individual o grupal, organitzant la informació, integrant-la en esquemes propis i reelaborant-la, i adoptant un punt de vista crític i respectuós amb els principis de propietat intel·lectual, sobre temes d’interès acadèmic, personal, ecològic i social, que incloguin els objectius de desenvolupament sostenible.",
+            "clau_origen": "ESO34"
           },
           {
+            "id": "eso.ang.c34.ca6.3",
             "codi": "CA6.3",
-            "text": "Reflexionar sobre la dimensió global de l'anglès i el seu paper en el món actual, valorant la diversitat cultural dels països anglòfons.",
-            "clau_origen": "4t"
+            "text": "Adoptar hàbits d’ús crític, segur, sostenible i saludable de les tecnologies digitals en relació amb la cerca i la comunicació de la informació.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.ang.ce7",
+      "codi": "CE7",
+      "text": "Seleccionar i llegir de manera autònoma obres diverses com a font de plaer i coneixement, configurant un itinerari lector que s’enriqueixi progressivament pel que fa a diversitat, complexitat i qualitat de les obres, i compartir experiències de lectura per construir la pròpia identitat lectora i gaudir de la dimensió social de la lectura.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.ang.c12.ca7.1",
+            "codi": "CA7.1",
+            "text": "Triar i llegir textos i obres prèviament seleccionats a partir dels propis gustos, interessos i necessitats per crear el propi itinerari lector.",
+            "clau_origen": "ESO12"
           },
           {
-            "codi": "CA6.4",
-            "text": "Usar l'anglès com a llengua de comunicació real (projectes internacionals, intercanvis digitals, recerca), amb actitud proactiva i autònoma.",
-            "clau_origen": "4t"
+            "id": "eso.ang.c12.ca7.2",
+            "codi": "CA7.2",
+            "text": "Compartir l’experiència de lectura en suports diversos tot relacionant el sentit de l’obra amb la pròpia experiència biogràfica i lectora.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.ang.c34.ca7.1",
+            "codi": "CA7.1",
+            "text": "Llegir de manera autònoma textos i obres seleccionats en funció dels propis gustos, interessos i necessitats, i deixar constància del progrés del propi itinerari lector i cultural explicant els criteris de selecció de les lectures, les formes d’accés a la cultura literària i l’experiència de lectura.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.ang.c34.ca7.2",
+            "codi": "CA7.2",
+            "text": "Compartir l’experiència de lectura en suports diversos tot relacionant el sentit de l’obra amb la pròpia experiència biogràfica, lectora i cultural.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.ang.ce8",
+      "codi": "CE8",
+      "text": "Mediar entre diferents llengües, fent servir estratègies i coneixements senzills orientats a explicar conceptes o simplificar missatges, per transmetre informació de manera eficaç, clara i responsable.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.ang.c12.ca8.1",
+            "codi": "CA8.1",
+            "text": "Inferir i explicar textos, conceptes i comunicacions breus i senzilles en situacions de diversitat lingüística, social i cultural, mostrant respecte i empatia per les i els interlocutors i per les llengües emprades, i interès per participar en la solució de problemes d’intercomprensió i d’entesa en l’entorn proper.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.ang.c12.ca8.2",
+            "codi": "CA8.2",
+            "text": "Aplicar, de forma guiada, estratègies que ajudin a crear ponts i facilitin la comprensió i producció d’informació i la comunicació, adequades a les intencions comunicatives, utilitzant recursos i suports físics o digitals en funció de les necessitats de cada moment.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.ang.c34.ca8.1",
+            "codi": "CA8.1",
+            "text": "Inferir i explicar textos, conceptes i comunicacions breus i senzilles en situacions de diversitat lingüística, social i cultural, mostrant respecte i empatia per les i els interlocutors i per les llengües emprades, i participant en la solució de problemes d’intercomprensió i d’entesa en l’entorn.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.ang.c34.ca8.2",
+            "codi": "CA8.2",
+            "text": "Aplicar estratègies que ajudin a crear ponts, facilitin la comunicació i serveixin per explicar i simplificar textos, conceptes i missatges, i que siguin adequades a les intencions comunicatives, les característiques contextuals i la tipologia textual, usant recursos i suports físics o digitals en funció de les necessitats de cada moment.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.ang.ce9",
+      "codi": "CE9",
+      "text": "Ampliar i usar els repertoris lingüístics personals entre diferents llengües, reflexionant de manera crítica sobre el seu funcionament i prenent consciència de les estratègies i coneixements propis, per millorar la resposta a necessitats comunicatives concretes.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.ang.c12.ca9.1",
+            "codi": "CA9.1",
+            "text": "Comparar i contrastar les similituds i diferències entre diferents llengües reflexionant de manera progressivament autònoma sobre el seu funcionament.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.ang.c12.ca9.2",
+            "codi": "CA9.2",
+            "text": "Utilitzar i diferenciar els coneixements i estratègies de millora de la pròpia capacitat de comunicar i d’aprendre la llengua estrangera, amb suport d’altres participants i de suports analògics i digitals.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.ang.c12.ca9.3",
+            "codi": "CA9.3",
+            "text": "Identificar i registrar, seguint models, els progressos i dificultats d’aprenentatge de la llengua estrangera, seleccionant de forma guiada les estratègies més eficaces per superar aquestes dificultats i progressar en el seu aprenentatge, realitzant activitats d’autoavaluació i coavaluació, fent-los explícits i compartint-los.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.ang.c34.ca9.1",
+            "codi": "CA9.1",
+            "text": "Comparar i argumentar les similituds i diferències entre diferents llengües reflexionant de manera progressivament autònoma sobre el seu funcionament.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.ang.c34.ca9.2",
+            "codi": "CA9.2",
+            "text": "Utilitzar de forma creativa estratègies i coneixements de millora de la pròpia capacitat de comunicar i d’aprendre la llengua estrangera, amb suport d’altres participants i de suports analògics i digitals.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.ang.c34.ca9.3",
+            "codi": "CA9.3",
+            "text": "Registrar i reflexionar sobre els progressos i dificultats d’aprenentatge de la llengua estrangera, seleccionant les estratègies més eficaces per superar aquestes dificultats i consolidar el seu aprenentatge, realitzant activitats de planificació del propi aprenentatge, autoavaluació i coavaluació, fent-los explícits i compartint-los.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.ang.ce10",
+      "codi": "CE10",
+      "text": "Posar al servei de la convivència democràtica, la resolució dialogada dels conflictes i la igualtat de drets de totes les persones, les pròpies pràctiques comunicatives, utilitzant un llenguatge no discriminatori i desterrant els abusos de poder a través de la paraula, per afavorir un ús eficaç, ètic i democràtic del llenguatge.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.ang.c12.ca10.1",
+            "codi": "CA10.1",
+            "text": "Identificar i rebutjar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals que regeixen la comunicació entre les persones.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.ang.c12.ca10.2",
+            "codi": "CA10.2",
+            "text": "Utilitzar estratègies per a la resolució dialogada dels conflictes i la recerca de consensos tant en l’àmbit personal com educatiu i social.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.ang.c34.ca10.1",
+            "codi": "CA10.1",
+            "text": "Identificar i rebutjar els usos discriminatoris de la llengua, els abusos de poder a través de la paraula i els usos manipuladors del llenguatge a partir de la reflexió i l’anàlisi dels elements lingüístics, textuals i discursius utilitzats, així com dels elements no verbals de la comunicació.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.ang.c34.ca10.2",
+            "codi": "CA10.2",
+            "text": "Utilitzar estratègies per a la resolució dialogada dels conflictes i la recerca de consensos, tant en l’àmbit personal com educatiu i social.",
+            "clau_origen": "ESO34"
           }
         ]
       }
     }
   ],
-  "sabers_basics": {
-    "1r_3r": {
-      "comunicacio": [
-        "Situacions comunicatives quotidianes: salutacions, presentacions, compres, transport, lleure",
-        "Registres formals i informals en la comunicació oral i escrita",
-        "Estratègies d'interacció: demanar torn, aclarir malentesos, reformular",
-        "Recursos paraverbals i no verbals en la comunicació oral",
-        "Convencions socials i culturals en la comunicació en anglès",
-        "Comunicació digital: missatge de text, correu electrònic, xat"
-      ],
-      "comprensio": [
-        "Estratègies de comprensió oral: anticipació, deducció, inferència per context",
-        "Tipologia de textos orals: monòleg, diàleg, narració, exposició senzilla",
-        "Comprensió de textos audiovisuals autèntics adaptats al nivell A2-B1",
-        "Estratègies de lectura: skimming (idea global), scanning (informació específica)",
-        "Tipologia de textos escrits: narració, descripció, instrucció, carta, email, notícia",
-        "Reconeixement d'elements de cohesió: connectors de temps, causa, contrast, addició",
-        "Inferència de significat de paraules desconegudes per context",
-        "Comprensió de textos literaris senzills: contes, llegendes, narrativa juvenil adaptada"
-      ],
-      "produccio": [
-        "Producció oral: narrar fets passats i presents, descriure persones i llocs, expressar opinions",
-        "Pronunciació i entonació: sons vocàlics i consonàntics clau, accentuació de paraules",
-        "Producció escrita: email, ressenya senzilla, narració breu, descripció, instruccions",
-        "Planificació del text: pluja d'idees, guió, esborranys",
-        "Revisió bàsica: ortografia, puntuació, concordança subjecte-verb",
-        "Lèxic temàtic: família, escola, esports, menjar, viatges, tecnologia, medi ambient",
-        "Estructures gramaticals A2-B1: temps verbals principals (present, passat, futur), modals bàsics, veu passiva senzilla",
-        "Connectors bàsics: and, but, because, however, although, so, first, then, finally"
-      ],
-      "mediacio": [
-        "Transmissió oral breu d'informació entre anglès i català/castellà",
-        "Adaptació de missatges senzills a un altre destinatari",
-        "Identificació de diferències culturals bàsiques entre cultures anglòfones i la cultura pròpia",
-        "Ús de recursos de traducció i consulta com a suport a la mediació"
-      ],
-      "reflexio_linguistica": [
-        "Gramàtica de l'anglès: temps verbals (present simple, present continu, past simple, past continu, present perfect, will, going to)",
-        "Modals: can, could, may, might, must, should, have to",
-        "Articles determinats i indeterminats; plurals regulars i irregulars",
-        "Adjectius i adverbis: comparatius i superlatius",
-        "Pronoms personals, reflexius, relatius (who, which, that)",
-        "Oracions condicionals tipus 0, 1 i 2",
-        "Questions directes i indirectes; tag questions",
-        "Preposicions de temps, lloc i moviment",
-        "Formació de paraules: prefixos i sufixos comuns en anglès",
-        "Similituds i diferències entre l'anglès i les altres llengües del repertori personal",
-        "Varietats de l'anglès: britànic, americà, australià; diferències bàsiques",
-        "Estratègies d'aprenentatge autònom: ús del diccionari, de la gramàtica, de recursos digitals"
-      ]
-    },
-    "4t": {
-      "comunicacio": [
-        "Comunicació en contextos formals: debats, entrevistes, presentacions acadèmiques",
-        "Comunicació intercultural: negociació del significat, mediació, gestió de malentesos culturals",
-        "Comunicació digital avançada: blogs, fòrums, xarxes socials, videoconferències",
-        "Anàlisi crítica de la comunicació: biaix, manipulació, propaganda"
-      ],
-      "comprensio": [
-        "Comprensió de textos orals i escrits de complexitat B1-B2",
-        "Lectura crítica i interpretativa: avaluació d'arguments, identificació de punts de vista",
-        "Textos literaris en anglès: novel·la, poesia, drama (adaptats o originals de nivell B1-B2)",
-        "Anàlisi de textos periodístics, científics i acadèmics en anglès",
-        "Comprensió de referents culturals específics de les cultures anglòfones"
-      ],
-      "produccio": [
-        "Producció oral elaborada: discurs argumentatiu, debat, exposició multimodal",
-        "Producció escrita avançada: assaig, informe, article d'opinió, narració complexa",
-        "Estil i adequació al gènere: convencions formals del text acadèmic en anglès",
-        "Gramàtica avançada: oracions condicionals tipus 3, subjuntiu, veu passiva complexa",
-        "Estructures de cohesió avançades: referència, substitució, connectors sofisticats",
-        "Lèxic acadèmic i especialitzat; col·locacions i expressions idiomàtiques"
-      ],
-      "mediacio": [
-        "Mediació oral i escrita entre anglès i altres llenguatge en contexts complexos",
-        "Resum, paràfrasi i síntesi de textos llargs o especialitzats",
-        "Mediació intercultural: explicació de referents culturals, adaptació de missatges",
-        "Ús de l'anglès com a lingua franca en projectes internacionals"
-      ],
-      "reflexio_linguistica": [
-        "Gramàtica avançada de l'anglès: gerundis i infinitius, construccions passives complexes",
-        "Discurs reportat: oracions de relatiu amb preposicions, inversió estilística",
-        "Oracions de relatiu especificatives i explicatives; cleft sentences",
-        "Anàlisi contrastiva: anglès versus altres llenguatge del repertori de l'alumne",
-        "Evolució de la llengua anglesa i la seva expansió com a llengua global",
-        "Planificació autònoma de l'aprenentatge lingüístic: portfoli lingüístic, metes personals",
-        "Ús crític de les tecnologies digitals per a l'aprenentatge de l'anglès"
-      ]
-    }
-  },
   "blocs_sabers": [
-    "comunicacio",
-    "comprensio",
-    "produccio",
-    "mediacio",
-    "reflexio_linguistica"
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "Les llengües i els seus parlants",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "introduccio": "Aplicació d’estratègies de producció, comprensió i anàlisi crítica de textos orals, escrits i multimodals de diferents àmbits amb atenció conjunta als aspectes següents:"
+    },
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "Les llengües i els seus parlants",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "introduccio": "Aplicació d’estratègies de producció, comprensió i anàlisi crítica de textos orals, escrits i multimodals de diferents àmbits amb atenció conjunta als aspectes següents:"
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
+      "introduccio": null
+    }
+  ],
+  "sabers": [
+    {
+      "cicle": "general",
+      "contingut": "Els sabers, entesos com el conjunt de coneixements, destreses, valors i actituds, es formulen amb relació a contextos on es pot desenvolupar el seu aprenentatge competencial. Els i les docents poden incorporar contextos alternatius si ho consideren pertinent. Per tal de facilitar els aprenentatges i el desenvolupament de les competències específiques corresponents, el professorat pot valorar la possibilitat d’organitzar els sabers de la matèria, o de les diferents matèries coordinades en un àmbit, a partir de situacions. Les situacions permeten programar el curs de qualsevol nivell, matèria o àmbit a partir d’una col·lecció o seqüència de reptes, contextos, circumstàncies del món real, dels quals deriven preguntes que cal contestar i que entrellacen els sabers, és a dir, els coneixements, les destreses, els valors i les actituds amb les capacitats que sustenten l’enfocament competencial dels aprenentatges. Això modifica la planificació habitual d’adquisició de sabers i competències basada en la lògica acadèmica pròpia de les àrees de coneixement o matèries, plasmada en la seqüència tradicional dels temes disciplinaris. Es pretén acostar-se a la lògica de l’aprenent per donar sentit als seus aprenentatges basant-se en la seqüència de contextos rellevants plasmats en les situacions. Primer i segon curs Les llengües i els seus parlants - Anàlisi i valoració de la llengua estrangera com a mitjà de comunicació interpersonal i internacional, font d’informació, i com a eina per a l’enriquiment personal, en situacions de la vida quotidiana i acadèmica. - Interès en la realització d’intercanvis comunicatius a través de diferents mitjans amb parlants o estudiants de la llengua estrangera, per al desenvolupament i millora de l’aprenentatge de la llengua. - Explicació i anàlisi d’aspectes socioculturals i sociolingüístics bàsics relatius a la vida quotidiana, les condicions de vida i les relacions interpersonals; convencions socials bàsiques; llenguatge no verbal, cortesia lingüística i etiqueta digital; cultura, costums i valors propis de països on es parla la llengua estrangera. - Aplicació d’estratègies bàsiques per entendre i apreciar la diversitat lingüística, cultural i artística, atenent a valors ecològics, socials i democràtics, en escenaris presencials, híbrids i en línia. Comunicació Aplicació d’estratègies de producció, comprensió i anàlisi crítica de textos orals, escrits i multimodals de diferents àmbits amb atenció conjunta als aspectes següents: ● Context - Anàlisi dels components de fet comunicatiu: grau de formalitat de la situació i caràcter públic o privat; distància social entre els interlocutors; propòsits comunicatius i interpretació d’intencions; canal de comunicació i elements no verbals de la comunicació, en situacions d’aula, de la vida quotidiana i dels mitjans de comunicació. ● Gèneres discursius - Anàlisi i ús de models contextuals i gèneres discursius bàsics en la comprensió, producció i coproducció de textos orals, escrits i multimodals, breus i senzills, literaris i no literaris: característiques i reconeixement del context (participants i situació), expectatives generades pel context; organització i estructuració segons el gènere, la funció textual i l’estructura. ● Processos - Desenvolupament progressiu de l’autoconfiança. Valoració de l’error com a instrument de millora i proposta de reparació en qualsevol tipus de situació d’aprenentatge de la llengua (formal, no formal, informal). - Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses, en situacions comunicatives informals, semiformals, no formals i formals. - Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals, escrits i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses, identificar informació rellevant, realitzar inferències, determinar l’actitud i el propòsit del parlant, en situacions comunicatives informals, semiformals, no formals i formals. - Utilització d’eines analògiques i digitals d’ús comú per a la comprensió, producció i coproducció oral, escrita i multimodal; i plataformes virtuals d’interacció i col·laboració educativa (aules virtuals, videoconferències, eines digitals col·laboratives...) per a l’aprenentatge, la comunicació i el desenvolupament de projectes amb parlants o estudiants de la llengua estrangera. - Anàlisi i ús de funcions comunicatives bàsiques adequades a l’àmbit i al context comunicatiu: salutacions, comiats i presentacions; descripció de persones, objectes i llocs; situar esdeveniments en el temps; situar objectes, persones i llocs en l’espai; petició i intercanvi d’informació sobre qüestions quotidianes; instruccions i ordres; oferir, acceptar i rebutjar ajuda, proposicions o suggeriments; expressar parcialment el gust o l’interès i emocions bàsiques; narració d’esdeveniments passats, descripció de situacions presents, i expressió de successos futurs; expressar l’opinió i la possibilitat. - Identificació i respecte de l’autoria de les fonts consultades i els continguts utilitzats, en contextos personals, socials i acadèmics. - Cerca d’informació que impliqui l’ús de recursos per a l’aprenentatge i estratègies bàsiques: diccionaris, llibres de consulta, biblioteques, recursos digitals i informàtics, etc. en contextos de l’àmbit personal i acadèmic. ● Reconeixement, anàlisi i ús discursiu dels elements lingüístics - Identificació, reflexió i aplicació de convencions i estratègies conversacionals bàsiques, en format síncron o asíncron, per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, demanar i donar aclariments i explicacions, reformular, comparar i contrastar, resumir, col·laborar, debatre, etc. - Anàlisi i utilització d’unitats lingüístiques bàsiques i significats associats a aquestes unitats tals com l’expressió de l’entitat i les seves propietats, quantitat i qualitat, l’espai i les relacions espacials, el temps i les relacions temporals, l’afirmació, la negació, la interrogació i l’exclamació, relacions lògiques bàsiques en situacions personals, socials i acadèmiques. - Anàlisi i ús de lèxic d’ús comú i d’interès per a l’alumnat, relatiu a la identificació personal, relacions interpersonals, llocs i entorns propers, oci i temps lliure, vida quotidiana, salut i activitat física, habitatge i llar, clima i entorn natural, tecnologies de la informació i la comunicació, tenint en compte la perspectiva de gènere. - Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals. - Inferència i aplicació de convencions ortogràfiques bàsiques i significats i intencions comunicatives associats als formats, patrons i elements gràfics, inclosos els recursos i plataformes digitals. Educació literària - Implicació en la lectura de manera progressivament autònoma a partir d’una preselecció de textos variats que incloguin obres d’autores i autors. Reflexió sobre els textos i sobre la pròpia pràctica de lectura sustentada en models. - Selecció d’obres variades que incloguin autores i autors de manera orientada a partir de l’exploració guiada de la biblioteca escolar i pública disponible. - Aplicació d’estratègies de presa de consciència dels propis gustos i identitat lectora, en l’àmbit personal i social (lectures compartides). - Expressió, a través de models comentats a l’aula o bé aportats per l’alumnat, de l’experiència lectora i de diferents formes d’apropiació i recreació dels textos llegits. - Aplicació d’estratègies de mobilització de l’experiència personal i lectora que permetin establir vincles entre l’obra llegida i aspectes de l’actualitat, així com amb altres textos i manifestacions artístiques, en l’àmbit personal i en conversa a l’aula. - Aplicació d’estratègies per a la recomanació de les lectures, en suports variats o bé oralment entre iguals. Reflexió sobre la llengua - Desenvolupament dels coneixements, destreses i actituds que permetin detectar i col·laborar en activitats de mediació en situacions quotidianes senzilles. - Aplicació d’estratègies i tècniques per respondre eficaçment a una necessitat comunicativa bàsica i concreta de manera entenedora, tot i les limitacions derivades del nivell de competència en la llengua estrangera i en les llengües familiars, en comunicacions orals, escrites i multimodals. - Aplicació d’estratègies bàsiques per identificar, organitzar, retenir, recuperar i utilitzar creativament unitats lingüístiques (lèxic, morfosintaxi, patrons sonors, etc.) a partir de l’ús tàctic dels coneixements que es tenen de les llengües, i les seves varietats, i que conformen el repertori lingüístic, de forma autònoma. - Aplicació d’estratègies i eines bàsiques d’autoavaluació i coavaluació, analògiques i digitals, individuals i cooperatives, per al desenvolupament, regulació i millora del procés d’aprenentatge de la llengua. - Ús d’estructures morfosintàctiques i de lèxic adequat, tot reflexionant sobre els processos comunicatius implicats, amb la utilització del metallenguatge específic. - Aplicació dels coneixements de les diferents llengües del repertori lingüístic com a eina d’aprenentatge de la llengua estrangera. Tercer i quart curs Les llengües i els seus parlants - Anàlisi i valoració de la llengua estrangera com a mitjà de comunicació interpersonal i internacional, font d’informació, i com a eina de participació social i d’enriquiment personal, en situacions de la vida personal, social i acadèmica, incloses les xarxes socials i els mitjans de comunicació. - Interès i iniciativa en la realització d’intercanvis comunicatius a través de diferents mitjans amb parlants o estudiants de la llengua estrangera per al desenvolupament i millora de l’aprenentatge de la llengua. - Anàlisi i valoració d’aspectes socioculturals i sociolingüístics d’ús comú relatius a la vida quotidiana, les condicions de vida i les relacions interpersonals; convencions socials d’ús comú; llenguatge no verbal, cortesia lingüística i etiqueta digital; cultura, normes, actituds, costums i valors propis de països on es parla la llengua estrangera. - Aplicació d’estratègies d’ús comú per entendre i apreciar la diversitat lingüística, cultural i artística, atenent a valors ecològics, socials i democràtics en escenaris presencials, híbrids i en línia. Comunicació Aplicació d’estratègies de producció, comprensió i anàlisi crítica de textos orals, escrits i multimodals de diferents àmbits amb atenció conjunta als aspectes següents: ● Context - Anàlisi dels components de fet comunicatiu: grau de formalitat de la situació i caràcter públic o privat; distància social entre els interlocutors; propòsits comunicatius i interpretació d’intencions; canal de comunicació i elements no verbals de la comunicació, en situacions d’aula, de la vida quotidiana i dels mitjans de comunicació. ● Gèneres discursius - Anàlisi, argumentació i ús de models contextuals i gèneres discursius d’ús comú en la comprensió, producció i coproducció de textos orals, escrits i multimodals, breus i senzills, literaris i no literaris: característiques i reconeixement del context (participants i situació), expectatives generades pel context; organització i estructuració segons el gènere, la funció textual i l’estructura. ● Processos - Desenvolupament de l’autoconfiança i iniciativa. Valoració de l’error com a part integrant del procés d’aprenentatge de la llengua. - Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals. - Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals, escrits i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses identificar informació rellevant, realitzar inferències, determinar l’actitud i el propòsit del parlant, en situacions comunicatives informals, semiformals, no formals i formals. - Utilització d’eines analògiques i digitals d’ús comú per a la comprensió, producció i coproducció oral, escrita i multimodal; i plataformes virtuals d’interacció i col·laboració educativa (aules virtuals, videoconferències, eines digitals col·laboratives...) per a l’aprenentatge, la comunicació i el desenvolupament de projectes amb parlants o estudiants de la llengua estrangera. - Anàlisi, argumentació i ús de funcions comunicatives d’ús comú adequades a l’àmbit i al context comunicatiu: salutacions, comiats i presentacions; descripció i caracterització de persones, objectes, llocs, fenòmens i esdeveniments; situar esdeveniments en el temps; situar objectes, persones i llocs en l’espai; petició i intercanvi d’informació sobre qüestions quotidianes; instruccions i ordres; oferir, acceptar i rebutjar ajuda, proposicions o suggeriments; expressar parcialment el gust o l’interès i emocions; narració d’esdeveniments passats, descripció de situacions presents, i expressió de successos futurs; expressar l’opinió i la possibilitat; argumentacions senzilles; realitzar hipòtesis i suposicions; expressar la possibilitat, la incertesa i el dubte; reformular i resumir. - Respecte a la propietat intel·lectual i drets d’autor sobre les fonts consultades i continguts utilitzats, en contextos personals, socials i acadèmics. - Cerca i selecció d’informació que impliqui l’ús de recursos per a l’aprenentatge i estratègies d’ús comú: diccionaris, llibres de consulta, biblioteques, recursos digitals i informàtics, etc., en contextos de l’àmbit personal, acadèmic i social diversos. ● Reconeixement, anàlisi i ús discursiu dels elements lingüístics - Anàlisi i aplicació de convencions i estratègies conversacionals d’ús comú, en format síncron o asíncron, per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, demanar i donar aclariments i explicacions, reformular, comparar i contrastar, resumir, col·laborar, debatre, etc. - Anàlisi, valoració i utilització d’unitats lingüístiques d’ús comú i significats associats a aquestes unitats tals com l’expressió de l’entitat i les seves propietats, quantitat i qualitat, l’espai i les relacions espacials, el temps i les relacions temporals, l’afirmació, la negació, la interrogació i l’exclamació, relacions lògiques habituals, en situacions personals, socials i acadèmiques. - Anàlisi, valoració i ús de lèxic d’ús comú i d’interès per a l’alumnat, relatiu a la identificació personal, relacions interpersonals, llocs i entorns, oci i temps lliure, salut i activitat física, vida quotidiana, habitatge i llar, clima i entorn natural, tecnologies de la informació i la comunicació, sistema escolar i formació, tenint en compte la perspectiva de gènere. - Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals. - Anàlisi i aplicació de convencions ortogràfiques d’ús comú i significats i intencions comunicatives associats als formats, patrons i elements gràfics. Educació literària - Implicació en la lectura de manera progressivament autònoma i reflexió sobre els textos llegits i sobre la pròpia pràctica de lectura. - Selecció, de manera progressivament autònoma, d’obres variades que incloguin autores i autors a partir de la utilització autònoma de la biblioteca escolar i pública disponible. - Aplicació d’estratègies de presa de consciència i verbalització dels propis gustos i identitat lectora en l’àmbit personal i social (lectures compartides). - Expressió de l’experiència lectora i de diferents formes d’apropiació i recreació dels textos llegits, en el context personal i social (converses a l’aula. - Aplicació d’estratègies de mobilització de l’experiència personal, lectora i cultural que permetin establir vincles de manera argumentada entre l’obra llegida i aspectes de l’actualitat, així com amb altres textos i manifestacions artístiques. - Aplicació d’estratègies per a la recomanació de les lectures en suports variats o bé oralment entre iguals, emmarcant de manera bàsica les obres en els gèneres i subgèneres literaris. Reflexió sobre la llengua - Desenvolupament dels coneixements, destreses i actituds que permeten dur a terme activitats de mediació en situacions informals, semiformals, no formals i formals. - Aplicació d’estratègies i tècniques per respondre eficaçment i amb nivells creixents de fluïdesa, adequació i correcció a una necessitat comunicativa concreta tot i les limitacions derivades del nivell de competència en la llengua estrangera i en les llengües familiars, en comunicacions orals, escrites i multimodals. - Aplicació d’estratègies d’ús comú per identificar, organitzar, retenir, recuperar i utilitzar creativament unitats lingüístiques (lèxic, morfosintaxi, patrons sonors, etc.), a partir de l’ús tàctic dels coneixements que es tenen de les llengües, i les seves varietats, i que conformen el repertori lingüístic, de forma autònoma. - Aplicació d’estratègies i eines d’ús comú per a l’autoavaluació, la coavaluació i l’autoreparació, analògiques i digitals, individuals i cooperatives que permetin el desenvolupament, la regulació i la millora del procés d’aprenentatge de la llengua. - Ús d’estructures morfosintàctiques i de lèxic adequat, tot reflexionant sobre els processos comunicatius implicats, amb la utilització del metallenguatge específic. - Aplicació dels coneixements de les diferents llengües del repertori lingüístic com a eina d’aprenentatge de la llengua estrangera."
+    }
   ],
   "sabers_items": [
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
+      "id": "eso.ang.c12.s.b01.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Situacions comunicatives quotidianes: salutacions, presentacions, compres, transport, lleure",
-      "nivell_norm": "ESO_C1",
+      "text": "Anàlisi i valoració de la llengua estrangera com a mitjà de comunicació interpersonal i internacional, font d’informació, i com a eina per a l’enriquiment personal, en situacions de la vida quotidiana i acadèmica",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
+      "id": "eso.ang.c12.s.b01.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Registres formals i informals en la comunicació oral i escrita",
-      "nivell_norm": "ESO_C1",
+      "text": "Interès en la realització d’intercanvis comunicatius a través de diferents mitjans amb parlants o estudiants de la llengua estrangera, per al desenvolupament i millora de l’aprenentatge de la llengua",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
+      "id": "eso.ang.c12.s.b01.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Estratègies d'interacció: demanar torn, aclarir malentesos, reformular",
-      "nivell_norm": "ESO_C1",
+      "text": "Explicació i anàlisi d’aspectes socioculturals i sociolingüístics bàsics relatius a la vida quotidiana, les condicions de vida i les relacions interpersonals; convencions socials bàsiques; llenguatge no verbal, cortesia lingüística i etiqueta digital; cultura, costums i valors propis de països on es parla la llengua estrangera",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
+      "id": "eso.ang.c12.s.b01.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Recursos paraverbals i no verbals en la comunicació oral",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies bàsiques per entendre i apreciar la diversitat lingüística, cultural i artística, atenent a valors ecològics, socials i democràtics, en escenaris presencials, híbrids i en línia",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
-      "subapartat": null,
-      "text": "Convencions socials i culturals en la comunicació en anglès",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Context",
+      "text": "Anàlisi dels components de fet comunicatiu: grau de formalitat de la situació i caràcter públic o privat; distància social entre els interlocutors; propòsits comunicatius i interpretació d’intencions; canal de comunicació i elements no verbals de la comunicació, en situacions d’aula, de la vida quotidiana i dels mitjans de comunicació",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comunicacio",
-      "subapartat": null,
-      "text": "Comunicació digital: missatge de text, correu electrònic, xat",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Gèneres discursius",
+      "text": "Anàlisi i ús de models contextuals i gèneres discursius bàsics en la comprensió, producció i coproducció de textos orals, escrits i multimodals, breus i senzills, literaris i no literaris: característiques i reconeixement del context (participants i situació), expectatives generades pel context; organització i estructuració segons el gènere, la funció textual i l’estructura",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Estratègies de comprensió oral: anticipació, deducció, inferència per context",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Desenvolupament progressiu de l’autoconfiança. Valoració de l’error com a instrument de millora i proposta de reparació en qualsevol tipus de situació d’aprenentatge de la llengua (formal, no formal, informal)",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Tipologia de textos orals: monòleg, diàleg, narració, exposició senzilla",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses, en situacions comunicatives informals, semiformals, no formals i formals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Comprensió de textos audiovisuals autèntics adaptats al nivell A2-B1",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals, escrits i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses, identificar informació rellevant, realitzar inferències, determinar l’actitud i el propòsit del parlant, en situacions comunicatives informals, semiformals, no formals i formals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Estratègies de lectura: skimming (idea global), scanning (informació específica)",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Utilització d’eines analògiques i digitals d’ús comú per a la comprensió, producció i coproducció oral, escrita i multimodal; i plataformes virtuals d’interacció i col·laboració educativa (aules virtuals, videoconferències, eines digitals col·laboratives...) per a l’aprenentatge, la comunicació i el desenvolupament de projectes amb parlants o estudiants de la llengua estrangera",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Tipologia de textos escrits: narració, descripció, instrucció, carta, email, notícia",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.07",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Anàlisi i ús de funcions comunicatives bàsiques adequades a l’àmbit i al context comunicatiu: salutacions, comiats i presentacions; descripció de persones, objectes i llocs; situar esdeveniments en el temps; situar objectes, persones i llocs en l’espai; petició i intercanvi d’informació sobre qüestions quotidianes; instruccions i ordres; oferir, acceptar i rebutjar ajuda, proposicions o suggeriments; expressar parcialment el gust o l’interès i emocions bàsiques; narració d’esdeveniments passats, descripció de situacions presents, i expressió de successos futurs; expressar l’opinió i la possibilitat",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Reconeixement d'elements de cohesió: connectors de temps, causa, contrast, addició",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.08",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Identificació i respecte de l’autoria de les fonts consultades i els continguts utilitzats, en contextos personals, socials i acadèmics",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Inferència de significat de paraules desconegudes per context",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.09",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Cerca d’informació que impliqui l’ús de recursos per a l’aprenentatge i estratègies bàsiques: diccionaris, llibres de consulta, biblioteques, recursos digitals i informàtics, etc. en contextos de l’àmbit personal i acadèmic",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Comprensió de textos literaris senzills: contes, llegendes, narrativa juvenil adaptada",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.10",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Identificació, reflexió i aplicació de convencions i estratègies conversacionals bàsiques, en format síncron o asíncron, per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, demanar i donar aclariments i explicacions, reformular, comparar i contrastar, resumir, col·laborar, debatre, etc.",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Producció oral: narrar fets passats i presents, descriure persones i llocs, expressar opinions",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.11",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi i utilització d’unitats lingüístiques bàsiques i significats associats a aquestes unitats tals com l’expressió de l’entitat i les seves propietats, quantitat i qualitat, l’espai i les relacions espacials, el temps i les relacions temporals, l’afirmació, la negació, la interrogació i l’exclamació, relacions lògiques bàsiques en situacions personals, socials i acadèmiques",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Pronunciació i entonació: sons vocàlics i consonàntics clau, accentuació de paraules",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.12",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi i ús de lèxic d’ús comú i d’interès per a l’alumnat, relatiu a la identificació personal, relacions interpersonals, llocs i entorns propers, oci i temps lliure, vida quotidiana, salut i activitat física, habitatge i llar, clima i entorn natural, tecnologies de la informació i la comunicació, tenint en compte la perspectiva de gènere",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Producció escrita: email, ressenya senzilla, narració breu, descripció, instruccions",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.13",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Planificació del text: pluja d'idees, guió, esborranys",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.ang.c12.s.b02.14",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Inferència i aplicació de convencions ortogràfiques bàsiques i significats i intencions comunicatives associats als formats, patrons i elements gràfics, inclosos els recursos i plataformes digitals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
+      "id": "eso.ang.c12.s.b03.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Revisió bàsica: ortografia, puntuació, concordança subjecte-verb",
-      "nivell_norm": "ESO_C1",
+      "text": "Implicació en la lectura de manera progressivament autònoma a partir d’una preselecció de textos variats que incloguin obres d’autores i autors. Reflexió sobre els textos i sobre la pròpia pràctica de lectura sustentada en models",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
+      "id": "eso.ang.c12.s.b03.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Lèxic temàtic: família, escola, esports, menjar, viatges, tecnologia, medi ambient",
-      "nivell_norm": "ESO_C1",
+      "text": "Selecció d’obres variades que incloguin autores i autors de manera orientada a partir de l’exploració guiada de la biblioteca escolar i pública disponible",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
+      "id": "eso.ang.c12.s.b03.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Estructures gramaticals A2-B1: temps verbals principals (present, passat, futur), modals bàsics, veu passiva senzilla",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies de presa de consciència dels propis gustos i identitat lectora, en l’àmbit personal i social (lectures compartides)",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "produccio",
+      "id": "eso.ang.c12.s.b03.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Connectors bàsics: and, but, because, however, although, so, first, then, finally",
-      "nivell_norm": "ESO_C1",
+      "text": "Expressió, a través de models comentats a l’aula o bé aportats per l’alumnat, de l’experiència lectora i de diferents formes d’apropiació i recreació dels textos llegits",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "mediacio",
+      "id": "eso.ang.c12.s.b03.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Transmissió oral breu d'informació entre anglès i català/castellà",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies de mobilització de l’experiència personal i lectora que permetin establir vincles entre l’obra llegida i aspectes de l’actualitat, així com amb altres textos i manifestacions artístiques, en l’àmbit personal i en conversa a l’aula",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "mediacio",
+      "id": "eso.ang.c12.s.b03.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Adaptació de missatges senzills a un altre destinatari",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies per a la recomanació de les lectures, en suports variats o bé oralment entre iguals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "mediacio",
+      "id": "eso.ang.c12.s.b04.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Identificació de diferències culturals bàsiques entre cultures anglòfones i la cultura pròpia",
-      "nivell_norm": "ESO_C1",
+      "text": "Desenvolupament dels coneixements, destreses i actituds que permetin detectar i col·laborar en activitats de mediació en situacions quotidianes senzilles",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "mediacio",
+      "id": "eso.ang.c12.s.b04.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Ús de recursos de traducció i consulta com a suport a la mediació",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies i tècniques per respondre eficaçment a una necessitat comunicativa bàsica i concreta de manera entenedora, tot i les limitacions derivades del nivell de competència en la llengua estrangera i en les llengües familiars, en comunicacions orals, escrites i multimodals",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
+      "id": "eso.ang.c12.s.b04.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Gramàtica de l'anglès: temps verbals (present simple, present continu, past simple, past continu, present perfect, will, going to)",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies bàsiques per identificar, organitzar, retenir, recuperar i utilitzar creativament unitats lingüístiques (lèxic, morfosintaxi, patrons sonors, etc.) a partir de l’ús tàctic dels coneixements que es tenen de les llengües, i les seves varietats, i que conformen el repertori lingüístic, de forma autònoma",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
+      "id": "eso.ang.c12.s.b04.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Modals: can, could, may, might, must, should, have to",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació d’estratègies i eines bàsiques d’autoavaluació i coavaluació, analògiques i digitals, individuals i cooperatives, per al desenvolupament, regulació i millora del procés d’aprenentatge de la llengua",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
+      "id": "eso.ang.c12.s.b04.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Articles determinats i indeterminats; plurals regulars i irregulars",
-      "nivell_norm": "ESO_C1",
+      "text": "Ús d’estructures morfosintàctiques i de lèxic adequat, tot reflexionant sobre els processos comunicatius implicats, amb la utilització del metallenguatge específic",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
+      "id": "eso.ang.c12.s.b04.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Adjectius i adverbis: comparatius i superlatius",
-      "nivell_norm": "ESO_C1",
+      "text": "Aplicació dels coneixements de les diferents llengües del repertori lingüístic com a eina d’aprenentatge de la llengua estrangera",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Pronoms personals, reflexius, relatius (who, which, that)",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Oracions condicionals tipus 0, 1 i 2",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Questions directes i indirectes; tag questions",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Preposicions de temps, lloc i moviment",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Formació de paraules: prefixos i sufixos comuns en anglès",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Similituds i diferències entre l'anglès i les altres llengües del repertori personal",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Varietats de l'anglès: britànic, americà, australià; diferències bàsiques",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
-      "nivell": "1r_3r",
-      "bloc": "reflexio_linguistica",
-      "subapartat": null,
-      "text": "Estratègies d'aprenentatge autònom: ús del diccionari, de la gramàtica, de recursos digitals",
-      "nivell_norm": "ESO_C1",
-      "academic_avancat": false
-    },
-    {
+      "id": "eso.ang.c34.s.b01.01",
       "nivell": "4t",
-      "bloc": "comunicacio",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Comunicació en contextos formals: debats, entrevistes, presentacions acadèmiques",
-      "nivell_norm": "ESO_C2",
+      "text": "Anàlisi i valoració de la llengua estrangera com a mitjà de comunicació interpersonal i internacional, font d’informació, i com a eina de participació social i d’enriquiment personal, en situacions de la vida personal, social i acadèmica, incloses les xarxes socials i els mitjans de comunicació",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b01.02",
       "nivell": "4t",
-      "bloc": "comunicacio",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Comunicació intercultural: negociació del significat, mediació, gestió de malentesos culturals",
-      "nivell_norm": "ESO_C2",
+      "text": "Interès i iniciativa en la realització d’intercanvis comunicatius a través de diferents mitjans amb parlants o estudiants de la llengua estrangera per al desenvolupament i millora de l’aprenentatge de la llengua",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b01.03",
       "nivell": "4t",
-      "bloc": "comunicacio",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Comunicació digital avançada: blogs, fòrums, xarxes socials, videoconferències",
-      "nivell_norm": "ESO_C2",
+      "text": "Anàlisi i valoració d’aspectes socioculturals i sociolingüístics d’ús comú relatius a la vida quotidiana, les condicions de vida i les relacions interpersonals; convencions socials d’ús comú; llenguatge no verbal, cortesia lingüística i etiqueta digital; cultura, normes, actituds, costums i valors propis de països on es parla la llengua estrangera",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b01.04",
       "nivell": "4t",
-      "bloc": "comunicacio",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Les llengües i els seus parlants",
       "subapartat": null,
-      "text": "Anàlisi crítica de la comunicació: biaix, manipulació, propaganda",
-      "nivell_norm": "ESO_C2",
+      "text": "Aplicació d’estratègies d’ús comú per entendre i apreciar la diversitat lingüística, cultural i artística, atenent a valors ecològics, socials i democràtics en escenaris presencials, híbrids i en línia",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.01",
       "nivell": "4t",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Comprensió de textos orals i escrits de complexitat B1-B2",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Context",
+      "text": "Anàlisi dels components de fet comunicatiu: grau de formalitat de la situació i caràcter públic o privat; distància social entre els interlocutors; propòsits comunicatius i interpretació d’intencions; canal de comunicació i elements no verbals de la comunicació, en situacions d’aula, de la vida quotidiana i dels mitjans de comunicació",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.02",
       "nivell": "4t",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Lectura crítica i interpretativa: avaluació d'arguments, identificació de punts de vista",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Gèneres discursius",
+      "text": "Anàlisi, argumentació i ús de models contextuals i gèneres discursius d’ús comú en la comprensió, producció i coproducció de textos orals, escrits i multimodals, breus i senzills, literaris i no literaris: característiques i reconeixement del context (participants i situació), expectatives generades pel context; organització i estructuració segons el gènere, la funció textual i l’estructura",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.03",
       "nivell": "4t",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Textos literaris en anglès: novel·la, poesia, drama (adaptats o originals de nivell B1-B2)",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Desenvolupament de l’autoconfiança i iniciativa. Valoració de l’error com a part integrant del procés d’aprenentatge de la llengua",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.04",
       "nivell": "4t",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Anàlisi de textos periodístics, científics i acadèmics en anglès",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.05",
       "nivell": "4t",
-      "bloc": "comprensio",
-      "subapartat": null,
-      "text": "Comprensió de referents culturals específics de les cultures anglòfones",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Aplicació d’estratègies d’ús comú per a la planificació, execució, control i reparació de la comprensió, la producció i la coproducció de textos orals, escrits i multimodals, com ara reformular, comparar i contrastar, resumir, col·laborar, debatre, resoldre problemes i gestionar situacions compromeses identificar informació rellevant, realitzar inferències, determinar l’actitud i el propòsit del parlant, en situacions comunicatives informals, semiformals, no formals i formals",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.06",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Producció oral elaborada: discurs argumentatiu, debat, exposició multimodal",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Utilització d’eines analògiques i digitals d’ús comú per a la comprensió, producció i coproducció oral, escrita i multimodal; i plataformes virtuals d’interacció i col·laboració educativa (aules virtuals, videoconferències, eines digitals col·laboratives...) per a l’aprenentatge, la comunicació i el desenvolupament de projectes amb parlants o estudiants de la llengua estrangera",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.07",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Producció escrita avançada: assaig, informe, article d'opinió, narració complexa",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Anàlisi, argumentació i ús de funcions comunicatives d’ús comú adequades a l’àmbit i al context comunicatiu: salutacions, comiats i presentacions; descripció i caracterització de persones, objectes, llocs, fenòmens i esdeveniments; situar esdeveniments en el temps; situar objectes, persones i llocs en l’espai; petició i intercanvi d’informació sobre qüestions quotidianes; instruccions i ordres; oferir, acceptar i rebutjar ajuda, proposicions o suggeriments; expressar parcialment el gust o l’interès i emocions; narració d’esdeveniments passats, descripció de situacions presents, i expressió de successos futurs; expressar l’opinió i la possibilitat; argumentacions senzilles; realitzar hipòtesis i suposicions; expressar la possibilitat, la incertesa i el dubte; reformular i resumir",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.08",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Estil i adequació al gènere: convencions formals del text acadèmic en anglès",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Respecte a la propietat intel·lectual i drets d’autor sobre les fonts consultades i continguts utilitzats, en contextos personals, socials i acadèmics",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.09",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Gramàtica avançada: oracions condicionals tipus 3, subjuntiu, veu passiva complexa",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Processos",
+      "text": "Cerca i selecció d’informació que impliqui l’ús de recursos per a l’aprenentatge i estratègies d’ús comú: diccionaris, llibres de consulta, biblioteques, recursos digitals i informàtics, etc., en contextos de l’àmbit personal, acadèmic i social diversos",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.10",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Estructures de cohesió avançades: referència, substitució, connectors sofisticats",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi i aplicació de convencions i estratègies conversacionals d’ús comú, en format síncron o asíncron, per iniciar, mantenir i acabar la comunicació, prendre i cedir la paraula, demanar i donar aclariments i explicacions, reformular, comparar i contrastar, resumir, col·laborar, debatre, etc.",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.11",
       "nivell": "4t",
-      "bloc": "produccio",
-      "subapartat": null,
-      "text": "Lèxic acadèmic i especialitzat; col·locacions i expressions idiomàtiques",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi, valoració i utilització d’unitats lingüístiques d’ús comú i significats associats a aquestes unitats tals com l’expressió de l’entitat i les seves propietats, quantitat i qualitat, l’espai i les relacions espacials, el temps i les relacions temporals, l’afirmació, la negació, la interrogació i l’exclamació, relacions lògiques habituals, en situacions personals, socials i acadèmiques",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.12",
       "nivell": "4t",
-      "bloc": "mediacio",
-      "subapartat": null,
-      "text": "Mediació oral i escrita entre anglès i altres llenguatge en contexts complexos",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi, valoració i ús de lèxic d’ús comú i d’interès per a l’alumnat, relatiu a la identificació personal, relacions interpersonals, llocs i entorns, oci i temps lliure, salut i activitat física, vida quotidiana, habitatge i llar, clima i entorn natural, tecnologies de la informació i la comunicació, sistema escolar i formació, tenint en compte la perspectiva de gènere",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.13",
       "nivell": "4t",
-      "bloc": "mediacio",
-      "subapartat": null,
-      "text": "Resum, paràfrasi i síntesi de textos llargs o especialitzats",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Reconeixement, anàlisi i ús de patrons sonors, accentuals, rítmics i d’entonació d’ús comú, i significats i intencions comunicatives generals associades a aquests patrons, en situacions informals i semiformals",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b02.14",
       "nivell": "4t",
-      "bloc": "mediacio",
-      "subapartat": null,
-      "text": "Mediació intercultural: explicació de referents culturals, adaptació de missatges",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Comunicació",
+      "subapartat": "Reconeixement, anàlisi i ús discursiu dels elements lingüístics",
+      "text": "Anàlisi i aplicació de convencions ortogràfiques d’ús comú i significats i intencions comunicatives associats als formats, patrons i elements gràfics",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.01",
       "nivell": "4t",
-      "bloc": "mediacio",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Ús de l'anglès com a lingua franca en projectes internacionals",
-      "nivell_norm": "ESO_C2",
+      "text": "Implicació en la lectura de manera progressivament autònoma i reflexió sobre els textos llegits i sobre la pròpia pràctica de lectura",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.02",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Gramàtica avançada de l'anglès: gerundis i infinitius, construccions passives complexes",
-      "nivell_norm": "ESO_C2",
+      "text": "Selecció, de manera progressivament autònoma, d’obres variades que incloguin autores i autors a partir de la utilització autònoma de la biblioteca escolar i pública disponible",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.03",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Discurs reportat: oracions de relatiu amb preposicions, inversió estilística",
-      "nivell_norm": "ESO_C2",
+      "text": "Aplicació d’estratègies de presa de consciència i verbalització dels propis gustos i identitat lectora en l’àmbit personal i social (lectures compartides)",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.04",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Oracions de relatiu especificatives i explicatives; cleft sentences",
-      "nivell_norm": "ESO_C2",
+      "text": "Expressió de l’experiència lectora i de diferents formes d’apropiació i recreació dels textos llegits, en el context personal i social (converses a l’aula",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.05",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Anàlisi contrastiva: anglès versus altres llenguatge del repertori de l'alumne",
-      "nivell_norm": "ESO_C2",
+      "text": "Aplicació d’estratègies de mobilització de l’experiència personal, lectora i cultural que permetin establir vincles de manera argumentada entre l’obra llegida i aspectes de l’actualitat, així com amb altres textos i manifestacions artístiques",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b03.06",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Educació literària",
       "subapartat": null,
-      "text": "Evolució de la llengua anglesa i la seva expansió com a llengua global",
-      "nivell_norm": "ESO_C2",
+      "text": "Aplicació d’estratègies per a la recomanació de les lectures en suports variats o bé oralment entre iguals, emmarcant de manera bàsica les obres en els gèneres i subgèneres literaris",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b04.01",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Planificació autònoma de l'aprenentatge lingüístic: portfoli lingüístic, metes personals",
-      "nivell_norm": "ESO_C2",
+      "text": "Desenvolupament dels coneixements, destreses i actituds que permeten dur a terme activitats de mediació en situacions informals, semiformals, no formals i formals",
       "academic_avancat": false
     },
     {
+      "id": "eso.ang.c34.s.b04.02",
       "nivell": "4t",
-      "bloc": "reflexio_linguistica",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
       "subapartat": null,
-      "text": "Ús crític de les tecnologies digitals per a l'aprenentatge de l'anglès",
-      "nivell_norm": "ESO_C2",
+      "text": "Aplicació d’estratègies i tècniques per respondre eficaçment i amb nivells creixents de fluïdesa, adequació i correcció a una necessitat comunicativa concreta tot i les limitacions derivades del nivell de competència en la llengua estrangera i en les llengües familiars, en comunicacions orals, escrites i multimodals",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.ang.c34.s.b04.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
+      "subapartat": null,
+      "text": "Aplicació d’estratègies d’ús comú per identificar, organitzar, retenir, recuperar i utilitzar creativament unitats lingüístiques (lèxic, morfosintaxi, patrons sonors, etc.), a partir de l’ús tàctic dels coneixements que es tenen de les llengües, i les seves varietats, i que conformen el repertori lingüístic, de forma autònoma",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.ang.c34.s.b04.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
+      "subapartat": null,
+      "text": "Aplicació d’estratègies i eines d’ús comú per a l’autoavaluació, la coavaluació i l’autoreparació, analògiques i digitals, individuals i cooperatives que permetin el desenvolupament, la regulació i la millora del procés d’aprenentatge de la llengua",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.ang.c34.s.b04.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
+      "subapartat": null,
+      "text": "Ús d’estructures morfosintàctiques i de lèxic adequat, tot reflexionant sobre els processos comunicatius implicats, amb la utilització del metallenguatge específic",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.ang.c34.s.b04.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "Reflexió sobre la llengua",
+      "subapartat": null,
+      "text": "Aplicació dels coneixements de les diferents llengües del repertori lingüístic com a eina d’aprenentatge de la llengua estrangera",
       "academic_avancat": false
     }
   ],
-  "te_sabers": true
+  "te_sabers": true,
+  "_validacio": {
+    "metode": "fitxer refet sencer des del PDF oficial; frase sencera de cada criteri i de cada saber present al PDF",
+    "data": "2026-11-28",
+    "pdf": "Llengua-estrangera.pdf",
+    "capcalera_columnes": [
+      "1r i 2n",
+      "3r i 4t"
+    ],
+    "competencies": 10,
+    "criteris": 51,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [
+      "eso.ang.c34.ca2.2",
+      "eso.ang.c12.ca5.2",
+      "eso.ang.c34.ca5.2",
+      "eso.ang.c12.ca6.1",
+      "eso.ang.c34.ca6.1"
+    ],
+    "sabers": 60,
+    "sabers_no_trobats": []
+  }
 }
