@@ -4,450 +4,640 @@
     "etapa": "eso",
     "area_materia": "Religió Catòlica",
     "codi_area": "REL",
-    "decret": "175/2022",
-    "data_decret": "2022-08-24",
-    "font": "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/materies/Religio-Catolica.pdf",
-    "nota_estructura": "Religió Catòlica és matèria optativa de l'ESO regulada per l'Acord entre l'Estat espanyol i la Santa Seu (1979) i el Decret 175/2022. S'organitza en quatre blocs temàtics al llarg dels quatre cursos, amb criteris agrupats en 1r-3r i 4t per reflectir el progressiu aprofundiment.",
+    "llengua": "es",
+    "decret": "Resolución de 21 de junio de 2022, de la Secretaría de Estado de Educación (BOE-A-2022-10452), anexo III",
+    "data_decret": "2022-06-21",
+    "font": "BOE núm. 150, de 24 de juny de 2022: BOE-A-2022-10452",
+    "font_url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2022-10452",
+    "nota_estructura": "El currículum de Religió Catòlica no és als PDF del Decret 175/2022: el publica el BOE. El text oficial és en castellà i es desa sense traduir. Les competències són comunes a tota l'etapa; criteris i sabers van per cursos (1r-2n i 3r-4t).",
+    "metode_extraccio": "paràgrafs de l'XML del BOE (curriculum/tools/religio_eso_boe.py) — 0 IA generativa",
     "versio_schema": "1.2",
-    "descripcio": "La Religió Catòlica és una matèria optativa de l'ESO, regulada per l'acord entre l'Estat espanyol i la Santa Seu, que acompanya l'alumnat en la reflexió sobre les grans preguntes de l'existència humana des de la perspectiva de la tradició cristiana. Connecta amb àmbits com la filosofia, la història, l'ètica, la literatura i les arts, i contribueix a la formació integral de la persona en el seu context cultural i social.\n\nLa matèria s'estructura al voltant d'un conjunt de conceptes i nocions específics: la dimensió religiosa de la persona, les preguntes existencials fonamentals (sentit de la vida, mort, mal, felicitat) i el diàleg interreligiós entre les grans tradicions (judaisme, islamisme, hinduisme, budisme); la Bíblia com a text fundacional del cristianisme, els seus gèneres literaris (narràtiu, profètic, poètic, epistolar, evangèlic) i la seva hermenèutica; la cristologia fonamental —Regne de Déu, benaurances, paràboles, passió, mort i resurrecció— i l'eclesiogia (sacraments, litúrgia, any litúrgic, concilis, Vaticà II); i l'ètica cristiana i la Doctrina Social de l'Església, amb conceptes com dignitat de la persona, solidaritat, subsidiarietat i els reptes globals des de la moral cristiana (Laudato Si', bioètica, pau).\n\nEl plantejament pedagògic de la matèria afavoreix la reflexió personal i el diàleg respectuós en la diversitat. Es treballa a partir de la lectura i comentari de textos bíblics, l'anàlisi de l'art religiós i el patrimoni cultural, el debat sobre dilemes ètics contemporanis i l'elaboració de reflexions personals argumentades. Al llarg dels cursos, l'abordatge progressa des del reconeixement de signes religiosos i relats bàsics fins a la reflexió crítica sobre la relació entre fe, raó i cultura."
+    "data_generacio": "2026-11-28",
+    "descripcio": "La Religió Catòlica és una matèria optativa de l'ESO, regulada per l'acord entre l'Estat espanyol i la Santa Seu, que acompanya l'alumnat en la reflexió sobre les grans preguntes de l'existència humana des de la perspectiva de la tradició cristiana. Connecta amb àmbits com la filosofia, la història, l'ètica, la literatura i les arts, i contribueix a la formació integral de la persona en el seu context cultural i social.\n\nLa matèria s'estructura al voltant d'un conjunt de conceptes i nocions específics: la dimensió religiosa de la persona, les preguntes existencials fonamentals (sentit de la vida, mort, mal, felicitat) i el diàleg interreligiós entre les grans tradicions (judaisme, islamisme, hinduisme, budisme); la Bíblia com a text fundacional del cristianisme, els seus gèneres literaris (narràtiu, profètic, poètic, epistolar, evangèlic) i la seva hermenèutica; la cristologia fonamental —Regne de Déu, benaurances, paràboles, passió, mort i resurrecció— i l'eclesiogia (sacraments, litúrgia, any litúrgic, concilis, Vaticà II); i l'ètica cristiana i la Doctrina Social de l'Església, amb conceptes com dignitat de la persona, solidaritat, subsidiarietat i els reptes globals des de la moral cristiana (Laudato Si', bioètica, pau).\n\nEl plantejament pedagògic de la matèria afavoreix la reflexió personal i el diàleg respectuós en la diversitat. Es treballa a partir de la lectura i comentari de textos bíblics, l'anàlisi de l'art religiós i el patrimoni cultural, el debat sobre dilemes ètics contemporanis i l'elaboració de reflexions personals argumentades. Al llarg dels cursos, l'abordatge progressa des del reconeixement de signes religiosos i relats bàsics fins a la reflexió crítica sobre la relació entre fe, raó i cultura.",
+    "nota_descripcio": "Text editorial del corpus, anterior a l'extracció del text oficial i no revisat contra aquest. No és text del currículum."
   },
-  "competencies_clau": [
-    "CCL",
-    "CP",
-    "CPSAA",
-    "CC",
-    "CCEC"
-  ],
-  "blocs_sabers": [
-    "La pregunta religiosa i la persona",
-    "La Bíblia: text i context",
-    "Jesucrist i l'Església",
-    "Ètica cristiana i compromís social"
-  ],
   "competencies_especifiques": [
     {
-      "codi": "REL-CE1",
-      "bloc_competencial": "La dimensió religiosa de la persona",
-      "text": "Reconèixer la religió com una dimensió fonamental de l'ésser humà i de les cultures, identificant les preguntes existencials que fonamenten l'experiència religiosa i el diàleg interreligiós.",
-      "competencies_clau": [
-        "CCL",
-        "CPSAA",
-        "CC"
-      ],
+      "id": "eso.rel.ce1",
+      "codi": "CE1",
+      "text": "Identificar, valorar y expresar los elementos clave de la dignidad e identidad personal a través de la interpretación de biografías significativas, para asumir la propia dignidad y aceptar la identidad personal, respetar la de los otros, y desarrollar con libertad un proyecto de vida con sentido.",
       "criteris_avaluacio": {
-        "ESO_C1": [
-          "1.1 Identificar les preguntes fonamentals de l'existència humana (sentit de la vida, mort, mal, felicitat) i relacionar-les amb les respostes que ofereix la religió.",
-          "1.2 Reconèixer les grans tradicions religioses del món i els seus elements comuns, mostrant respecte per la diversitat religiosa.",
-          "1.3 Identificar el fet religiós com a element constitutiu de moltes cultures i civilitzacions al llarg de la història."
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca1.1",
+            "codi": "CA1.1",
+            "text": "Describir y aceptar los rasgos y dimensiones fundamentales de la identidad personal, analizando relatos bíblicos de vocación y misión, así como otras biografías significativas.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca1.2",
+            "codi": "CA1.2",
+            "text": "Identificar las características de la visión bíblica sobre el ser humano, relacionándola con la dignidad personal, reconociéndola en los otros.",
+            "clau_origen": "ESO12"
+          }
         ],
-        "ESO_C2": [
-          "1.4 Analitzar el diàleg interreligiós i el seu paper en la convivència pacífica, identificant els punts de trobada entre les grans religions.",
-          "1.5 Reflexionar sobre la relació entre fe i raó, i el paper de la religió en el món contemporani."
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca1.1",
+            "codi": "CA1.1",
+            "text": "Reconocer los rasgos esenciales de la antropología cristiana, relacionándolos con los derechos fundamentales y la defensa de la dignidad humana, verificándolos en situaciones globales.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca1.2",
+            "codi": "CA1.2",
+            "text": "Formular un proyecto personal de vida con sentido que responda a valores de cuidado propio, de los demás y de la naturaleza, respetando los de los otros, tomando como referencia a Jesucristo, siendo capaz de modular estas opciones en situaciones vitales complejas.",
+            "clau_origen": "ESO34"
+          }
         ]
       }
     },
     {
-      "codi": "REL-CE2",
-      "bloc_competencial": "La Bíblia",
-      "text": "Comprendre la Bíblia com a text fundacional del cristianisme, analitzant els seus textos principals en el seu context històric i literari, i valorant-ne la influència en la cultura occidental.",
-      "competencies_clau": [
-        "CCL",
-        "CCEC",
-        "CC"
-      ],
+      "id": "eso.rel.ce2",
+      "codi": "CE2",
+      "text": "Valorar la condición relacional del ser humano, desarrollando destrezas y actitudes sociales orientadas a la justicia y a la mejora de la convivencia teniendo en cuenta el magisterio social de la Iglesia, para aprender a vivir con otros y contribuir a la fraternidad universal y la sostenibilidad del planeta.",
       "criteris_avaluacio": {
-        "ESO_C1": [
-          "2.1 Identificar l'estructura de la Bíblia (Antic i Nou Testament) i els seus principals gèneres literaris (narratiu, poètic, profètic, evangèlic).",
-          "2.2 Llegir i interpretar textos bíblics rellevants del Antic Testament, contextualitzant-los en la seva època i cultura.",
-          "2.3 Llegir i interpretar textos evangèlics significatius, relacionant-los amb el missatge central de Jesucrist."
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca2.1",
+            "codi": "CA2.1",
+            "text": "Adquirir habilidades y actitudes de relación con otros, poniendo en práctica estrategias efectivas de reflexión y de comunicación, de ayuda mutua, de participación y de inclusión, orientadas a la mejora de la convivencia en la familia y en la escuela como expresión de la fraternidad universal.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca2.2",
+            "codi": "CA2.2",
+            "text": "Desarrollar empatía y reconocimiento de la diversidad personal y social, inspirándose en el ser relacional de Dios, manifestado en la historia de la salvación.",
+            "clau_origen": "ESO12"
+          }
         ],
-        "ESO_C2": [
-          "2.4 Analitzar la influència de la Bíblia en la literatura, les arts i la cultura occidental al llarg de la història.",
-          "2.5 Comparar relats bíblics amb tradicions d'altres religions, identificant similituds i diferències."
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca2.1",
+            "codi": "CA2.1",
+            "text": "Asumir valores y actitudes de cuidado personal, de los otros, de la naturaleza y de los espacios comunes, favoreciendo actitudes de respeto, gratuidad, reconciliación, inclusión social y sostenibilidad.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca2.2",
+            "codi": "CA2.2",
+            "text": "Cooperar a la construcción de sociedades justas y democráticas, fortaleciendo vínculos sociales e intergeneracionales, y las relaciones en modelos de interdependencia, analizando la realidad, teniendo en cuenta los principios y valores del magisterio social de la Iglesia y promoviendo el desarrollo humano integral.",
+            "clau_origen": "ESO34"
+          }
         ]
       }
     },
     {
-      "codi": "REL-CE3",
-      "bloc_competencial": "Jesucrist i l'Església",
-      "text": "Conèixer la figura de Jesucrist i el seu missatge, comprendre els fonaments i la història de l'Església catòlica, i valorar la seva contribució a la cultura i a la humanitat.",
-      "competencies_clau": [
-        "CCL",
-        "CC",
-        "CCEC"
-      ],
+      "id": "eso.rel.ce3",
+      "codi": "CE3",
+      "text": "Asumir los desafíos de la humanidad desde una perspectiva inclusiva reconociendo las necesidades individuales y sociales, discerniéndolos con las claves del «Reino de Dios», para implicarse personal y profesionalmente en la transformación social y el logro del bien común.",
       "criteris_avaluacio": {
-        "ESO_C1": [
-          "3.1 Identificar els elements biogràfics de Jesús de Natzaret i comprendre el nucli del seu missatge (Regne de Déu, amor, justícia).",
-          "3.2 Conèixer els elements fonamentals de la fe cristiana: incarnació, passió, mort i resurrecció de Jesucrist.",
-          "3.3 Reconèixer l'Església com a comunitat nascuda de la fe en Jesucrist, identificant els seus sacraments, la seva estructura i la seva missió."
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca3.1",
+            "codi": "CA3.1",
+            "text": "Generar actitudes de justicia y solidaridad, respetando la diversidad y tomando conciencia de la responsabilidad compartida y la común pertenencia, en el horizonte del Reino de Dios.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca3.2",
+            "codi": "CA3.2",
+            "text": "Analizar las necesidades sociales, identificando las situaciones de injusticia, violencia y discriminación, con sus causas, discerniéndolas según el proyecto del Reino de Dios, implicándose en propuestas de transformación social.",
+            "clau_origen": "ESO12"
+          }
         ],
-        "ESO_C2": [
-          "3.4 Analitzar moments clau de la història de l'Església i el seu paper en la formació de la cultura europea.",
-          "3.5 Reconèixer la contribució de l'Església en l'àmbit social, educatiu i cultural (hospitals, universitats, art, caritat)."
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca3.1",
+            "codi": "CA3.1",
+            "text": "Cooperar activamente en proyectos de cuidado y responsabilidad hacia el bien común, inspirados en la perspectiva cristiana, participando en acciones de mejora del entorno y en el planteamiento de las opciones profesionales.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca3.2",
+            "codi": "CA3.2",
+            "text": "Contribuir a la fraternidad universal, contrastando críticamente el paradigma científico tecnológico vigente y las narrativas de progreso, con la antropología, la moral y la escatología cristiana, respondiendo con sensibilidad e implicación a situaciones de empobrecimiento y vulnerabilidad.",
+            "clau_origen": "ESO34"
+          }
         ]
       }
     },
     {
-      "codi": "REL-CE4",
-      "bloc_competencial": "Ètica cristiana i compromís social",
-      "text": "Relacionar els valors del missatge cristià amb els reptes ètics i socials del món actual, adoptant una actitud de compromís per a la justícia, la pau i la dignitat humana.",
-      "competencies_clau": [
-        "CPSAA",
-        "CC",
-        "CCL"
-      ],
+      "id": "eso.rel.ce4",
+      "codi": "CE4",
+      "text": "Interpretar y admirar el patrimonio cultural en sus diferentes expresiones, reconociendo que son portadoras de identidades y sentido, apreciando cómo el cristianismo se ha encarnado en manifestaciones diversas, para desarrollar sentido de pertenencia, participar en la construcción de la convivencia y promover el diálogo intercultural en el marco de los derechos humanos.",
       "criteris_avaluacio": {
-        "ESO_C1": [
-          "4.1 Identificar els valors fonamentals del missatge cristià (amor, justícia, solidaritat, perdonament) i relacionar-los amb dilemes morals quotidians.",
-          "4.2 Reconèixer el compromís social de l'Església a través de la Doctrina Social i les organitzacions humanitàries catòliques.",
-          "4.3 Relacionar els drets humans amb el principi de dignitat de la persona en la tradició cristiana."
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca4.1",
+            "codi": "CA4.1",
+            "text": "Situar e interpretar las expresiones culturales y sus lenguajes en sus contextos históricos, apreciando su contribución a la identidad personal y social y a los Derechos Humanos, facilitando la convivencia y el diálogo intercultural.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca4.2",
+            "codi": "CA4.2",
+            "text": "Razonar cómo la fe cristiana, en el presente y a lo largo de la historia, se ha hecho cultura, interpretando el patrimonio literario, artístico y cultural y valorándolo como expresión de la encarnación del mensaje cristiano en diferentes lenguajes.",
+            "clau_origen": "ESO12"
+          }
         ],
-        "ESO_C2": [
-          "4.4 Analitzar els reptes ètics globals (pobresa, medi ambient, pau, igualtat) des de la perspectiva de la moral cristiana.",
-          "4.5 Elaborar reflexions personals sobre el compromís ètic i social inspirades en els valors evangèlics."
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca4.1",
+            "codi": "CA4.1",
+            "text": "Participar críticamente en la promoción de la diversidad cultural, expresando y aportando creativamente las experiencias propias, respetando las diferencias entre personas y comunidades.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca4.2",
+            "codi": "CA4.2",
+            "text": "Desarrollar sentido de pertenencia a una tradición cultural, con expresiones sociales, artísticas, éticas y estéticas, valorando adecuadamente su contribución en su momento histórico, relacionándolas con contextos actuales y promoviendo su memoria como legado vivo.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.rel.ce5",
+      "codi": "CE5",
+      "text": "Reconocer y apreciar la propia interioridad, la experiencia espiritual y religiosa, presente en todas las culturas y sociedades, comprendiendo la experiencia de personajes relevantes y valorando las posibilidades de lo religioso, para discernir posibles respuestas a las preguntas sobre el sentido de la vida, y favorecer el respeto entre las diferentes tradiciones religiosas.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca5.1",
+            "codi": "CA5.1",
+            "text": "Valorar la experiencia espiritual y religiosa como dimensión humana y social propia de todos los pueblos y culturas, conociendo la especificidad de la espiritualidad judeocristiana y de otras religiones.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca5.2",
+            "codi": "CA5.2",
+            "text": "Respetar las diferentes iglesias y tradiciones religiosas, conociendo y valorando las creencias, ritos, símbolos y principios de cada una de ellas, teniendo elementos de juicio personal que favorezcan el diálogo interreligioso.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca5.1",
+            "codi": "CA5.1",
+            "text": "Formular posibles respuestas a las preguntas de sentido, conociendo y valorando las aportaciones de las tradiciones religiosas, en especial la propuesta de sentido de la vida de Jesucristo, elaborando sus propias respuestas partiendo de un análisis crítico y la adaptación a su situación personal.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca5.2",
+            "codi": "CA5.2",
+            "text": "Favorecer la convivencia social en contextos plurales, respetando las opciones personales y generando espacios de diálogo y encuentro.",
+            "clau_origen": "ESO34"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eso.rel.ce6",
+      "codi": "CE6",
+      "text": "Identificar y comprender los contenidos esenciales de la Teología cristiana, contemplando y valorando la contribución de la tradición cristiana a la búsqueda de la verdad, para disponer de una síntesis del cristianismo que permita dialogar con otras tradiciones, paradigmas y cosmovisiones.",
+      "criteris_avaluacio": {
+        "ESO_2N": [
+          {
+            "id": "eso.rel.c12.ca6.1",
+            "codi": "CA6.1",
+            "text": "Identificar a Jesucristo como núcleo esencial del cristianismo, y la Biblia como libro del Pueblo de Dios, valorando sus aportaciones a la vida de las personas y las sociedades.",
+            "clau_origen": "ESO12"
+          },
+          {
+            "id": "eso.rel.c12.ca6.2",
+            "codi": "CA6.2",
+            "text": "Elaborar una primera síntesis de la fe cristiana, subrayando su capacidad para el diálogo entre la fe y la razón, entre la fe y la cultura, manteniendo las convicciones propias con pleno respeto a las de los otros.",
+            "clau_origen": "ESO12"
+          }
+        ],
+        "ESO_4T": [
+          {
+            "id": "eso.rel.c34.ca6.1",
+            "codi": "CA6.1",
+            "text": "Reconocer la Iglesia, comunidad de los discípulos de Jesucristo, y su compromiso en la amistad social como núcleos esenciales del cristianismo, valorando críticamente su contribución cultural e histórica.",
+            "clau_origen": "ESO34"
+          },
+          {
+            "id": "eso.rel.c34.ca6.2",
+            "codi": "CA6.2",
+            "text": "Poner en diálogo el saber religioso con otras disciplinas, tradiciones culturales, paradigmas científicos y tecnológicos y otras cosmovisiones, teniendo en cuenta los métodos propios de cada disciplina y respetando la pluralidad.",
+            "clau_origen": "ESO34"
+          }
         ]
       }
     }
   ],
-  "sabers_basics": {
-    "1r_3r": {
-      "nota": "Els sabers de 1r a 3r d'ESO introdueixen els grans temes: la dimensió religiosa, la Bíblia, la figura de Jesucrist i els valors cristians bàsics. S'adapten a l'edat i al nivell de maduresa de l'alumnat.",
-      "La pregunta religiosa i la persona": {
-        "subapartats": {
-          "Experiència religiosa": [
-            "La religió com a resposta a les preguntes fonamentals de la persona.",
-            "Elements comuns de les religions: el sagrat, el ritu, la pregària, els textos sagrats.",
-            "Les grans religions del món: judaisme, cristianisme, islam, hinduisme, budisme."
-          ]
-        }
-      },
-      "La Bíblia: text i context": {
-        "subapartats": {
-          "La Bíblia com a text": [
-            "Estructura de la Bíblia: Antic i Nou Testament.",
-            "Gèneres literaris bíblics: mite, narració, poesia, profecia, evangelis, cartes.",
-            "Textos fonamentals de l'Antic Testament: creació, alliberament, profecia.",
-            "Els evangelis: Jesús de Natzaret en la seva vida i missatge."
-          ]
-        }
-      },
-      "Jesucrist i l'Església": {
-        "subapartats": {
-          "Jesucrist": [
-            "Context històric de Palestina al segle I.",
-            "El missatge de Jesús: el Regne de Déu, les benaurances, les paràboles.",
-            "Passió, mort i resurrecció: nucli de la fe cristiana.",
-            "Sacraments: Baptisme, Eucaristia, Reconciliació."
-          ],
-          "L'Església": [
-            "Naixement i expansió de l'Església primitiva.",
-            "Estructura de l'Església catòlica: papa, bisbes, preveres, laics.",
-            "L'Església en la vida: litúrgia, celebracions i any litúrgic."
-          ]
-        }
-      },
-      "Ètica cristiana i compromís social": {
-        "subapartats": {
-          "Valors cristians": [
-            "L'amor al proïsme i la solidaritat com a mandat evangèlic.",
-            "La justícia social en la Doctrina Social de l'Església.",
-            "Drets humans i dignitat de la persona en la tradició cristiana."
-          ]
-        }
-      }
+  "blocs_sabers": [
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "introduccio": null
     },
-    "4t": {
-      "nota": "A 4t d'ESO els sabers s'aprofundeixen en la perspectiva ètica, el diàleg interreligiós i la relació entre fe i cultura, amb major capacitat de reflexió crítica i argumentació.",
-      "La pregunta religiosa i la persona": {
-        "subapartats": {
-          "Fe i raó": [
-            "La relació entre fe i raó en la tradició cristiana.",
-            "El diàleg interreligiós: fonaments i exemples contemporanis.",
-            "Laïcitat i presència de la religió en l'esfera pública."
-          ]
-        }
-      },
-      "La Bíblia: text i context": {
-        "subapartats": {
-          "Influència cultural de la Bíblia": [
-            "La Bíblia en la literatura, les arts plàstiques i la música.",
-            "Textos bíblics comparats amb tradicions d'altres religions.",
-            "Hermenèutica bíblica: com s'interpreta la Bíblia avui."
-          ]
-        }
-      },
-      "Jesucrist i l'Església": {
-        "subapartats": {
-          "L'Església en la història": [
-            "L'Església en l'Edat Mitjana: evangelització, art i cultura.",
-            "La Reforma i el Concili de Trento.",
-            "El Concili Vaticà II: renovació i obertura al món.",
-            "L'Església avui: missió, càritas i presència social."
-          ]
-        }
-      },
-      "Ètica cristiana i compromís social": {
-        "subapartats": {
-          "Reptes ètics globals": [
-            "Pobresa i desigualtat: la resposta de la moral cristiana.",
-            "Medi ambient i cura de la creació: l'encíclica Laudato Si'.",
-            "Pau, violència i reconciliació en el pensament cristià.",
-            "Bioètica: vida humana, dignitat i fi de la vida."
-          ]
-        }
-      }
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "introduccio": null
     }
-  },
+  ],
   "sabers_items": [
     {
-      "nivell": "1r_3r",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Experiència religiosa",
-      "text": "La religió com a resposta a les preguntes fonamentals de la persona",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Rasgos y dimensiones fundamentales de la vida humana en relación con la visión cristiana de la persona",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Experiència religiosa",
-      "text": "Elements comuns de les religions: el sagrat, el ritu, la pregària, els textos sagrats",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Relaciones fundamentales de la persona: consigo misma, con los demás, con la naturaleza y con Dios",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Experiència religiosa",
-      "text": "Les grans religions del món: judaisme, cristianisme, islam, hinduisme, budisme",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Relatos bíblicos y biografías sobre vocación y misión",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "La Bíblia com a text",
-      "text": "Estructura de la Bíblia: Antic i Nou Testament",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Habilidades y actitudes de escucha, empatía y expresión asertiva para una comunicación interpersonal",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "La Bíblia com a text",
-      "text": "Gèneres literaris bíblics: mite, narració, poesia, profecia, evangelis, cartes",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "La espiritualidad y la experiencia religiosa como realización humana y social. Su relación con los sacramentos",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "La Bíblia com a text",
-      "text": "Textos fonamentals de l'Antic Testament: creació, alliberament, profecia",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b01.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Aprecio de la oración y la contemplación en la tradición judeocristiana y otras religiones como encuentro con la bondad, la verdad y la belleza y posibilidad para el diálogo intercultural e interreligioso",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "La Bíblia com a text",
-      "text": "Els evangelis: Jesús de Natzaret en la seva vida i missatge",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La Biblia, Palabra de Dios en palabras humanas que narra la relación entre Dios y su Pueblo, su composición y géneros literarios",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "Jesucrist",
-      "text": "Context històric de Palestina al segle I",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Las claves bíblicas de Alianza, Pueblo, e Historia en la comprensión de la dimensión creatural y relacional de la persona y sus consecuencias",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "Jesucrist",
-      "text": "El missatge de Jesús: el Regne de Déu, les benaurances, les paràboles",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Jesucristo, revelación plena de Dios y acontecimiento y salvación para la humanidad",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "Jesucrist",
-      "text": "Passió, mort i resurrecció: nucli de la fe cristiana",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La propuesta ética y religiosa del Reino de Dios en sociedades plurales",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "Jesucrist",
-      "text": "Sacraments: Baptisme, Eucaristia, Reconciliació",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "María, Madre de Jesús y Madre de la Iglesia, testigo de la fe",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església",
-      "text": "Naixement i expansió de l'Església primitiva",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La experiencia y las creencias cristianas expresadas en el Credo de la Iglesia Católica",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església",
-      "text": "Estructura de l'Església catòlica: papa, bisbes, preveres, laics",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.07",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Comprensión de los símbolos y las celebraciones de la liturgia cristiana, de los sacramentos y de su teología",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església",
-      "text": "L'Església en la vida: litúrgia, celebracions i any litúrgic",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b02.08",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Estrategias de análisis de obras de contenido religioso en distintos lenguajes, apreciando la aportación del cristianismo a la cultura",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Valors cristians",
-      "text": "L'amor al proïsme i la solidaritat com a mandat evangèlic",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b03.01",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Jesucristo y su relación con los grupos sociales y religiosos de la época, y su opción preferencial por las personas más desfavorecidas",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Valors cristians",
-      "text": "La justícia social en la Doctrina Social de l'Església",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b03.02",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Dinámicas personales y sociales que dificultan o impiden la construcción del bien común, a la luz del Evangelio y de la Tradición cristiana",
       "academic_avancat": false
     },
     {
-      "nivell": "1r_3r",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Valors cristians",
-      "text": "Drets humans i dignitat de la persona en la tradició cristiana",
-      "nivell_norm": "ESO_C1",
+      "id": "eso.rel.c12.s.b03.03",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Las diversas iglesias y comunidades cristianas con sus propuestas éticas para la vida en sociedad",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c12.s.b03.04",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "La valoración positiva de la Iglesia hacia la diversidad religiosa y sus expresiones",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c12.s.b03.05",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Situaciones cercanas de injusticia y exclusión analizadas críticamente desde el magisterio social de la Iglesia",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c12.s.b03.06",
+      "nivell": "2n",
+      "nivell_norm": "ESO_2N",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Proyectos sociales de la Iglesia a lo largo de su historia y su aportación a la inclusión social y a la ecología integral",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b01.01",
       "nivell": "4t",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Fe i raó",
-      "text": "La relació entre fe i raó en la tradició cristiana",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Rasgos esenciales de la antropología cristiana en diálogo con la dignidad humana",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.02",
       "nivell": "4t",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Fe i raó",
-      "text": "El diàleg interreligiós: fonaments i exemples contemporanis",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Situaciones vitales y preguntas existenciales en relación con la construcción del proyecto personal",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.03",
       "nivell": "4t",
-      "bloc": "La pregunta religiosa i la persona",
-      "subapartat": "Fe i raó",
-      "text": "Laïcitat i presència de la religió en l'esfera pública",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Jesucristo como referencia para el reconocimiento y valoración positiva de la dignidad humana y la solidaridad",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.04",
       "nivell": "4t",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "Influència cultural de la Bíblia",
-      "text": "La Bíblia en la literatura, les arts plàstiques i la música",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "El Evangelio como respuesta a la búsqueda de sentido",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.05",
       "nivell": "4t",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "Influència cultural de la Bíblia",
-      "text": "Textos bíblics comparats amb tradicions d'altres religions",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Estrategias de comunicación en distintos lenguajes de las propias ideas, creencias y experiencias en contextos interculturales",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.06",
       "nivell": "4t",
-      "bloc": "La Bíblia: text i context",
-      "subapartat": "Influència cultural de la Bíblia",
-      "text": "Hermenèutica bíblica: com s'interpreta la Bíblia avui",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "Razonabilidad de la fe, desarrollo integral de la persona y fomento del bien común",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b01.07",
       "nivell": "4t",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església en la història",
-      "text": "L'Església en l'Edat Mitjana: evangelització, art i cultura",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "A. Dignidad humana y proyecto personal en la visión cristiana de la vida",
+      "subapartat": null,
+      "text": "La transformación social como vocación personal y proyecto profesional",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.01",
       "nivell": "4t",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església en la història",
-      "text": "La Reforma i el Concili de Trento",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La Iglesia como comunidad de los discípulos de Jesucristo",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.02",
       "nivell": "4t",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església en la història",
-      "text": "El Concili Vaticà II: renovació i obertura al món",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Principios y valores de la enseñanza social de la Iglesia y su aplicación en sociedades democráticas",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.03",
       "nivell": "4t",
-      "bloc": "Jesucrist i l'Església",
-      "subapartat": "L'Església en la història",
-      "text": "L'Església avui: missió, càritas i presència social",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La Biblia como fuente de conocimiento para entender la historia e identidad de Occidente y el diálogo intercultural",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.04",
       "nivell": "4t",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Reptes ètics globals",
-      "text": "Pobresa i desigualtat: la resposta de la moral cristiana",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "La vida de la Iglesia como generadora de identidad y cultura a lo largo de la historia: análisis de sus contribuciones a la construcción social, política y cultural",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.05",
       "nivell": "4t",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Reptes ètics globals",
-      "text": "Medi ambient i cura de la creació: l'encíclica Laudato Si'",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Respeto ante la belleza de las diversas manifestaciones culturales y religiosas como elemento de pertenencia y tradición cultural",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.06",
       "nivell": "4t",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Reptes ètics globals",
-      "text": "Pau, violència i reconciliació en el pensament cristià",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Valor de las prácticas espirituales del monacato, la mística y la devoción popular",
       "academic_avancat": false
     },
     {
+      "id": "eso.rel.c34.s.b02.07",
       "nivell": "4t",
-      "bloc": "Ètica cristiana i compromís social",
-      "subapartat": "Reptes ètics globals",
-      "text": "Bioètica: vida humana, dignitat i fi de la vida",
-      "nivell_norm": "ESO_C2",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Aprecio de la relación del mensaje cristiano con la ciencia y la cultura como medio de enriquecimiento del conjunto de los saberes",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b02.08",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "B. Cosmovisión, identidad cristiana y expresión cultural",
+      "subapartat": null,
+      "text": "Figuras históricas y eclesiales comprometidas con el bien común",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Los derechos humanos y los objetivos de desarrollo sostenible en relación con el pensamiento social cristiano",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Proyectos eclesiales que trabajan la amistad social, la solidaridad intergeneracional y la sostenibilidad del planeta",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Propuestas de la ética social de la Iglesia aplicadas a los desafíos del mundo actual y al paradigma tecnocrático",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "Actitudes y destrezas de diálogo ecuménico e interreligioso con pleno respeto a las convicciones propias y las de los otros",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "El compromiso de las religiones en la construcción de la paz y la superación de la violencia y los fundamentalismos",
+      "academic_avancat": false
+    },
+    {
+      "id": "eso.rel.c34.s.b03.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_4T",
+      "bloc": "C. Corresponsables en el cuidado de las personas y del planeta",
+      "subapartat": null,
+      "text": "La esperanza cristiana y la santidad",
       "academic_avancat": false
     }
   ],
-  "te_sabers": true
+  "te_sabers": true,
+  "_validacio": {
+    "metode": "fitxer refet sencer des de l'XML oficial del BOE",
+    "data": "2026-11-28",
+    "font": "BOE-A-2022-10452",
+    "competencies": 6,
+    "criteris": 24,
+    "sabers": 41
+  }
 }
