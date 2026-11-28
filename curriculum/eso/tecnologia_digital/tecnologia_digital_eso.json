@@ -11,7 +11,8 @@
     "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
     "versio_schema": "1.2",
     "data_generacio": "2026-05-09",
-    "descripcio": "La Tecnologia i Digitalització a l'ESO forma l'alumnat com a dissenyador i constructor de solucions tecnològiques, combinant pensament tècnic, creativitat i responsabilitat ecosocial. La matèria integra les dimensions física del món tecnològic (materials, estructures, mecanismes, electricitat) amb la dimensió digital (programació, robòtica, IoT, eines digitals), i estableix connexions directes amb les Matemàtiques (càlcul, geometria, algorísmica), la Física i Química (circuits, forces, energia), i les Ciències Socials (impacte ambiental i social de la tecnologia). Prepara per a itineraris científics i tecnològics de Batxillerat i FP.\n\nEls grans constructes disciplinaris s'organitzen en quatre blocs: el procés tecnològic (anàlisi de problemes, disseny, planificació, construcció, avaluació i documentació en memòria de projecte); les tècniques i sistemes tecnològics (estructures, mecanismes, circuits elèctrics i electrònics, materials, fabricació digital); el pensament computacional i la programació (algorísmica, diagrames de flux, programació de dispositius, robòtica, IA aplicada, Internet de les Coses); i la tecnologia sostenible (cicle de vida, economia circular, eficiència energètica, ODS, ètica tecnològica).\n\nL'enfocament pedagògic és eminentment pràctic i basat en projectes: l'alumnat defineix un problema real, dissenya una solució, la construeix i la documenta de forma col·laborativa. L'aula taller, el treball en equip i l'ús d'eines digitals de disseny (CAD 2D/3D) i de programació formen part del context habitual d'aprenentatge. L'avaluació valora el procés complet —des de la detecció del problema fins a l'avaluació crítica del producte final— incloent la documentació tècnica, el treball cooperatiu i la reflexió sobre la sostenibilitat de la solució adoptada."
+    "descripcio": "La Tecnologia i Digitalització a l'ESO forma l'alumnat com a dissenyador i constructor de solucions tecnològiques, combinant pensament tècnic, creativitat i responsabilitat ecosocial. La matèria integra les dimensions física del món tecnològic (materials, estructures, mecanismes, electricitat) amb la dimensió digital (programació, robòtica, IoT, eines digitals), i estableix connexions directes amb les Matemàtiques (càlcul, geometria, algorísmica), la Física i Química (circuits, forces, energia), i les Ciències Socials (impacte ambiental i social de la tecnologia). Prepara per a itineraris científics i tecnològics de Batxillerat i FP.\n\nEls grans constructes disciplinaris s'organitzen en quatre blocs: el procés tecnològic (anàlisi de problemes, disseny, planificació, construcció, avaluació i documentació en memòria de projecte); les tècniques i sistemes tecnològics (estructures, mecanismes, circuits elèctrics i electrònics, materials, fabricació digital); el pensament computacional i la programació (algorísmica, diagrames de flux, programació de dispositius, robòtica, IA aplicada, Internet de les Coses); i la tecnologia sostenible (cicle de vida, economia circular, eficiència energètica, ODS, ètica tecnològica).\n\nL'enfocament pedagògic és eminentment pràctic i basat en projectes: l'alumnat defineix un problema real, dissenya una solució, la construeix i la documenta de forma col·laborativa. L'aula taller, el treball en equip i l'ús d'eines digitals de disseny (CAD 2D/3D) i de programació formen part del context habitual d'aprenentatge. L'avaluació valora el procés complet —des de la detecció del problema fins a l'avaluació crítica del producte final— incloent la documentació tècnica, el treball cooperatiu i la reflexió sobre la sostenibilitat de la solució adoptada.",
+    "nota_cursos": "Matèria de primer a tercer (Decret 175/2022, art. 9.1 i 9.3). El PDF de l'annex no porta cursos a la taula de criteris ni als sabers."
   },
   "competencies_especifiques": [
     {
@@ -205,251 +206,281 @@
     "criteris_no_trobats": [],
     "criteris_units_entre_pagines": [],
     "sabers": 27,
-    "sabers_no_trobats": []
+    "sabers_no_trobats": [],
+    "pdf": "Tecnologia-i-Digitalitzacio.pdf",
+    "sabers_metode": "sabers tornats a extreure línia a línia (curriculum/tools/materia_eso_pdf.py --sabers)",
+    "sabers_data": "2026-11-28"
   },
+  "blocs_sabers": [
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "Procés de resolució de problemes i de projectes",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "Comunicació i difusió d’idees",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "Pensament computacional, programació i robòtica",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "Digitalització de l’entorn personal d’aprenentatge",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C1",
+      "bloc": "Tecnologia sostenible",
+      "introduccio": null
+    }
+  ],
   "sabers_items": [
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Aplicació d’estratègies, tècniques i marcs de resolució de problemes en diferents contextos i les seves fases",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Aplicació d’estratègies de cerca crítica d’informació per a la recerca i la definició de problemes plantejats",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Anàlisi de productes i de sistemes tecnològics per a la construcció de coneixement des de diferents enfocaments i àmbits",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Anàlisi i disseny d’estructures per a la construcció de models",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.05",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Anàlisi i disseny de sistemes mecànics bàsics. Muntatges físics i/o ús de simuladors",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.06",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Muntatge d’esquemes i circuits elèctrics o electrònics, físics o simulats. Interpretació, càlcul, disseny i aplicació en projectes",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.06"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.07",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Identificar les característiques dels materials d’ús tecnològic i el seu impacte ambiental",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.07"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.08",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Utilització d’eines i tècniques de manipulació i mecanització de materials per a la construcció d’objectes i de prototips. Iniciació a la fabricació digital. Aplicació de les normes de seguretat i d’higiene",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.08"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b01.09",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Procés de resolució de problemes i de projectes",
       "subapartat": null,
       "text": "Desenvolupament de l’emprenedoria, la resiliència, la perseverança i la creativitat per resoldre problemes des d’una perspectiva interdisciplinària",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b01.09"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b02.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Comunicació i difusió d’idees",
       "subapartat": null,
       "text": "Ús del vocabulari tècnic apropiat. Desenvolupament de les habilitats bàsiques de comunicació interpersonal. Ús adequat de pautes de conducta pròpies de l’entorn virtual",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b02.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b02.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Comunicació i difusió d’idees",
       "subapartat": null,
       "text": "Ús de les normes d’acotació i aplicació de les escales i les tècniques de representació gràfica",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b02.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b02.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Comunicació i difusió d’idees",
       "subapartat": null,
       "text": "Utilització d’aplicacions CAD en 2D i 3D per a la representació d’esquemes, circuits, plànols i objectes",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b02.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b02.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Comunicació i difusió d’idees",
       "subapartat": null,
       "text": "Utilització d’eines digitals per a l’elaboració, la publicació i la difusió de documentació tècnica i informació multimèdia relativa a projectes",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b02.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b03.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Pensament computacional, programació i robòtica",
       "subapartat": null,
       "text": "Resolució de processos mitjançant algorísmica i representació amb diagrames de flux",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b03.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b03.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Pensament computacional, programació i robòtica",
       "subapartat": null,
       "text": "Implementació d’aplicacions informàtiques senzilles per a ordinador i dispositius mòbils i iniciació a la intel·ligència artificial",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b03.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b03.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Pensament computacional, programació i robòtica",
       "subapartat": null,
       "text": "Disseny i implementació de sistemes de control programat. Muntatge físic i/o ús de simuladors i programació senzilla de dispositius. Internet de les coses",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b03.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b03.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Pensament computacional, programació i robòtica",
       "subapartat": null,
       "text": "Iniciació a la robòtica. Muntatge i control programat de robots o dispositius programables de manera física o mitjançant simuladors",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b03.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b03.05",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Pensament computacional, programació i robòtica",
       "subapartat": null,
       "text": "Aplicació de tècniques de depuració iteratives d’un programa informàtic per a la identificació de l’error com a part del procés d’aprenentatge i afirmació de l’autoconfiança",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b03.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Ús de dispositius digitals, tant dels elements del maquinari com del programari. Identificació i resolució de problemes tècnics senzills",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Utilització de sistemes de comunicació digital d’ús comú. Transmissió de dades. Tecnologies sense fil per a la comunicació",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Utilització d’eines i entorns virtuals d’aprenentatge. Configuració, manteniment i ús crític",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.04",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Utilització d’eines d’edició i creació de continguts. Instal·lació, configuració i ús responsable de les aplicacions i de la propietat intel·lectual",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.05",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Implementació de tècniques de tractament, organització i emmagatzematge segur de la informació. Còpies de seguretat",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b04.06",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Digitalització de l’entorn personal d’aprenentatge",
       "subapartat": null,
       "text": "Implementació de la seguretat a la xarxa: riscos, amenaces i atacs. Aplicació de mesures de protecció de les dades i de la informació. Accions preventives per al benestar digital",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b04.06"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b05.01",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Tecnologia sostenible",
       "subapartat": null,
       "text": "Desenvolupament tecnològic: creativitat, innovació, investigació, obsolescència i impacte social i ambiental. Utilització ètica de les aplicacions i les tecnologies emergents",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b05.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b05.02",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Tecnologia sostenible",
       "subapartat": null,
       "text": "Aplicació de la tecnologia sostenible. Valoració crítica de la contribució a la consecució dels objectius de desenvolupament sostenible",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b05.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.tid.c13.s.b05.03",
+      "nivell": "1r_3r",
+      "nivell_norm": "ESO_C1",
       "bloc": "Tecnologia sostenible",
       "subapartat": null,
       "text": "Valoració de l’energia com a factor tecnològic clau del desenvolupament sostenible. Eficiència energètica, consum responsable i energies renovables",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.tid.gen.s.b05.03"
+      "academic_avancat": false
     }
   ],
   "te_sabers": true

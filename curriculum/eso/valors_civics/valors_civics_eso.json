@@ -11,7 +11,8 @@
     "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
     "versio_schema": "1.2",
     "data_generacio": "2026-05-09",
-    "descripcio": "Els Valors Cívics i Ètics a l'ESO és la matèria que forma l'alumnat en la reflexió moral, el pensament crític i la participació cívica activa. A partir de l'ètica, la filosofia política i els drets humans, l'alumne desenvolupa la capacitat d'analitzar dilemes morals, comprendre els fonaments de la convivència democràtica i actuar com a ciutadà responsable i compromès. Connecta amb les Ciències Socials, la Filosofia de Batxillerat i la formació per a la ciutadania global.\n\nEls constructes disciplinaris clau inclouen la dignitat humana i els drets fonamentals (DUDH), la democràcia i l'estat de dret, la justícia social i la igualtat (gènere, diversitat, inclusió), la llibertat i la responsabilitat, els conceptes d'identitat personal i col·lectiva, les teories ètiques clàssiques (utilitarisme, deontologia, virtut), i els grans reptes globals (sostenibilitat, migracions, desigualtats, fake news, IA). L'argumentació moral i el debat filosòfic estructurat són pràctiques centrals.\n\nL'enfocament pedagògic és dialògic i socràtic: la matèria es construeix sobre el debat, el diàleg filosòfic i l'anàlisi de casos reals i dilemes morals. La lectura de textos filosòfics i literaris, el visionament de documentals i l'estudi de notícies d'actualitat proporcionen els materials de reflexió. L'alumne aprèn a argumentar, a escoltar posicions diverses i a defensar la pròpia postura amb raons. L'avaluació valora la qualitat del raonament, l'escolta activa i la capacitat de connectar teoria i realitat."
+    "descripcio": "Els Valors Cívics i Ètics a l'ESO és la matèria que forma l'alumnat en la reflexió moral, el pensament crític i la participació cívica activa. A partir de l'ètica, la filosofia política i els drets humans, l'alumne desenvolupa la capacitat d'analitzar dilemes morals, comprendre els fonaments de la convivència democràtica i actuar com a ciutadà responsable i compromès. Connecta amb les Ciències Socials, la Filosofia de Batxillerat i la formació per a la ciutadania global.\n\nEls constructes disciplinaris clau inclouen la dignitat humana i els drets fonamentals (DUDH), la democràcia i l'estat de dret, la justícia social i la igualtat (gènere, diversitat, inclusió), la llibertat i la responsabilitat, els conceptes d'identitat personal i col·lectiva, les teories ètiques clàssiques (utilitarisme, deontologia, virtut), i els grans reptes globals (sostenibilitat, migracions, desigualtats, fake news, IA). L'argumentació moral i el debat filosòfic estructurat són pràctiques centrals.\n\nL'enfocament pedagògic és dialògic i socràtic: la matèria es construeix sobre el debat, el diàleg filosòfic i l'anàlisi de casos reals i dilemes morals. La lectura de textos filosòfics i literaris, el visionament de documentals i l'estudi de notícies d'actualitat proporcionen els materials de reflexió. L'alumne aprèn a argumentar, a escoltar posicions diverses i a defensar la pròpia postura amb raons. L'avaluació valora la qualitat del raonament, l'escolta activa i la capacitat de connectar teoria i realitat.",
+    "nota_cursos": "Matèria de quart (Decret 175/2022, art. 10.1). El PDF de l'annex no porta cursos a la taula de criteris ni als sabers."
   },
   "competencies_especifiques": [
     {
@@ -177,413 +178,452 @@
     "capcalera_columnes": [
       "4t"
     ],
-    "competencies_identiques_al_pdf": "4 de 4 (el PDF en té 4)"
+    "competencies_identiques_al_pdf": "4 de 4 (el PDF en té 4)",
+    "sabers_metode": "sabers tornats a extreure línia a línia (curriculum/tools/materia_eso_pdf.py --sabers)",
+    "sabers_data": "2026-11-28"
   },
+  "blocs_sabers": [
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Autoconeixement i autonomia moral",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Societat, justícia i democràcia",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Sostenibilitat i ètica ambiental",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Educació emocional",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Gestió personal i emocional",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Habilitats socials i valors",
+      "introduccio": null
+    },
+    {
+      "nivell_norm": "ESO_C2",
+      "bloc": "Activitat física, gènere i discriminació",
+      "introduccio": null
+    }
+  ],
   "sabers_items": [
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Investigació ètica i resolució de problemes complexos a partir del pensament crític i filosòfic en situacions de debat a l’aula",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Construcció de l’autoconcepte i la identitat personal en un context plural, a partir de la identificació de les pròpies capacitats, tant físiques i sensorials, com cognitives i emocionals",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Manifestació d’actituds de superació personal, basades en la resiliència i la perseverança, en la relació amb un mateix, amb els altres i amb l’entorn",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Desenvolupament crític de l’autonomia i la responsabilitat, tenint en compte la voluntat i el judici moral en diversos entorns amb gran varietat d’interessos",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Valoració de l’ètica com a principi de les nostres accions i de l’establiment de normes presents a la societat, de forma crítica i raonada",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Anàlisi del conflicte entre moralitat i legalitat, tenint en compte els drets individuals en un context global",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.06"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.07",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Identificació i presa de consciència dels riscos que implica l’ús acrític, l’abús i la sobreexposició a les xarxes socials en la preservació de la privacitat i la vulneració de la pròpia identitat i la dels altres en la societat actual",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.07"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b01.08",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Autoconeixement i autonomia moral",
       "subapartat": null,
       "text": "Identificació i presa de consciència de les conseqüències d’un mal ús i abús de les noves tecnologies, en el temps de lleure, que poden derivar en conductes addictives relacionades tant amb l’ús dels dispositius com amb els continguts que ofereixen",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b01.08"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Valoració del diàleg i de l’argumentació en la presa democràtica de decisions i en la resolució pacífica de conflictes en la relació amb els altres i en contextos diversos",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Investigació sobre la naturalesa social i política de l’ésser humà, i la comprensió crítica i l’ús dels conceptes de «llei», «poder», «sobirania», «justícia», «estat», «democràcia» i «drets humans» en el context social",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Estudi de la naturalesa i origen de la societat, i de conceptes relacionats, com «competència», «cooperació», «egoisme» i «altruisme» a escala relacional i social",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Identificació de les estructures socials i dels grups de pertinença que conformen una societat en propostes d’aula que ho requereixin",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Anàlisi de les formes d’estat i tipus de govern, així com dels principis, procediments i institucions democràtics fins arribar a la memòria democràtica en projectes d’aula que hi estiguin vinculats",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Integració de la constitució històrica de les diferents generacions de drets humans, en especial dels drets de l’infant, atenent a la seva rellevància ètica en la relació entre les persones tant en el centre educatiu com fora d’aquest",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.06"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.07",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Promoció de l’associacionisme i el voluntariat, i la participació democràtica en el marc d’uns codis deontològics i ètics en el context social proper",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.07"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.08",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Anàlisi i diàleg raonat sobre la desigualtat econòmica i la lluita contra la pobresa; el dret a la feina, la salut, l’educació i la justícia, i la promoció del comerç just en una societat globalitzada",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.08"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.09",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Reflexió sobre la bioètica, el desafiament de la intel·ligència artificial, les propostes transhumanistes i els fins i límits ètics de la investigació científica en la societat moderna i global",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.09"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.10",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Presa de consciència de la importància de les accions individuals i col·lectives i de la contribució de l’Estat, dels organismes internacionals, de les ONG i de les ONGD a favor de la pau, la seguretat i la cooperació internacional en la societat actual",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.10"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.11",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Relació entre el dret internacional i la ciutadania global en un món actual interconnectat",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.11"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.12",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Manifestació d’una posició informada i èticament fonamentada sobre el valor i pertinència dels drets humans, el respecte per la diversitat etnicocultural, la consideració dels bens públics globals i la percepció del valor social dels impostos en el context proper",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.12"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.13",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "Reconeixement de la història democràtica de l’Estat espanyol, les seves",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.13"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b02.14",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Societat, justícia i democràcia",
       "subapartat": null,
       "text": "institucions, la realitat democràtica i institucional catalana, organismes internacionals i associacions civils dirigides a assolir la pau, la seguretat i la solidaritat entre els pobles i les persones, en projectes d’aula que hi estiguin vinculats",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b02.14"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Identificació de l’ecodependència i la interconnexió entre els estils de vida i l’entorn, en situacions quotidianes",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Proposta d’accions locals i globals sobre la relació individu-natura des de diferents perspectives en situacions de debat crític a l’aula",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Anàlisi crítica dels límits del planeta, l’emergència climàtica i la petjada ecològica de les accions humanes en el món actual",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Creació d’estratègies per al desenvolupament sostenible en un context local i global",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Debat sobre diversos plantejaments ètics, científics i polítics en relació amb els problemes ecosocials i ambientals, en el marc de projectes realitzats a l’aula",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.06",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Desenvolupament i promoció d’hàbits i actuacions individuals i col·lectives en el marc dels objectius de desenvolupament sostenible en un context local i global",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.06"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.07",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Integració de l’ecofeminisme, l’economia circular i l’economia blava en el propi projecte vital i en situacions de la vida quotidiana",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.07"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.08",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Establiment d’un compromís actiu amb la protecció de la vida animal i el medi ambient des de la perspectiva biocèntrica en situacions de debat a l’aula",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.08"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.09",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Consolidació i promoció d’hàbits de vida sostenible tenint en compte el consum responsable i de productes de proximitat, la gestió òptima dels recursos naturals i dels residus, i de la mobilitat en l’orientació que donem al nostre estil de vida",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.09"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b03.10",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Sostenibilitat i ètica ambiental",
       "subapartat": null,
       "text": "Coneixement de la sobirania alimentària i d’estratègies que afavoreixen la reducció del malbaratament alimentari en un context global",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b03.10"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b04.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Educació emocional",
       "subapartat": null,
       "text": "Presa de consciència, expressió assertiva i regulació de les emocions pròpies i alienes, basades en una autoestima ajustada, com a aspecte determinant en la millora del benestar individual i col·lectiu amb un mateix i amb els altres",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b04.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b04.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Educació emocional",
       "subapartat": null,
       "text": "Construcció i valoració de relacions afectives saludables a partir del reconeixement de la igualtat i del respecte mutu, com a factors que les determinen, en el context social",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b04.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b04.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Educació emocional",
       "subapartat": null,
       "text": "Integració crítica i constructiva de la interdependència entre els aspectes afectius i el desenvolupament de la sexualitat, implicant-se de forma responsable en la millora del benestar emocional individual i col·lectiu en les relacions entre iguals",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b04.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b04.04",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Educació emocional",
       "subapartat": null,
       "text": "Manifestació d’actituds de respecte i empatia amb relació als drets LGTBIQ+ i a la pluralitat cultural, política, religiosa i altres, com a condicions essencials per a la millora del benestar individual i col·lectiu en una societat moderna amb diversitat d’opcions",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b04.04"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b04.05",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Educació emocional",
       "subapartat": null,
       "text": "Valoració de situacions de conflicte i desenvolupament d’accions de prevenció enfront les relacions abusives i el maltractament entre iguals en l’entorn educatiu",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b04.05"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b05.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Gestió personal i emocional",
       "subapartat": null,
       "text": "Organització i participació activa de gran varietat de situacions motrius essent capaç d’assumir diferents rols",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b05.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b05.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Gestió personal i emocional",
       "subapartat": null,
       "text": "Desenvolupament de la consciència, regulació i autonomia emocional com a capacitat de reconèixer, gestionar i autoregular les emocions (superació, perseverança, estrès, autocontrol en les situacions de contacte…) en contextos fisicoesportius",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b05.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b06.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Habilitats socials i valors",
       "subapartat": null,
       "text": "Aplicació d’habilitats socials que fomentin la convivència i la cohesió social en tot tipus de situacions",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b06.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b06.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Habilitats socials i valors",
       "subapartat": null,
       "text": "Comunicació assertiva, respecte per la resta i col·laboració i cooperació responsable i activa en contextos motrius diversos",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b06.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b06.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Habilitats socials i valors",
       "subapartat": null,
       "text": "Interiorització dels valors educatius de l’esport en el creixement personal",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b06.03"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b07.01",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Activitat física, gènere i discriminació",
       "subapartat": null,
       "text": "Responsabilitat i compromís actiu davant d’estereotips, actuacions discriminatòries de gènere, ètniques, socioeconòmiques, de competència motriu i qualsevol tipus de violència que es pugui donar",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b07.01"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b07.02",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Activitat física, gènere i discriminació",
       "subapartat": null,
       "text": "Promoció de la igualtat de gènere en la pràctica de qualsevol esport, en la difusió en mitjans de comunicació i en el reconeixement de referents esportius",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b07.02"
+      "academic_avancat": false
     },
     {
-      "nivell": "general",
+      "id": "eso.vce.c4.s.b07.03",
+      "nivell": "4t",
+      "nivell_norm": "ESO_C2",
       "bloc": "Activitat física, gènere i discriminació",
       "subapartat": null,
       "text": "Influència social, cultural i econòmica de l’esport en la societat actual: aspectes positius i negatius",
-      "nivell_norm": "ESO_GEN",
-      "academic_avancat": false,
-      "id": "eso.vce.gen.s.b07.03"
+      "academic_avancat": false
     }
   ],
   "te_sabers": true

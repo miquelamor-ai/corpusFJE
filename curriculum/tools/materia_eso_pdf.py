@@ -26,8 +26,16 @@ Sabers: l'apartat «Sabers» del PDF té aquesta forma, i l'eina la segueix lín
     línia que comença amb «●»                                                       -> subapartat
     línia que comença amb «-»                                                       -> saber
 
-A cada saber se li treu el punt final, com a la resta del corpus. Un guió sagnat sota un altre guió (sense «●»
+A cada saber se li treu el punt final, com a la resta del corpus. «academic_avancat» és cert quan el text del
+saber porta la marca «(*)» del PDF (a Matemàtiques de 4t). Un guió sagnat sota un altre guió (sense «●»
 entremig) atura la matèria: l'eina no l'entén.
+
+Mode --sabers: per a les matèries que ja venien del PDF (les de `criteris_eso_pdf.MATERIES` que aquesta eina no
+refà senceres), torna a extreure només els sabers i deixa competències i criteris com són. L'extracció anterior
+dels sabers llegia el text seguit i en algunes matèries enganxava el títol del subapartat o del bloc següent al
+final d'un saber, posava sabers sota un bloc que no era el seu o perdia el subapartat i el curs.
+
+    python curriculum/tools/materia_eso_pdf.py <carpeta amb els PDF> --sabers [--escriu] [materia ...]
 
 Identificadors: els mateixos de `criteris_eso_pdf.py`.
 
@@ -72,6 +80,7 @@ MATERIES = {
 
 NIVELL_DE = {"ESO_C1": "1r_3r", "ESO_C2": "4t", "ESO_2N": "2n", "ESO_4T": "4t", "ESO_GEN": "general"}
 ORDINALS_LLETRA = {"primer": "1r", "segon": "2n", "tercer": "3r", "quart": "4t"}
+MARQUES = "●•\uf0b7"                                # marca de subapartat (la segona forma és de la font Symbol)
 BASE_URL = "https://xtec.gencat.cat/web/.content/curriculum/eso/curriculum-175-2022/"
 
 
@@ -148,8 +157,8 @@ def extreu_sabers(pdf_path, clau_defecte):
             continue
         if bloc is None:                                # paràgrafs generals abans del primer bloc
             continue
-        if text.startswith("●"):
-            sub = {"text": text.lstrip("● ").strip()}
+        if text[0] in MARQUES:
+            sub = {"text": text.lstrip(MARQUES + " ").strip()}
             actual = ["sub", sub, x, np, y]
             continue
         if text == "-" or text.startswith("- "):
@@ -173,6 +182,8 @@ def extreu_sabers(pdf_path, clau_defecte):
         else:
             avisos.append(f"paràgraf sense marca enmig dels sabers (no s'ha desat com a saber): «{text[:80]}»")
             actual = None
+    for b in blocs:
+        b["bloc"] = b["bloc"].rstrip(".")               # alguns títols de bloc porten punt final i d'altres no
     return items, blocs, re.sub(r"\s+", " ", " ".join(tot)).strip(), avisos
 
 
@@ -241,7 +252,7 @@ def refes(nom, pdf_dir, escriu):
             "id": f"eso.{codi}.{cicle}.s.b{nb:02d}.{ordre[(cicle, nb)]:02d}",
             "nivell": it["nivell"], "nivell_norm": it["nivell_norm"], "bloc": it["bloc"]["bloc"],
             "subapartat": sense_punt(it["sub"]["text"]) if it["sub"] else None,
-            "text": sense_punt(it["text"]), "academic_avancat": False})
+            "text": sense_punt(it["text"]), "academic_avancat": "(*)" in it["text"]})
     buits = [b["bloc"] for b in blocs if not any(i["bloc"] is b for i in items)]
     if buits:
         informe["avisos"].append(f"blocs sense cap saber: {buits}")
@@ -294,10 +305,75 @@ def refes(nom, pdf_dir, escriu):
     return informe
 
 
+def refes_sabers(nom, pdf_dir, escriu):
+    """Torna a extreure només els sabers d'una matèria que ja venia del PDF. No toca competències ni criteris."""
+    import criteris_eso_pdf as crit
+    fitxer = ARREL / "eso" / nom / f"{nom}_eso.json"
+    dades = json.loads(fitxer.read_text(encoding="utf-8"))
+    codi = dades["meta"]["codi_area"].lower()
+    vells = dades.get("sabers_items", [])
+    claus = sorted({s["nivell_norm"] for s in vells})
+    pdf_path = Path(pdf_dir) / crit.MATERIES[nom]
+    informe = {"fitxer": fitxer.name, "pdf": crit.MATERIES[nom], "escrit": False}
+    # sense títols de cursos al PDF, els sabers es queden sota la clau única que ja tenia el fitxer
+    items, blocs, _text, avisos = extreu_sabers(pdf_path, claus[0] if len(claus) == 1 else None)
+    informe["avisos"] = avisos
+    if any(i["nivell_norm"] is None or i["nivell_norm"] == "?" for i in items):
+        informe["no_aplicat"] = "hi ha sabers sense nivell: el PDF no porta títols de cursos i el fitxer en té més d'un"
+        return informe
+    tot = extreu(pdf_path)[3]                           # text del PDF sense capçaleres ni peus de pàgina
+    num_bloc, ordre, nous = {}, {}, []
+    for b in blocs:
+        cicle = CICLE.get(b["nivell_norm"], "gen")
+        num_bloc[id(b)] = (cicle, sum(1 for k in num_bloc.values() if k[0] == cicle) + 1)
+    for it in items:
+        cicle, nb = num_bloc[id(it["bloc"])]
+        ordre[(cicle, nb)] = ordre.get((cicle, nb), 0) + 1
+        nous.append({
+            "id": f"eso.{codi}.{cicle}.s.b{nb:02d}.{ordre[(cicle, nb)]:02d}",
+            "nivell": NIVELL_DE.get(it["nivell_norm"]), "nivell_norm": it["nivell_norm"], "bloc": it["bloc"]["bloc"],
+            "subapartat": sense_punt(it["sub"]["text"]) if it["sub"] else None,
+            "text": sense_punt(it["text"]), "academic_avancat": "(*)" in it["text"]})
+    clau = lambda s: (s.get("id"), s["nivell_norm"], s["bloc"], s["subapartat"], s["text"])
+    canviats = sum(1 for a, b in zip(vells, nous) if clau(a) != clau(b)) + abs(len(vells) - len(nous))
+    ids_vells = {s.get("id"): compacta(s["text"]) for s in vells}
+    mateix_id_altre_text = [s["id"] for s in nous if s["id"] in ids_vells and ids_vells[s["id"]] != compacta(s["text"])]
+    informe["academic_avancat"] = [sum(1 for s in vells if s.get("academic_avancat")), sum(1 for s in nous if s["academic_avancat"])]
+    no_trobats = [s["id"] for s in nous if compacta(s["text"]) not in tot]
+    informe.update(
+        sabers_abans=len(vells), sabers_ara=len(nous), sabers_canviats=canviats,
+        blocs_abans=len({(s["nivell_norm"], s["bloc"]) for s in vells}), blocs_ara=len(blocs),
+        subapartats_abans=len({(s["nivell_norm"], s["bloc"], s["subapartat"]) for s in vells if s["subapartat"]}),
+        subapartats_ara=len({(s["nivell_norm"], s["bloc"], s["subapartat"]) for s in nous if s["subapartat"]}),
+        nivells_abans=claus, nivells_ara=sorted({s["nivell_norm"] for s in nous}),
+        ids_que_ara_son_un_altre_saber=len(mateix_id_altre_text), sabers_no_trobats=no_trobats)
+    surt = {}
+    for k, v in dades.items():                          # es conserva l'ordre de les claus del fitxer
+        if k == "sabers_items":
+            surt["blocs_sabers"] = [{"nivell_norm": b["nivell_norm"], "bloc": b["bloc"], "introduccio": b["introduccio"]} for b in blocs]
+            surt[k] = nous
+        elif k != "blocs_sabers":
+            surt[k] = v
+    surt["te_sabers"] = bool(nous)
+    surt["_validacio"].update(sabers=len(nous), sabers_no_trobats=no_trobats, pdf=crit.MATERIES[nom],
+                              sabers_metode="sabers tornats a extreure línia a línia (curriculum/tools/materia_eso_pdf.py --sabers)",
+                              sabers_data=date.today().isoformat())
+    if escriu:
+        fitxer.write_text(json.dumps(surt, ensure_ascii=False, indent=2), encoding="utf-8")
+        informe["escrit"] = True
+    return informe
+
+
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--escriu"]
+    args = [a for a in sys.argv[1:] if a not in ("--escriu", "--sabers")]
     if not args:
         sys.exit(__doc__)
+    if "--sabers" in sys.argv:
+        import criteris_eso_pdf as crit
+        meves = {n.split("/")[1] for n in MATERIES}
+        for nom in [n for n in crit.MATERIES if n not in meves and (not args[1:] or n in args[1:])]:
+            print(json.dumps(refes_sabers(nom, args[0], "--escriu" in sys.argv), ensure_ascii=False, indent=1))
+        sys.exit()
     triats = [n for n in MATERIES if not args[1:] or n.split("/")[1] in args[1:]]
     for nom in triats:
         print(json.dumps(refes(nom, args[0], "--escriu" in sys.argv), ensure_ascii=False, indent=1))
