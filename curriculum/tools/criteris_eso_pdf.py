@@ -42,6 +42,18 @@ del corpus i el del PDF no coincideixen, o cap text de competència coincideix a
 d'aquest PDF: només s'escriu amb --forca, i els criteris de les competències que no són al corpus queden fora
 (l'informe els compta).
 
+La capçalera pot tenir més d'una línia i portar el nom de la matèria («Educació Plàstica, Visual i Audiovisual
+(1r a 3r)» | «Expressió Artística (4t)»): només se'n llegeixen els cursos.
+
+Sabers: el cicle de l'identificador surt de «nivell_norm». Si «nivell» i «nivell_norm» es contradiuen (a Música
+hi ha sabers amb «nivell» 4t i «nivell_norm» ESO_C1), l'identificador segueix «nivell» i l'informe ho compta;
+cap dels dos camps es modifica.
+
+Comprovacions de l'informe: nombre de criteris abans i després per clau, numeració correlativa de cada
+competència, criteris fets de més d'un bloc de text (units entre pàgines: cal llegir-los), criteris que no
+acaben en punt (poden ser una frase tallada o una falta del PDF), competències amb text diferent del PDF i
+sabers la frase sencera dels quals no surt al PDF.
+
 Identificadors
 --------------
     competència   eso.<codi_area>.ce<n>
@@ -351,6 +363,8 @@ def aplica(nom, pdf_dir, escriu, forca=False):
     if cap or not ve_del_pdf:                           # camps nous: només on aporten alguna cosa
         dades["_validacio"].update(pdf=MATERIES[nom], capcalera_columnes=cap,
                                    competencies_identiques_al_pdf=f"{ce_iguals} de {len(comps)} (el PDF en té {len(ces)})")
+    if fora:
+        dades["_validacio"]["criteris_del_pdf_sense_competencia_al_corpus"] = len(fora)
     dades["meta"]["metode_extraccio"] = ("criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); "
                                          "resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa")
     if not ve_del_pdf:
