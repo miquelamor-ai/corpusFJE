@@ -8,7 +8,7 @@
     "data_decret": "2022-09-27",
     "font": "PDF oficial XTEC: Tecnologia.pdf",
     "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
-    "metode_extraccio": "pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
+    "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
     "versio_schema": "1.2",
     "data_generacio": "2026-05-09",
     "descripcio": "La Tecnologia a l'ESO és la matèria que desenvolupa en l'alumnat la competència per comprendre, analitzar i crear solucions tècniques als problemes de la vida quotidiana i de la societat. Combina el pensament tecnològic amb la pràctica de taller i el disseny, i prepara per a la Tecnologia i la Digitalització de Batxillerat, els cicles formatius de FP de la família industrial i per a qualsevol àmbit professional que requereixi competència tècnica.\n\nEls constructes disciplinaris fonamentals inclouen el procés tecnològic (identificació del problema, disseny, construcció, avaluació), els materials i les seves propietats (fusta, metall, plàstic, compostos), les estructures i els esforços (tracció, compressió, flexió, torsió), els mecanismes (engranatges, politges, biela-manovella), l'electricitat bàsica (circuits, llei d'Ohm, components) i la programació com a eina de control (blocs, Python bàsic, Arduino). El disseny assistit per ordinador (CAD) i la fabricació digital (impressió 3D, tall làser) completen el currículum.\n\nL'enfocament pedagògic és eminentment pràctic i basat en el projecte tecnològic: l'alumne dissenya, construeix i avalua artefactes reals al taller. La metodologia combina el treball manual amb eines, el disseny en CAD i la programació de microcontroladors. El treball en equip, la distribució de tasques i la memòria tècnica del projecte formen part de l'aprenentatge. L'avaluació integra el producte final, el procés de treball i la documentació tècnica elaborada."
@@ -20,22 +20,26 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca1.1",
             "codi": "CA1.1",
             "text": "Idear i planificar solucions tecnològiques emprenedores que generin un valor a la comunitat, a partir de l’observació i l’anàlisi de l’entorn més proper, tot estudiant les necessitats, els requisits i les possibilitats de millora.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca1.2",
             "codi": "CA1.2",
             "text": "Aplicar, amb iniciativa, estratègies col·laboratives de gestió de projectes amb perspectiva interdisciplinària, seguint un procés iteratiu de validació, des de la fase d’ideació fins a la resolució de problemes.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca1.3",
             "codi": "CA1.3",
             "text": "Desenvolupar la gestió del projecte de manera creativa, aplicant estratègies i tècniques col·laboratives, així com mètodes de recerca per a la ideació de solucions eficients, innovadores i respectuoses amb el medi ambient.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce1"
     },
     {
       "codi": "CE2",
@@ -43,22 +47,26 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca2.1",
             "codi": "CA2.1",
             "text": "Analitzar el disseny d’un producte que doni resposta a una necessitat plantejada, avaluant-ne la demanda, l’evolució i la previsió de fi del cicle de vida amb criteri ètic, sostenible i responsable.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca2.2",
             "codi": "CA2.2",
             "text": "Fabricar productes i solucions tecnològiques, fent ús del disseny assistit, utilitzant les diferents tècniques d’elaboració manual, mecànica i digital, emprant de manera adequada els diferents materials i recursos mecànics, elèctrics, electrònics i digitals.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca2.3",
             "codi": "CA2.3",
             "text": "Argumentar les solucions tecnològiques aportades a les necessitats plantejades, valorant-ne laviabilitat econòmica, l’ús funcional, sostenible i eficient.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce2"
     },
     {
       "codi": "CE3",
@@ -66,17 +74,20 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca3.1",
             "codi": "CA3.1",
             "text": "Intercanviar informació i fomentar el treball en equip de manera assertiva, emprant les eines digitals, el vocabulari tècnic, símbols i esquemes de sistemes tecnològics apropiats.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca3.2",
             "codi": "CA3.2",
             "text": "Presentar i difondre les propostes o solucions tecnològiques de manera concreta, emprant l’entonació, l’expressió, l’adaptació del discurs i del temps, usant un llenguatge inclusiu i lliure d’estereotips sexistes.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce3"
     },
     {
       "codi": "CE4",
@@ -84,17 +95,20 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca4.1",
             "codi": "CA4.1",
             "text": "Dissenyar, construir, controlar i/o simular sistemes automàtics programables i robots que siguin capaços de fer tasques de forma autònoma, aplicant coneixements de mecànica, electrònica, pneumàtica i components dels sistemes de control, així com altres coneixements interdisciplinaris.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca4.2",
             "codi": "CA4.2",
             "text": "Integrar a les màquines i sistemes tecnològics aplicacions digitals emergents de control i simulació com Internet de les coses, tractament massiu de dades (big data) i intel·ligència artificial amb sentit crític, ètic i sostenible.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce4"
     },
     {
       "codi": "CE5",
@@ -102,27 +116,32 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca5.1",
             "codi": "CA5.1",
             "text": "Resoldre tasques proposades de manera eficient mitjançant l’ús i la configuració de diferents aplicacions i eines digitals, tot aplicant coneixements interdisciplinaris amb autonomia.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca5.2",
             "codi": "CA5.2",
             "text": "Utilitzar en el disseny de solucions, eines de representació en tres dimensions i d’experimentació virtual mitjançant simuladors, per a la construcció del coneixement tecnològic.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca5.3",
             "codi": "CA5.3",
             "text": "Emprar diferents gestors de presentació, eines de difusió o publicació de la informació per a la realització de tasques col·laboratives.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca5.4",
             "codi": "CA5.4",
             "text": "Configurar programes o aplicacions informàtiques per al control de diferents automatismes.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce5"
     },
     {
       "codi": "CE6",
@@ -130,22 +149,26 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.tec.c13.ca6.1",
             "codi": "CA6.1",
             "text": "Fer un ús responsable de la tecnologia, mitjançant l’anàlisi i l’aplicació de criteris de sostenibilitat en la selecció de materials, el disseny i els processos de fabricació dels productes tecnològics, tot minimitzant l’impacte en la societat i el planeta.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca6.2",
             "codi": "CA6.2",
             "text": "Analitzar els beneficis i valorar la contribució de les tecnologies al desenvolupament sostenible i la cura de l’entorn, que aporten l’arquitectura bioclimàtica, les energies renovables i la mobilitat eficient.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.tec.c13.ca6.3",
             "codi": "CA6.3",
             "text": "Identificar i valorar la repercussió i els beneficis del desenvolupament de projectes tecnològics de caràcter social per mitjà de comunitats obertes, accions de voluntariat o projectes de servei a la comunitat.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.tec.ce6"
     }
   ],
   "sabers": [
@@ -155,10 +178,13 @@
     }
   ],
   "_validacio": {
-    "fragments_ok": 51,
-    "fragments_no_trobats": 0,
-    "pct_verificat": 100.0,
-    "errors_mostra": []
+    "metode": "frase sencera present al PDF oficial (criteris extrets per columnes amb PyMuPDF)",
+    "data": "2026-11-28",
+    "criteris": 17,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [],
+    "sabers": 25,
+    "sabers_no_trobats": []
   },
   "sabers_items": [
     {
@@ -167,7 +193,8 @@
       "subapartat": null,
       "text": "Aplicació d’estratègies de gestió de projectes col·laboratius i de tècniques de resolució de problemes iteratives",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.01"
     },
     {
       "nivell": "general",
@@ -175,7 +202,8 @@
       "subapartat": null,
       "text": "Cerca, comparació i estudi de les necessitats del centre educatiu, dels àmbits local i regional, etc. per al plantejament de projectes col·laboratius o cooperatius",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.02"
     },
     {
       "nivell": "general",
@@ -183,7 +211,8 @@
       "subapartat": null,
       "text": "Implementació de diferents tècniques d’ideació per a la resolució de problemes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.03"
     },
     {
       "nivell": "general",
@@ -191,7 +220,8 @@
       "subapartat": null,
       "text": "Resolució de problemes amb actitud emprenedora, creativa i perseverant, des d’una perspectiva interdisciplinària de l’activitat tecnològica, tot fomentant la satisfacció i l’interès pel treball i la qualitat del mateix. ● Productes i materials",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.04"
     },
     {
       "nivell": "general",
@@ -199,7 +229,8 @@
       "subapartat": null,
       "text": "Selecció i utilització de diferents productes i materials per a la resolució de problemes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.05"
     },
     {
       "nivell": "general",
@@ -207,7 +238,8 @@
       "subapartat": null,
       "text": "Anàlisi del cicle de vida d’un producte i identificació de les diferents fases",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.06"
     },
     {
       "nivell": "general",
@@ -215,7 +247,8 @@
       "subapartat": null,
       "text": "Selecció de materials tot utilitzant diverses estratègies, d’acord amb les seves propietats o requisits, per a la resolució de problemes i projectes. ● Fabricació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.07"
     },
     {
       "nivell": "general",
@@ -223,7 +256,8 @@
       "subapartat": null,
       "text": "Valoració, selecció i utilització de diferents tècniques de fabricació en la resolució de problemes i projectes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.08"
     },
     {
       "nivell": "general",
@@ -231,7 +265,8 @@
       "subapartat": null,
       "text": "Utilització de diferents eines de disseny i de fabricació assistit per ordinador en 2D i 3D, per a la representació i/o fabricació de peces aplicades a projectes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.09"
     },
     {
       "nivell": "general",
@@ -239,7 +274,8 @@
       "subapartat": null,
       "text": "Valoració, selecció i utilització de diferents tècniques de fabricació manual i mecànica, en les aplicacions pràctiques",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.10"
     },
     {
       "nivell": "general",
@@ -247,7 +283,8 @@
       "subapartat": null,
       "text": "Implementació, en aplicacions pràctiques, de tècniques de fabricació digital, com la impressió 3D i el tall. ● Difusió",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.11"
     },
     {
       "nivell": "general",
@@ -255,7 +292,8 @@
       "subapartat": null,
       "text": "Documentació, presentació i difusió de projectes, integrant diferents elements, tècniques i eines. Utilització d’una comunicació efectiva basada en una entonació, expressió, gestió del temps i adaptació del discurs i amb un ús de llenguatge inclusiu i lliure d’estereotips de gènere",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b01.12"
     },
     {
       "nivell": "general",
@@ -263,7 +301,8 @@
       "subapartat": null,
       "text": "Identificació dels components electrònics analògics bàsics i la seva simbologia, amb l’anàlisi i el muntatge físic i simulats de circuits elementals",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b02.01"
     },
     {
       "nivell": "general",
@@ -271,7 +310,8 @@
       "subapartat": null,
       "text": "Representació, anàlisi, disseny, simulació i muntatge de circuits electrònics digitals senzills i la seva aplicació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b02.02"
     },
     {
       "nivell": "general",
@@ -279,7 +319,8 @@
       "subapartat": null,
       "text": "Representació, anàlisi, disseny, simulació i muntatge de circuits pneumàtics bàsics amb components que compleixin una determinada funció en un mecanisme o màquina",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b02.03"
     },
     {
       "nivell": "general",
@@ -287,7 +328,8 @@
       "subapartat": null,
       "text": "Anàlisi, descripció i relació dels diferents elements mecànics, electrònics i pneumàtics aplicats a la robòtica, fent ús del muntatge físic o simulat",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b02.04"
     },
     {
       "nivell": "general",
@@ -295,7 +337,8 @@
       "subapartat": null,
       "text": "Utilització de diferents components de sistemes de control programat: controladors, sensors i actuadors, que permetin l’optimització dels recursos i apliquin l’automatització i la robotització",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b03.01"
     },
     {
       "nivell": "general",
@@ -303,7 +346,8 @@
       "subapartat": null,
       "text": "Disseny i implementació d’aplicacions informàtiques per a ordinador i dispositius mòbils. Utilització de simuladors informàtics en la verificació i comprovació del funcionament dels sistemes dissenyats. Introducció de les aplicacions de la intel·ligència artificial i al tractament massiu de dades (Big Data). Ús d’espais digitals compartits i discos virtuals per l’emmagatzematge i compartició d’informació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b03.02"
     },
     {
       "nivell": "general",
@@ -311,7 +355,8 @@
       "subapartat": null,
       "text": "Integració de les telecomunicacions en els sistemes de control digital; Internet de les coses amb els diferents elements, comunicacions i control, mitjançant l’aplicació pràctica per donar resposta a les necessitats personals o col·lectives",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b03.03"
     },
     {
       "nivell": "general",
@@ -319,7 +364,8 @@
       "subapartat": null,
       "text": "Disseny, construcció i control de robots senzills de manera física o simulada per al desenvolupament de tasques reals o fictícies",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b03.04"
     },
     {
       "nivell": "general",
@@ -327,7 +373,8 @@
       "subapartat": null,
       "text": "Selecció de materials i disseny de processos, productes i sistemes tecnològics per a una sostenibilitat mediambiental, econòmica i social",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b04.01"
     },
     {
       "nivell": "general",
@@ -335,7 +382,8 @@
       "subapartat": null,
       "text": "Justificació de l’energia com a factor tecnològic clau del desenvolupament sostenible. Eficiència energètica, consum responsable i energies renovables",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b04.02"
     },
     {
       "nivell": "general",
@@ -343,7 +391,8 @@
       "subapartat": null,
       "text": "Cerca, aplicació i disseny d’estratègies d’estalvi energètic en edificis. Anàlisi de l’arquitectura bioclimàtica i sostenible en la reducció de l’impacte ambiental tant en l’àmbit local com en el global",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b04.03"
     },
     {
       "nivell": "general",
@@ -351,7 +400,8 @@
       "subapartat": null,
       "text": "Anàlisi i valoració de la mobilitat sostenible dels diferents mitjans de transport públic o privat",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b04.04"
     },
     {
       "nivell": "general",
@@ -359,7 +409,8 @@
       "subapartat": null,
       "text": "Creació de comunitats obertes d’aprenentatge, foment del voluntariat tecnològic i la implementació de projectes de servei a la comunitat amb un compromís actiu tant en l’àmbit local com en el global",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.tec.gen.s.b04.05"
     }
   ],
   "te_sabers": true

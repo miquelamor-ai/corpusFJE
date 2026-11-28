@@ -8,7 +8,7 @@
     "data_decret": "2022-09-27",
     "font": "PDF oficial XTEC: Digitalitzacio.pdf",
     "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
-    "metode_extraccio": "pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
+    "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
     "versio_schema": "1.2",
     "data_generacio": "2026-05-09",
     "descripcio": "La Digitalització a l'ESO forma l'alumnat com a ciutadà digital competent, capaç de gestionar dispositius i entorns tecnològics, crear continguts i actuar de manera segura i crítica a la xarxa. La matèria no és instrumental en sentit estret: articula capacitats que travessen totes les àrees del currículum, des de la recerca d'informació a les Ciències Socials fins al tractament de dades a les Matemàtiques o la creació audiovisual a Educació Artística. Prepara per a la Tecnologia i Digitalització i per a qualsevol itinerari en què la competència digital sigui condició de participació plena.\n\nEls grans constructes disciplinaris s'organitzen en quatre eixos: la gestió de dispositius i sistemes (maquinari, sistemes operatius, xarxes, IoT); la creació de continguts i el desenvolupament d'aplicacions (pensament computacional, programació, producció multimèdia, realitat augmentada); la seguretat i el benestar digital (privadesa, identitat digital, petjada digital, riscos per a la salut); i la ciutadania digital crítica (drets d'autoria, desinformació, bretxa digital, impacte social de la IA i els algoritmes, ODS).\n\nL'enfocament pedagògic prioritza l'aprenentatge basat en reptes i situacions reals per sobre de la instrucció tècnica descontextualitzada. L'alumnat resol problemes autèntics, fabrica artefactes digitals i reflexiona sobre les implicacions ètiques i socials de les seves decisions tecnològiques. El treball col·laboratiu en xarxa, la documentació del procés i la comunicació dels resultats a audiències reals són pràctiques habituals. L'avaluació valora la resolució de problemes, la qualitat de les produccions digitals i la capacitat de reflexió crítica, no la memorització de procediments tècnics."
@@ -20,27 +20,32 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.dig.c13.ca1.1",
             "codi": "CA1.1",
             "text": "Connectar dispositius i gestionar xarxes locals aplicant els coneixements i processos associats a sistemes de comunicació amb fil i sense fil amb una actitud proactiva.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca1.2",
             "codi": "CA1.2",
             "text": "Gestionar, a nivell bàsic, sistemes operatius configurant-ne les característiques en funció de les necessitats personals.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca1.3",
             "codi": "CA1.3",
             "text": "Resoldre problemes tècnics senzills analitzant components i funcions dels dispositius digitals, avaluant les solucions de manera crítica i reformulant el procediment, si cal.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca1.4",
             "codi": "CA1.4",
-            "text": "Fer un ús responsable dels dispositius i de la seva utilització per promoure la sostenibilitat, tot fomentant la reutilització i l’estalvi i l’eficiència energètica La competència fa referència a la gestió de les eines i dispositius informàtics habituals de l’entorn de l’alumnat.",
+            "text": "Fer un ús responsable dels dispositius i de la seva utilització per promoure la sostenibilitat, tot fomentant la reutilització i l’estalvi i l’eficiència energètica",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.dig.ce1"
     },
     {
       "codi": "CE2",
@@ -48,32 +53,38 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.dig.c13.ca2.1",
             "codi": "CA2.1",
             "text": "Cercar i seleccionar informació per a la ideació de solucions innovadores, amb responsabilitat i sentit crític.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca2.2",
             "codi": "CA2.2",
             "text": "Dissenyar solucions possibles a problemes plantejats aplicant diferents formes de raonament, com el pensament de disseny i el pensament computacional, tenint en compte les tecnologies emergents, la realitat virtual, augmentada i mixta.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca2.3",
             "codi": "CA2.3",
             "text": "Generar o modificar, de forma individual o col·laborativa, continguts amb suport digital i creacions audiovisuals, integrant imatge, so i vídeo per a la construcció de produccions multimèdia.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca2.4",
             "codi": "CA2.4",
             "text": "Desenvolupar aplicacions fent servir el programari i els llenguatges de programació adients, per la resolució de problemes concrets tenint en compte criteris d’autoria i llicències d’ús.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca2.5",
             "codi": "CA2.5",
             "text": "Integrar els continguts digitals en entorns personals d’aprenentatge (pàgina web, espai al núvol, carpetes, etc.) autoregulant el propi aprenentatge de manera autònoma.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.dig.ce2"
     },
     {
       "codi": "CE3",
@@ -81,27 +92,32 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.dig.c13.ca3.1",
             "codi": "CA3.1",
             "text": "Configurar adequadament les opcions de privadesa de les aplicacions, xarxes socials i espais virtuals i utilitzar les eines i tècniques de seguretat, per protegir les dades personals, la petjada digital i preservar la seva identitat a la xarxa.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca3.2",
             "codi": "CA3.2",
             "text": "Configurar i actualitzar mesures de protecció i seguretat de dispositius i sistemes digitals d’ús habitual (antivirus, contrasenyes, bloqueig de pantalla, protecció de la comunicació, etc.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca3.3",
             "codi": "CA3.3",
             "text": "Identificar i prendre mesures per protegir-se davant d’amenaces, atacs, intrusions o infeccions que esdevenen a la xarxa.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca3.4",
             "codi": "CA3.4",
-            "text": "Identificar situacions de risc per a la salut associades a l’ús de les tecnologies digitals i adoptar les mesures necessàries per tenir cura de la pròpia salut.",
+            "text": "Identificar situacions de risc per a la salut associades a l’ús de les tecnologies digitals i adoptar les mesures necessàries per tenir cura de la pròpia salut.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.dig.ce3"
     },
     {
       "codi": "CE4",
@@ -109,27 +125,32 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.dig.c13.ca4.1",
             "codi": "CA4.1",
             "text": "Respectar els drets d’autoria i les llicències d’ús en la comunicació, col·laboració i participació a la xarxa, fent un ús ètic de les dades i de les produccions, i justificar-ne les raons.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca4.2",
             "codi": "CA4.2",
             "text": "Analitzar i valorar críticament les aportacions de les tecnologies digitals a les gestions administratives i el comerç electrònic, identificant els problemes derivats de la bretxa social d’accés i l’ús per a determinats col·lectius.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca4.3",
             "codi": "CA4.3",
             "text": "Valorar la importància de l’oportunitat, la facilitat i la llibertat d’expressió que suposen els mitjans digitals connectats, analitzant de manera crítica els missatges que es reben tenint en compte la seva objectivitat, ideologia, intencionalitat, biaixos i caducitat.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca4.4",
             "codi": "CA4.4",
             "text": "Participar, col·laborar i interactuar en espais virtuals de comunicació i plataformes d’aprenentatge col·laboratiu, compartint i publicant informació i dades, adaptant-se a diferents audiències amb una actitud respectuosa, responsable i participativa.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.dig.ce4"
     },
     {
       "codi": "CE5",
@@ -137,27 +158,32 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.dig.c13.ca5.1",
             "codi": "CA5.1",
             "text": "Identificar els canvis econòmics i socials derivats de l’ús de les tecnologies digitals aplicades a diferents àmbits.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca5.2",
             "codi": "CA5.2",
             "text": "Analitzar i valorar l’impacte de les tecnologies digitals en la societat tenint en compte els ODS.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca5.3",
             "codi": "CA5.3",
-            "text": "Aplicar les tecnologies emergents en el disseny de solucions a problemes reals tenint en compte els objectius de desenvolupament sostenible.",
+            "text": "Aplicar les tecnologies emergents en el disseny de solucions a problemes reals tenint en compte els objectius de desenvolupament sostenible. (Intel·ligència artificial, IoT, etc.).",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.dig.c13.ca5.4",
             "codi": "CA5.4",
             "text": "Analitzar l’ús d’eines de simulació i supercomputadors en el tractament de dades i valorar-ne l’impacte en la societat de la informació i l’aplicació a tecnologies associades.",
             "clau_origen": "ESO13"
           }
         ]
-      }
+      },
+      "id": "eso.dig.ce5"
     }
   ],
   "sabers": [
@@ -167,10 +193,13 @@
     }
   ],
   "_validacio": {
-    "fragments_ok": 47,
-    "fragments_no_trobats": 0,
-    "pct_verificat": 100.0,
-    "errors_mostra": []
+    "metode": "frase sencera present al PDF oficial (criteris extrets per columnes amb PyMuPDF)",
+    "data": "2026-11-28",
+    "criteris": 21,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [],
+    "sabers": 32,
+    "sabers_no_trobats": []
   },
   "sabers_items": [
     {
@@ -179,7 +208,8 @@
       "subapartat": null,
       "text": "Anàlisi, implementació i configuració d’ordinadors: elements, muntatge, configuració i resolució de problemes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.01"
     },
     {
       "nivell": "general",
@@ -187,7 +217,8 @@
       "subapartat": null,
       "text": "Gestió bàsica de sistemes operatius: instal·lació i configuració d’usuari",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.02"
     },
     {
       "nivell": "general",
@@ -195,7 +226,8 @@
       "subapartat": null,
       "text": "Gestió bàsica de sistemes de comunicació i Internet. Dispositius de xarxa i funcionament",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.03"
     },
     {
       "nivell": "general",
@@ -203,7 +235,8 @@
       "subapartat": null,
       "text": "Configuració d’una xarxa domèstica i connexió de dispositius",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.04"
     },
     {
       "nivell": "general",
@@ -211,7 +244,8 @@
       "subapartat": null,
       "text": "Posada en servei de dispositius connectats (IoT+Wearables). Configuració i connexió de dispositius",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.05"
     },
     {
       "nivell": "general",
@@ -219,7 +253,8 @@
       "subapartat": null,
       "text": "Reutilització de dispositius digitals adaptats a necessitats específiques",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.06"
     },
     {
       "nivell": "general",
@@ -227,7 +262,8 @@
       "subapartat": null,
       "text": "Aplicació d’estratègies d’estalvi i eficiència energètica en sistemes i dispositius electrònics",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b01.07"
     },
     {
       "nivell": "general",
@@ -235,7 +271,8 @@
       "subapartat": null,
       "text": "Ús d’estratègies eficaces de cerca i selecció crítica d’informació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b02.01"
     },
     {
       "nivell": "general",
@@ -243,7 +280,8 @@
       "subapartat": null,
       "text": "Edició i creació de continguts: aplicacions de productivitat, desenvolupament d’aplicacions senzilles per a dispositius mòbils i web, realitat virtual, augmentada i mixta",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b02.02"
     },
     {
       "nivell": "general",
@@ -251,7 +289,8 @@
       "subapartat": null,
       "text": "Comunicació i col·laboració sincrònica i asincrònica en xarxa",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b02.03"
     },
     {
       "nivell": "general",
@@ -259,7 +298,8 @@
       "subapartat": null,
       "text": "Publicació i difusió responsable d’informació i dades en xarxes informàtiques",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b02.04"
     },
     {
       "nivell": "general",
@@ -267,7 +307,8 @@
       "subapartat": null,
       "text": "Ús d’estratègies avançades de cerca i selecció crítica d’informació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.01"
     },
     {
       "nivell": "general",
@@ -275,7 +316,8 @@
       "subapartat": null,
       "text": "Edició i creació de continguts: desenvolupament d’aplicacions senzilles per a dispositius mòbils i web, fent servir diferents llenguatges de programació. Aplicació d’estructures de programació comunes: condicionals i repeticions",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.02"
     },
     {
       "nivell": "general",
@@ -283,7 +325,8 @@
       "subapartat": null,
       "text": "Ús d’eines per a la producció de continguts amb realitat virtual, augmentada i mixta",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.03"
     },
     {
       "nivell": "general",
@@ -291,7 +334,8 @@
       "subapartat": null,
       "text": "Desenvolupament de continguts per a Internet en format web, aplicant estàndards d’accessibilitat",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.04"
     },
     {
       "nivell": "general",
@@ -299,7 +343,8 @@
       "subapartat": null,
       "text": "Aplicació de tecnologies emergents (IA, IoT) en la implementació de solucions a problemes reals",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.05"
     },
     {
       "nivell": "general",
@@ -307,7 +352,8 @@
       "subapartat": null,
       "text": "Creació de continguts audiovisuals amb eines digitals. Ús d’eines d’edició i tractament d’imatge, àudio i vídeo",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.06"
     },
     {
       "nivell": "general",
@@ -315,7 +361,8 @@
       "subapartat": null,
       "text": "Aplicació de tècniques de raonament lògic com el pensament de disseny i el pensament computacional en la resolució de problemes en el disseny de solucions",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.07"
     },
     {
       "nivell": "general",
@@ -323,7 +370,8 @@
       "subapartat": null,
       "text": "Comunicació i col·laboració sincrònica i asincrònica en xarxa",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.08"
     },
     {
       "nivell": "general",
@@ -331,7 +379,8 @@
       "subapartat": null,
       "text": "Publicació i difusió responsable d’informació i dades en xarxes informàtiques",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.09"
     },
     {
       "nivell": "general",
@@ -339,7 +388,8 @@
       "subapartat": null,
       "text": "Pràctica de l’educació mediàtica: periodisme digital, blogosfera, estratègies comunicatives",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b03.10"
     },
     {
       "nivell": "general",
@@ -347,7 +397,8 @@
       "subapartat": null,
       "text": "Avaluació i configuració de la seguretat en dispositius. Mesures preventives i correctives per fer front a riscos, amenaces i atacs a dispositius",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b04.01"
     },
     {
       "nivell": "general",
@@ -355,7 +406,8 @@
       "subapartat": null,
       "text": "Aplicació de criteris de seguretat i de protecció de dades. Identitat, reputació, privadesa i empremta digital. Mesures preventives. Configuració de xarxes socials. Gestió d’identitats virtuals",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b04.02"
     },
     {
       "nivell": "general",
@@ -363,7 +415,8 @@
       "subapartat": null,
       "text": "Aplicació de criteris de seguretat en la salut física i mental. Riscos, amenaces al benestar personal. Opcions de resposta. Situacions de violència i de risc a la xarxa",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b04.03"
     },
     {
       "nivell": "general",
@@ -371,7 +424,8 @@
       "subapartat": null,
       "text": "Caracterització de la interactivitat a la xarxa: llibertat d’expressió, propietat intel·lectual i llicències d’ús",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.01"
     },
     {
       "nivell": "general",
@@ -379,7 +433,8 @@
       "subapartat": null,
       "text": "Ús crític de la xarxa, eines per detectar notícies falses i fraus",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.02"
     },
     {
       "nivell": "general",
@@ -387,7 +442,8 @@
       "subapartat": null,
       "text": "Gestió d’operacions administratives: serveis públics en línia, registres digitals i certificats oficials",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.03"
     },
     {
       "nivell": "general",
@@ -395,7 +451,8 @@
       "subapartat": null,
       "text": "Fer un ús segur del comerç electrònic: factures digitals, formes de pagament i criptomonedes",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.04"
     },
     {
       "nivell": "general",
@@ -403,7 +460,8 @@
       "subapartat": null,
       "text": "Gestió ètica en l’ús de dades i eines digitals: intel·ligència artificial, biaixos, algorísmics i ideològics, obsolescència programada i sobirania tecnològica",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.05"
     },
     {
       "nivell": "general",
@@ -411,7 +469,8 @@
       "subapartat": null,
       "text": "Aplicació proactiva de la responsabilitat social: plataformes d’iniciativa ciutadana, voluntariat i comunitats de maquinari i programari lliures",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.06"
     },
     {
       "nivell": "general",
@@ -419,7 +478,8 @@
       "subapartat": null,
       "text": "Anàlisi de l’impacte de les tecnologies digitals en la societat i els canvis socials i econòmics que se’n deriven",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.07"
     },
     {
       "nivell": "general",
@@ -427,7 +487,8 @@
       "subapartat": null,
       "text": "Comprendre la cultura digital com a font d’aprenentatge permanent, coneixement de les tecnologies digitals emergents i els seus àmbits d’aplicació",
       "nivell_norm": "ESO_GEN",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.dig.gen.s.b05.08"
     }
   ],
   "te_sabers": true

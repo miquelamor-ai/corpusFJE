@@ -8,7 +8,7 @@
     "data_decret": "2022-09-27",
     "font": "PDF oficial XTEC: Matematiques.pdf",
     "font_referencia": "https://xtec.gencat.cat/ca/curriculum/eso/",
-    "metode_extraccio": "pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
+    "metode_extraccio": "criteris: PyMuPDF per columnes (curriculum/tools/criteris_eso_pdf.py); resta: pdfplumber (mecanic) + regex (deterministic) — 0 IA generativa",
     "versio_schema": "1.2",
     "data_generacio": "2026-05-09",
     "descripcio": "Les Matemàtiques a l'ESO construeixen el pensament lògic, analític i quantitatiu de l'alumnat, proporcionant eines per modelitzar situacions, resoldre problemes i prendre decisions fonamentades en dades. La matèria és eix vertebrador de les ciències i la tecnologia, i connecta directament amb la Física i Química, la Biologia, la Tecnologia i les Ciències Socials. Prepara per a les Matemàtiques A o B de Batxillerat i per a qualsevol estudi superior que requereixi raonament formal.\n\nEls grans constructes disciplinaris inclouen el sentit numèric (fraccions, potències, nombres reals, estimació), el sentit algebraic (expressió, equació, funció, patró), el sentit espacial (geometria plana, volums, transformacions, trigonometria bàsica), el sentit estocàstic (estadística descriptiva, probabilitat, mostra) i el sentit de la mesura (unitats, escala, error, magnituds). La resolució de problemes com a procés i el raonament matemàtic com a pràctica transversal teixeixen tots els blocs.\n\nL'enfocament pedagògic prioritza la comprensió sobre el càlcul mecànic, el context real sobre l'exercici abstracte. Les tasques riques i obertes, la resolució en equip i la comunicació matemàtica oral i escrita substitueixen la pràctica repetitiva. L'ús de la calculadora, el full de càlcul i el programari dinàmic (GeoGebra) és habitual i legítim. L'avaluació valora el procés de resolució, la justificació del raonament i l'aplicació a situacions noves, no només el resultat final."
@@ -20,21 +20,25 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca1.1",
             "codi": "CA1.1",
             "text": "Interpretar problemes matemàtics organitzant-ne la informació donada i comprenent les preguntes formulades.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca1.2",
             "codi": "CA1.2",
             "text": "Elaborar representacions matemàtiques eficaces, amb recursos manipulables, gràfics i digitals, que condueixin a la comprensió i resolució de problemes i situacions de la vida quotidiana.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca1.3",
             "codi": "CA1.3",
             "text": "Analitzar i seleccionar eines i estratègies elaborades valorant-ne i contrastant-ne l’eficàcia i idoneïtat de manera raonada en la resolució de problemes.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca1.4",
             "codi": "CA1.4",
             "text": "Obtenir solucions matemàtiques d’un problema mobilitzant els coneixements necessaris i discriminant l’existència o no d’una o més solucions d’un problema.",
             "clau_origen": "ESO13"
@@ -42,27 +46,32 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca1.1",
             "codi": "CA1.1",
             "text": "Interpretar problemes matemàtics organitzant-ne la informació donada i comprenent les preguntes formulades.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca1.2",
             "codi": "CA1.2",
             "text": "Elaborar representacions matemàtiques eficaces, amb recursos manipulables, gràfics i digitals, que condueixin a la comprensió i resolució de problemes i situacions de la vida quotidiana.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca1.3",
             "codi": "CA1.3",
             "text": "Analitzar i seleccionar eines i estratègies elaborades valorant-ne i contrastant-ne l’eficàcia i idoneïtat de manera raonada en la resolució de problemes.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca1.4",
             "codi": "CA1.4",
             "text": "Obtenir solucions matemàtiques d’un problema mobilitzant els coneixements necessaris i discriminant l’existència o no d’una o més solucions d’un problema.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce1"
     },
     {
       "codi": "CE2",
@@ -70,11 +79,13 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca2.1",
             "codi": "CA2.1",
             "text": "Construir i expressar amb coherència idees i raonaments que permetin justificar la validesa de les solucions, processos i conclusions des de diferents perspectives (de gènere, de sostenibilitat, de consum responsable...).",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca2.2",
             "codi": "CA2.2",
             "text": "Generar preguntes a partir d’arguments matemàtics que permetin plantejar nous reptes relacionats amb el problema resolt.",
             "clau_origen": "ESO13"
@@ -82,17 +93,20 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca2.1",
             "codi": "CA2.1",
             "text": "Construir i expressar amb coherència idees i raonaments que permetin justificar la validesa de les solucions, processos i conclusions des de diferents perspectives (de gènere, de sostenibilitat, de consum responsable...).",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca2.2",
             "codi": "CA2.2",
             "text": "Generar preguntes a partir d’arguments matemàtics que permetin plantejar nous reptes relacionats amb el problema resolt.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce2"
     },
     {
       "codi": "CE3",
@@ -100,16 +114,19 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca3.1",
             "codi": "CA3.1",
             "text": "Plantejar preguntes en contextos diversos que es puguin respondre a través del coneixement matemàtic.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca3.2",
             "codi": "CA3.2",
             "text": "Fer conjectures matemàtiques senzilles de manera autònoma i raonada en un context en què l’alumne/a tingui llibertat creativa fent ús, si cal, d’eines tecnològiques (llenguatges de programació, fulls de càlcul, GeoGebra, fotografia matemàtica, vídeo, etc.).",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca3.3",
             "codi": "CA3.3",
             "text": "Proposar problemes de manera autònoma, creativa i raonada en un context.",
             "clau_origen": "ESO13"
@@ -117,22 +134,26 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca3.1",
             "codi": "CA3.1",
             "text": "Plantejar preguntes en contextos diversos que es puguin respondre a través del coneixement matemàtic.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca3.2",
             "codi": "CA3.2",
             "text": "Fer conjectures matemàtiques senzilles de manera autònoma i raonada en un context en què l’alumne/a tingui llibertat creativa fent ús, si cal, d’eines tecnològiques (llenguatges de programació, fulls de càlcul, GeoGebra, fotografia matemàtica, vídeo, etc.).",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca3.3",
             "codi": "CA3.3",
             "text": "Proposar problemes de manera autònoma, creativa i raonada en un context.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce3"
     },
     {
       "codi": "CE4",
@@ -140,21 +161,25 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca4.1",
             "codi": "CA4.1",
             "text": "Descompondre un problema o situació de la vida quotidiana en diferents parts, abordant-les d’una en una per poder trobar la solució global amb dispositius digitals.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca4.2",
             "codi": "CA4.2",
             "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca4.3",
             "codi": "CA4.3",
             "text": "Trobar els principis que generen els patrons d’un problema descartant les dades irrellevants tot identificant les parts més importants.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca4.4",
             "codi": "CA4.4",
             "text": "Generar instruccions pas a pas per resoldre un problema i d’altres similars provant i duent a terme possibles solucions amb dispositius digitals.",
             "clau_origen": "ESO13"
@@ -162,27 +187,32 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca4.1",
             "codi": "CA4.1",
             "text": "Descompondre un problema o situació de la vida quotidiana en diferents parts, abordant-les d’una en una per poder trobar la solució global amb dispositius digitals.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca4.2",
             "codi": "CA4.2",
             "text": "Reconèixer patrons, similituds i tendències en els problemes o situacions que es volen solucionar.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca4.3",
             "codi": "CA4.3",
             "text": "Trobar els principis que generen els patrons d’un problema descartant les dades irrellevants tot identificant les parts més importants.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca4.4",
             "codi": "CA4.4",
             "text": "Generar instruccions pas a pas per resoldre un problema i d’altres similars provant i duent a terme possibles solucions amb dispositius digitals.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce4"
     },
     {
       "codi": "CE5",
@@ -190,11 +220,13 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca5.1",
             "codi": "CA5.1",
             "text": "Identificar i usar les connexions entre diferents representacions d’un mateix concepte matemàtic quan s’extreu informació d’una d’aquestes per aplicar-la a l’altra.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca5.2",
             "codi": "CA5.2",
             "text": "Reconèixer i relacionar connexions entre diferents conceptes i coneixements matemàtics a través de situacions de la vida quotidiana per treure’n conclusions i tenir una visió integrada de les matemàtiques.",
             "clau_origen": "ESO13"
@@ -202,17 +234,20 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca5.1",
             "codi": "CA5.1",
             "text": "Identificar i usar les connexions entre diferents representacions d’un mateix concepte matemàtic quan s’extreu informació d’una d’aquestes per aplicar-la a l’altra.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca5.2",
             "codi": "CA5.2",
             "text": "Reconèixer i relacionar connexions entre diferents conceptes i coneixements matemàtics a través de situacions de la vida quotidiana per treure’n conclusions i tenir una visió integrada de les matemàtiques.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce5"
     },
     {
       "codi": "CE6",
@@ -220,21 +255,25 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca6.1",
             "codi": "CA6.1",
             "text": "Reconèixer i utilitzar les matemàtiques presents en la vida quotidiana usant els processos inherents a la investigació científica i matemàtica: inferir, mesurar, comunicar, classificar, predir…, en situacions susceptibles de ser abordades en termes matemàtics.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca6.2",
             "codi": "CA6.2",
             "text": "Reconèixer i utilitzar les connexions entre les matemàtiques i altres matèries, en situacions susceptibles de ser abordades en termes matemàtics.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca6.3",
             "codi": "CA6.3",
             "text": "Identificar i valorar l’aportació actual i històrica de les matemàtiques al progrés de la humanitat, també des d’una perspectiva de gènere, davant dels reptes que planteja la societat actual.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca6.4",
             "codi": "CA6.4",
             "text": "Desenvolupar l’esperit crític i el potencial creatiu de la matemàtica argumentant propostes innovadores en contextos científics, tecnològics, socials, artístics i culturals.",
             "clau_origen": "ESO13"
@@ -242,27 +281,32 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca6.1",
             "codi": "CA6.1",
             "text": "Reconèixer i utilitzar les matemàtiques presents en la vida quotidiana usant els processos inherents a la investigació científica i matemàtica: inferir, mesurar, comunicar, classificar, predir…, en situacions susceptibles de ser abordades en termes matemàtics.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca6.2",
             "codi": "CA6.2",
             "text": "Reconèixer i utilitzar les connexions entre les matemàtiques i altres matèries, en situacions susceptibles de ser abordades en termes matemàtics.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca6.3",
             "codi": "CA6.3",
             "text": "Identificar i valorar l’aportació actual i històrica de les matemàtiques al progrés de la humanitat, també des d’una perspectiva de gènere, davant dels reptes que planteja la societat actual.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca6.4",
             "codi": "CA6.4",
             "text": "Desenvolupar l’esperit crític i el potencial creatiu de la matemàtica argumentant propostes innovadores en contextos científics, tecnològics, socials, artístics i culturals.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce6"
     },
     {
       "codi": "CE7",
@@ -270,16 +314,19 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca7.1",
             "codi": "CA7.1",
             "text": "Comunicar informació de manera organitzada, utilitzant el llenguatge matemàtic adequat, oralment i per escrit, per a descriure, explicar justificar raonaments, procediments i conclusions.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca7.2",
             "codi": "CA7.2",
             "text": "Representar conceptes, procediments i resultats matemàtics amb claredat, utilitzant diferents eines i formes d’expressió, com per exemple a través del dibuix, la fotografia, els vídeos, les obres visuals i musicals, per visualitzar idees i estructurar processos matemàtics.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca7.3",
             "codi": "CA7.3",
             "text": "Dialogar entre iguals i debatre idees matemàtiques per descriure, explicar i justificar raonaments, processos i conclusions.",
             "clau_origen": "ESO13"
@@ -287,22 +334,26 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca7.1",
             "codi": "CA7.1",
             "text": "Comunicar informació de manera organitzada, utilitzant el llenguatge matemàtic adequat, oralment i per escrit, per a descriure, explicar justificar raonaments, procediments i conclusions.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca7.2",
             "codi": "CA7.2",
             "text": "Representar conceptes, procediments i resultats matemàtics amb claredat, utilitzant diferents eines i formes d’expressió, com per exemple a través del dibuix, la fotografia, els vídeos, les obres visuals i musicals, per visualitzar idees i estructurar processos matemàtics.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca7.3",
             "codi": "CA7.3",
             "text": "Dialogar entre iguals i debatre idees matemàtiques per descriure, explicar i justificar raonaments, processos i conclusions.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce7"
     },
     {
       "codi": "CE8",
@@ -310,26 +361,31 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca8.1",
             "codi": "CA8.1",
             "text": "Gestionar les pròpies emocions i desenvolupar l’autoconfiança per encarar nous reptes matemàtics perseverant en la seva resolució en qualsevol situació d’aprenentatge proposada.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca8.2",
             "codi": "CA8.2",
             "text": "Tenir consciència que s’està aprenent i de com s’està aprenent en qualsevol situació d’aprenentatge proposada",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca8.3",
             "codi": "CA8.3",
             "text": "Identificar els errors propis i expressar de manera raonada quin és el motiu que els provoquen (conceptuals, de procediment, d’estratègia...), en la resolució de reptes o problemes, perseverant en la seva resolució.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca8.4",
             "codi": "CA8.4",
             "text": "Participar de la pròpia avaluació gestionant estratègies que ajudin a superar les dificultats, en la revisió de les produccions realitzades.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca8.5",
             "codi": "CA8.5",
             "text": "Apreciar el potencial creatiu de la matemàtica així com la seva capacitat de generar harmonia i bellesa, en les creacions i produccions realitzades.",
             "clau_origen": "ESO13"
@@ -337,32 +393,38 @@
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca8.1",
             "codi": "CA8.1",
             "text": "Gestionar les pròpies emocions i desenvolupar l’autoconfiança per encarar nous reptes matemàtics perseverant en la seva resolució en qualsevol situació d’aprenentatge proposada.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca8.2",
             "codi": "CA8.2",
             "text": "Tenir consciència que s’està aprenent i de com s’està aprenent en qualsevol situació d’aprenentatge proposada",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca8.3",
             "codi": "CA8.3",
             "text": "Identificar els errors propis i expressar de manera raonada quin és el motiu que els provoquen (conceptuals, de procediment, d’estratègia...), en la resolució de reptes o problemes, perseverant en la seva resolució.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca8.4",
             "codi": "CA8.4",
             "text": "Participar de la pròpia avaluació gestionant estratègies que ajudin a superar les dificultats, en la revisió de les produccions realitzades.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca8.5",
             "codi": "CA8.5",
             "text": "Apreciar el potencial creatiu de la matemàtica així com la seva capacitat de generar harmonia i bellesa, en les creacions i produccions realitzades.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce8"
     },
     {
       "codi": "CE9",
@@ -370,29 +432,58 @@
       "criteris_avaluacio": {
         "ESO_C1": [
           {
+            "id": "eso.mat.c13.ca9.1",
             "codi": "CA9.1",
             "text": "Cooperar en el treball en equip tant en entorns presencials com virtuals, escoltant els altres i valorant les seves aportacions, respectant la perspectiva de gènere, en situacions en què es comparteixi i construeixi coneixement de manera conjunta.",
             "clau_origen": "ESO13"
           },
           {
+            "id": "eso.mat.c13.ca9.2",
             "codi": "CA9.2",
-            "text": "Col·laborar activament amb els altres, arribant a acords i complint-los, per assolir els objectius del grup relatius a la construcció del coneixement matemàtic, valorant l’èxit col·lectiu com una estratègia de millora personal. 9.3. Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions dels altres per generar nou aprenentatge matemàtic, tant individual com col·lectiu. 9.4. Ajudar a identificar errors i dificultats d’aprenentatge de les companyes i companys fent aportacions constructives i concretes que puguin ajudar a superar-los i a millorar.",
+            "text": "Col·laborar activament amb els altres, arribant a acords i complint-los, per assolir els objectius del grup relatius a la construcció del coneixement matemàtic, valorant l’èxit col·lectiu com una estratègia de millora personal.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.mat.c13.ca9.3",
+            "codi": "CA9.3",
+            "text": "Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions dels altres per generar nou aprenentatge matemàtic, tant individual com col·lectiu.",
+            "clau_origen": "ESO13"
+          },
+          {
+            "id": "eso.mat.c13.ca9.4",
+            "codi": "CA9.4",
+            "text": "Ajudar a identificar errors i dificultats d’aprenentatge de les companyes i companys fent aportacions constructives i concretes que puguin ajudar a superar-los i a millorar.",
             "clau_origen": "ESO13"
           }
         ],
         "ESO_C2": [
           {
+            "id": "eso.mat.c4.ca9.1",
             "codi": "CA9.1",
             "text": "Cooperar en el treball en equip tant en entorns presencials com virtuals, escoltant els altres i valorant les seves aportacions, respectant la perspectiva de gènere, en situacions en què es comparteixi i construeixi coneixement de manera conjunta.",
             "clau_origen": "ESO4"
           },
           {
+            "id": "eso.mat.c4.ca9.2",
             "codi": "CA9.2",
-            "text": "Col·laborar activament amb els altres, arribant a acords i complint-los, per assolir els objectius del grup relatius a la construcció del coneixement matemàtic, valorant l’èxit col·lectiu com una estratègia de millora personal. 9.3. Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions dels altres per generar nou aprenentatge matemàtic, tant individual com col·lectiu. 9.4. Ajudar a identificar errors i dificultats d’aprenentatge de les companyes i companys fent aportacions constructives i concretes que puguin ajudar a superar-los i a millorar.",
+            "text": "Col·laborar activament amb els altres, arribant a acords i complint-los, per assolir els objectius del grup relatius a la construcció del coneixement matemàtic, valorant l’èxit col·lectiu com una estratègia de millora personal.",
+            "clau_origen": "ESO4"
+          },
+          {
+            "id": "eso.mat.c4.ca9.3",
+            "codi": "CA9.3",
+            "text": "Equilibrar les necessitats personals amb les del grup, des de l’empatia i el respecte, reconeixent la diversitat i el valor de les aportacions dels altres per generar nou aprenentatge matemàtic, tant individual com col·lectiu.",
+            "clau_origen": "ESO4"
+          },
+          {
+            "id": "eso.mat.c4.ca9.4",
+            "codi": "CA9.4",
+            "text": "Ajudar a identificar errors i dificultats d’aprenentatge de les companyes i companys fent aportacions constructives i concretes que puguin ajudar a superar-los i a millorar.",
             "clau_origen": "ESO4"
           }
         ]
-      }
+      },
+      "id": "eso.mat.ce9"
     }
   ],
   "sabers": [
@@ -402,11 +493,22 @@
     }
   ],
   "_validacio": {
-    "fragments_ok": 74,
-    "fragments_no_trobats": 0,
-    "pct_verificat": 100.0,
-    "errors_mostra": [],
-    "validacio_pendent": false
+    "metode": "frase sencera present al PDF oficial (criteris extrets per columnes amb PyMuPDF)",
+    "data": "2026-11-28",
+    "criteris": 62,
+    "criteris_no_trobats": [],
+    "criteris_units_entre_pagines": [
+      "eso.mat.c13.ca6.1",
+      "eso.mat.c4.ca6.1"
+    ],
+    "sabers": 133,
+    "sabers_no_trobats": [],
+    "pdf": "Matematiques.pdf",
+    "capcalera_columnes": [
+      "1r, 2n i 3r",
+      "4t"
+    ],
+    "competencies_identiques_al_pdf": "9 de 9 (el PDF en té 9)"
   },
   "sabers_items": [
     {
@@ -415,7 +517,8 @@
       "subapartat": "Comptatge",
       "text": "Resolució de problemes i situacions de la vida quotidiana en els quals s’hagin de fer recomptes sistemàtics, utilitzant diferents estratègies (diagrames d’arbre, tècniques de combinatòria, etc.)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b01.01"
     },
     {
       "nivell": "1r_3r",
@@ -423,7 +526,8 @@
       "subapartat": "Quantitat",
       "text": "Interpretació de nombres grans i petits, reconeixement i utilització de la notació exponencial i científica",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b01.02"
     },
     {
       "nivell": "1r_3r",
@@ -431,7 +535,8 @@
       "subapartat": "Quantitat",
       "text": "Expressió d’estimacions amb la precisió requerida",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.01"
     },
     {
       "nivell": "1r_3r",
@@ -439,7 +544,8 @@
       "subapartat": "Quantitat",
       "text": "Ús dels nombres enters, fraccions, decimals i arrels per a expressar quantitats en diferents contextos, inclosos els de la vida quotidiana, amb la precisió requerida",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.02"
     },
     {
       "nivell": "1r_3r",
@@ -447,7 +553,8 @@
       "subapartat": "Quantitat",
       "text": "Ús dels nombres indoaràbics, la introducció del zero i els nombres negatius en la història de les matemàtiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.03"
     },
     {
       "nivell": "1r_3r",
@@ -455,7 +562,8 @@
       "subapartat": "Quantitat",
       "text": "Ús de les fraccions en l’antiguitat (Egipte, l’Índia i Grècia) i en l’actualitat",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.04"
     },
     {
       "nivell": "1r_3r",
@@ -463,7 +571,8 @@
       "subapartat": "Quantitat",
       "text": "Reconeixement i aplicació de diferents formes de representació de nombres enters, fraccionaris i decimals, inclosa la recta numèrica",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.05"
     },
     {
       "nivell": "1r_3r",
@@ -471,7 +580,8 @@
       "subapartat": "Quantitat",
       "text": "Selecció i utilització de la representació més adequada d’una mateixa quantitat (natural, sencer, decimal o fracció) per a cada situació o problema",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.06"
     },
     {
       "nivell": "1r_3r",
@@ -479,7 +589,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Aplicació d’estratègies de càlcul mental amb nombres naturals, fraccions i decimals",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.07"
     },
     {
       "nivell": "1r_3r",
@@ -487,7 +598,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Reconeixement i aplicació de les operacions amb nombres enters, fraccionaris o decimals útils per resoldre situacions contextualitzades",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.08"
     },
     {
       "nivell": "1r_3r",
@@ -495,7 +607,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Comprensió i utilització de les relacions inverses, entre: l’addició i la sostracció, la multiplicació i la divisió, la potència i les arrels, per simplificar i resoldre problemes",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.09"
     },
     {
       "nivell": "1r_3r",
@@ -503,7 +616,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Interpretació dels efectes de les operacions aritmètiques amb nombres enters, fraccions i expressions decimals",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.10"
     },
     {
       "nivell": "1r_3r",
@@ -511,7 +625,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Ús de les propietats de les operacions aritmètiques (suma, resta, multiplicació i divisió) per realitzar càlculs de manera eficient amb nombres naturals, enters, fraccionaris i decimals tant mentalment com de manera manual, amb calculadora o full de càlcul, adaptant les estratègies a cada situació",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.11"
     },
     {
       "nivell": "1r_3r",
@@ -519,7 +634,8 @@
       "subapartat": "Relacions",
       "text": "Utilització de factors primers, múltiples i divisors per a resoldre problemes, mitjançant estratègies i/o eines diverses, inclòs l’ús de la calculadora",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.12"
     },
     {
       "nivell": "1r_3r",
@@ -527,7 +643,8 @@
       "subapartat": "Relacions",
       "text": "Comparació i ordenació de fraccions, decimals i percentatges amb eficàcia trobant la seva situació exacta o aproximada en la recta numèrica",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.13"
     },
     {
       "nivell": "1r_3r",
@@ -535,7 +652,8 @@
       "subapartat": "Raonament proporcional",
       "text": "Identificació de situacions proporcionals i no proporcionals (incloent situacions de proporcionalitat inversa) en problemes de la vida quotidiana. Comprensió i representació de les relacions quantitatives",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.14"
     },
     {
       "nivell": "1r_3r",
@@ -543,7 +661,8 @@
       "subapartat": "Raonament proporcional",
       "text": "Percentatges: comprensió i utilització en la resolució de problemes, inclosos els majors que 100% o menors que 1%",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.15"
     },
     {
       "nivell": "1r_3r",
@@ -551,7 +670,8 @@
       "subapartat": "Raonament proporcional",
       "text": "Desenvolupament i anàlisi de mètodes per resoldre problemes en situacions de proporcionalitat directa en diferents contextos (augments i disminucions percentuals, rebaixes i pujades de preus, impostos, canvis de divises, càlculs geomètrics, escales, etc.)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.16"
     },
     {
       "nivell": "1r_3r",
@@ -559,7 +679,8 @@
       "subapartat": "Educació financera",
       "text": "Interpretació de la informació numèrica en contextos financers senzills",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.17"
     },
     {
       "nivell": "1r_3r",
@@ -567,7 +688,8 @@
       "subapartat": "Educació financera",
       "text": "Mètodes per a la presa de decisions de consum responsable ateses les relacions qualitat-preu i al valor-preu en contextos quotidians",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b02.18"
     },
     {
       "nivell": "1r_3r",
@@ -575,7 +697,8 @@
       "subapartat": "Magnitud",
       "text": "Atributs mesurables dels objectes físics i matemàtics: recerca i relació entre aquests",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.01"
     },
     {
       "nivell": "1r_3r",
@@ -583,7 +706,8 @@
       "subapartat": "Magnitud",
       "text": "Elecció de les unitats i operacions adequades en situacions que impliquin mesura",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.02"
     },
     {
       "nivell": "1r_3r",
@@ -591,7 +715,8 @@
       "subapartat": "Magnitud",
       "text": "Comparació de les unitats pròpies del sistema mètric decimal amb unes altres presents en diferents contextos",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.03"
     },
     {
       "nivell": "1r_3r",
@@ -599,7 +724,8 @@
       "subapartat": "Magnitud",
       "text": "Avaluació de la importància de l’establiment del metre com a mesura universal en el context històric en què es va produir i en el context actual",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.04"
     },
     {
       "nivell": "1r_3r",
@@ -607,7 +733,8 @@
       "subapartat": "Mesurament",
       "text": "Selecció i ús d’instruments (analògic o digital) i unitats adequades per mesurar de manera directa diferents magnituds de l’entorn",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.05"
     },
     {
       "nivell": "1r_3r",
@@ -615,7 +742,8 @@
       "subapartat": "Mesurament",
       "text": "Deducció, interpretació i aplicació de les principals estratègies per obtenir longituds, àrees i volums en figures planes i tridimensionals",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.06"
     },
     {
       "nivell": "1r_3r",
@@ -623,7 +751,8 @@
       "subapartat": "Mesurament",
       "text": "Relació entre les aplicacions dels teoremes de Tales i de Pitàgores en els diferents contextos històrics en què s’han utilitzat (Grècia, Índia, Xina)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.07"
     },
     {
       "nivell": "1r_3r",
@@ -631,7 +760,8 @@
       "subapartat": "Mesurament",
       "text": "Ús de representacions planes d’objectes tridimensionals per visualitzar i resoldre problemes d’àrees, entre d’altres",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.08"
     },
     {
       "nivell": "1r_3r",
@@ -639,7 +769,8 @@
       "subapartat": "Mesurament",
       "text": "Generació de representacions planes, manualment o digitalment, d’objectes geomètrics plans o tridimensionals, amb característiques donades, com les longituds dels costats, les mesures dels angles, les longituds de les arestes",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.09"
     },
     {
       "nivell": "1r_3r",
@@ -647,7 +778,8 @@
       "subapartat": "Estimació i relacions",
       "text": "Formulació de conjectures sobre mesures o relacions entre les mateixes basades en estimacions",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.10"
     },
     {
       "nivell": "1r_3r",
@@ -655,7 +787,8 @@
       "subapartat": "Estimació i relacions",
       "text": "Presa de decisió justificada del grau de precisió requerida en situacions de mesura",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.11"
     },
     {
       "nivell": "1r_3r",
@@ -663,7 +796,8 @@
       "subapartat": "Estimació i relacions",
       "text": "Valoració de les mesures del radi de la Terra i de les distàncies Terra-Lluna a la Grècia antiga",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b03.12"
     },
     {
       "nivell": "1r_3r",
@@ -671,7 +805,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Descripció i classificació de formes geomètriques planes i tridimensionals en funció de les seves propietats o característiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.01"
     },
     {
       "nivell": "1r_3r",
@@ -679,7 +814,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Reconeixement de les relacions geomètriques com la congruència, la semblança i la relació pitagòrica en figures planes i tridimensionals",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.02"
     },
     {
       "nivell": "1r_3r",
@@ -687,7 +823,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Construcció de formes geomètriques amb diferents eines: materials manipulables, instruments de dibuix, programes de geometria dinàmica, realitat augmentada, etc",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.03"
     },
     {
       "nivell": "1r_3r",
@@ -695,7 +832,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Construcció de figures geomètriques en diferents contextos històrics, en particular a la Grècia antiga (Euclides)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.04"
     },
     {
       "nivell": "1r_3r",
@@ -703,7 +841,8 @@
       "subapartat": "Localització i sistemes de representació",
       "text": "Localització i descripció de relacions espacials: coordenades geomètriques i altres sistemes de representació",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.05"
     },
     {
       "nivell": "1r_3r",
@@ -711,7 +850,8 @@
       "subapartat": "Moviments i transformacions",
       "text": "Anàlisis de transformacions elementals com a girs, translacions i simetries en situacions diverses utilitzant eines tecnològiques i/o manipulatives",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.06"
     },
     {
       "nivell": "1r_3r",
@@ -719,7 +859,8 @@
       "subapartat": "Visualització i modelització geomètrica",
       "text": "Ús de models geomètrics per representar i explicar relacions numèriques i algebraiques en situacions diverses",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.07"
     },
     {
       "nivell": "1r_3r",
@@ -727,7 +868,8 @@
       "subapartat": "Visualització i modelització geomètrica",
       "text": "Reconeixement de connexions entre el sentit espacial amb els altres sentits (numèric, algebraic…) i amb altres disciplines (art, ciència, vida diària)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.08"
     },
     {
       "nivell": "1r_3r",
@@ -735,7 +877,8 @@
       "subapartat": "Patrons",
       "text": "Patrons: identificació i comprensió, determinant la regla de formació de col·leccions numèriques o gràfiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.01"
     },
     {
       "nivell": "1r_3r",
@@ -743,7 +886,8 @@
       "subapartat": "Patrons",
       "text": "Fórmules i termes generals: obtenció mitjançant l’observació de pautes i regularitats senzilles i la seva generalització",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.02"
     },
     {
       "nivell": "1r_3r",
@@ -751,7 +895,8 @@
       "subapartat": "Patrons",
       "text": "Identificació de la successió de Fibonacci i la proporció àuria a la natura",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.03"
     },
     {
       "nivell": "1r_3r",
@@ -759,7 +904,8 @@
       "subapartat": "Model matemàtic",
       "text": "Modelització i resolució de problemes contextualitzats, també de la vida quotidiana, secundant-se en representacions matemàtiques i en el llenguatge algebraic",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.04"
     },
     {
       "nivell": "1r_3r",
@@ -767,7 +913,8 @@
       "subapartat": "Model matemàtic",
       "text": "Obtenció de conclusions raonables sobre una situació de la vida quotidiana una vegada modelitzada",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.05"
     },
     {
       "nivell": "1r_3r",
@@ -775,7 +922,8 @@
       "subapartat": "Variable",
       "text": "Comprensió del concepte de variable en les seves diferents naturaleses",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.06"
     },
     {
       "nivell": "1r_3r",
@@ -783,7 +931,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Ús de l’àlgebra simbòlica per representar relacions lineals i quadràtiques en situacions contextualitzades, també de la vida quotidiana",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.07"
     },
     {
       "nivell": "1r_3r",
@@ -791,7 +940,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Anàlisi dels diferents mètodes de resolució d’equacions al llarg de la història, en particular els mètodes geomètrics d’Al-Khwarizmi",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.08"
     },
     {
       "nivell": "1r_3r",
@@ -799,7 +949,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Identificació i aplicació de l’equivalència d’expressions algebraiques en la resolució de problemes basats en relacions lineals i quadràtiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.09"
     },
     {
       "nivell": "1r_3r",
@@ -807,7 +958,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Cerca de solucions en equacions o sistemes lineals i equacions quadràtiques, tant de manera manual com utilitzant la tecnologia",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.10"
     },
     {
       "nivell": "1r_3r",
@@ -815,7 +967,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Aplicació i comparació de les diferents formes de representació d’una relació",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.11"
     },
     {
       "nivell": "1r_3r",
@@ -823,7 +976,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Identificació i ús de funcions, lineals o no lineals i comparació de les seves propietats a partir de taules, gràfiques o expressions algebraiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.12"
     },
     {
       "nivell": "1r_3r",
@@ -831,7 +985,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Identificació de relacions quantitatives en situacions contextualitzades, incloent la vida quotidiana i determinació dels tipus de funcions que les modelitzen (lineals i quadràtiques)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.13"
     },
     {
       "nivell": "1r_3r",
@@ -839,7 +994,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Deducció de la informació rellevant d’una funció mitjançant l’ús de diferents representacions simbòliques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.14"
     },
     {
       "nivell": "1r_3r",
@@ -847,7 +1003,8 @@
       "subapartat": "Pensament computacional",
       "text": "Identificació i ús d’estratègies quan s’interpreten, modifiquen o creen algorismes de programació per blocs i/o programació textuals que incorporen: diferenciació entre processos seqüencials i paral·lels; comprensió de les instruccions de bucle, condicionals i instruccions niades; comprensió de la gestió de dades amb variables; ús d’operadors lògics i d’esdeveniments",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.15"
     },
     {
       "nivell": "1r_3r",
@@ -855,7 +1012,8 @@
       "subapartat": "Pensament computacional",
       "text": "Formulació de qüestions susceptibles de ser analitzades utilitzant programes i altres eines",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b05.16"
     },
     {
       "nivell": "1r_3r",
@@ -863,7 +1021,8 @@
       "subapartat": "Distribució",
       "text": "Anàlisi i interpretació de taules i gràfics estadístics de variables qualitatives, quantitatives discretes i quantitatives contínues",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.01"
     },
     {
       "nivell": "1r_3r",
@@ -871,7 +1030,8 @@
       "subapartat": "Distribució",
       "text": "Recollida i organització de dades de situacions contextualitzades, incloent la vida quotidiana, que involucren una sola variable",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.02"
     },
     {
       "nivell": "1r_3r",
@@ -879,7 +1039,8 @@
       "subapartat": "Distribució",
       "text": "Generació de representacions gràfiques adequades mitjançant diferents tecnologies (calculadora, full de càlcul, apps...) per esbrinar com es distribueixen les dades, interpretar-les i obtenir conclusions raonades",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.03"
     },
     {
       "nivell": "1r_3r",
@@ -887,7 +1048,8 @@
       "subapartat": "Distribució",
       "text": "Mesures de centralització i dispersió: interpretació i càlcul",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.04"
     },
     {
       "nivell": "1r_3r",
@@ -895,7 +1057,8 @@
       "subapartat": "Distribució",
       "text": "Comparació de dos conjunts de dades ateses les mesures de centralització i dispersió",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.05"
     },
     {
       "nivell": "1r_3r",
@@ -903,7 +1066,8 @@
       "subapartat": "Distribució",
       "text": "Reconeixement que les mesures de dispersió descriuen la variabilitat de les dades",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.06"
     },
     {
       "nivell": "1r_3r",
@@ -911,7 +1075,8 @@
       "subapartat": "Distribució",
       "text": "Càlcul, amb suport tecnològic, i interpretació de les mesures de centralització i dispersió en situacions reals",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.07"
     },
     {
       "nivell": "1r_3r",
@@ -919,7 +1084,8 @@
       "subapartat": "Inferència",
       "text": "Formulació de preguntes adequades per conèixer les característiques d’interès d’una població",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.08"
     },
     {
       "nivell": "1r_3r",
@@ -927,7 +1093,8 @@
       "subapartat": "Inferència",
       "text": "Presentació de dades rellevants per donar resposta a qüestions plantejades en recerques estadístiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.09"
     },
     {
       "nivell": "1r_3r",
@@ -935,7 +1102,8 @@
       "subapartat": "Inferència",
       "text": "Obtenció de conclusions raonables a partir dels resultats obtinguts amb la finalitat d’emetre judicis i prendre decisions adequades",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.10"
     },
     {
       "nivell": "1r_3r",
@@ -943,7 +1111,8 @@
       "subapartat": "Inferència",
       "text": "Ús de dades estadístiques al llarg de la història en la construcció de censos de població",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.11"
     },
     {
       "nivell": "1r_3r",
@@ -951,7 +1120,8 @@
       "subapartat": "Inferència",
       "text": "Usos de dades estadístiques en la medicina actual (covid 19) i en la història, el cas de Florence Nightingale",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.12"
     },
     {
       "nivell": "1r_3r",
@@ -959,7 +1129,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Identificació de fenòmens deterministes i aleatoris",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.13"
     },
     {
       "nivell": "1r_3r",
@@ -967,7 +1138,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Interpretació de la probabilitat com a mesura associada a la incertesa d’experiments aleatoris",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.14"
     },
     {
       "nivell": "1r_3r",
@@ -975,7 +1147,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Planificació i realització d’experiències senzilles per analitzar el comportament de fenòmens aleatoris",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.15"
     },
     {
       "nivell": "1r_3r",
@@ -983,7 +1156,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Assignació de la probabilitat a partir de l’experimentació i el concepte de freqüència relativa",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.16"
     },
     {
       "nivell": "1r_3r",
@@ -991,7 +1165,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Anàlisi de l’origen de la teoria de la probabilitat (Fermat i Pascal) en el context dels jocs d’atzar",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.17"
     },
     {
       "nivell": "1r_3r",
@@ -999,7 +1174,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Assignació de probabilitats mitjançant la regla de Laplace",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b06.18"
     },
     {
       "nivell": "1r_3r",
@@ -1007,7 +1183,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Desenvolupament de la curiositat, la iniciativa, la perseverança i la resiliència cap a l’aprenentatge de les matemàtiques",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.01"
     },
     {
       "nivell": "1r_3r",
@@ -1015,7 +1192,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Gestió de les emocions que intervenen en l’aprenentatge com l’autoconsciència i l’autoregulació",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.02"
     },
     {
       "nivell": "1r_3r",
@@ -1023,7 +1201,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Desenvolupament de la flexibilitat cognitiva per acceptar un canvi d’estratègia quan sigui necessari i transformar l’error en una oportunitat d’aprenentatge i al seu torn, interpretar cada problema resolt com una oportunitat per generar noves preguntes",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.03"
     },
     {
       "nivell": "1r_3r",
@@ -1031,7 +1210,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Assumpció de responsabilitats i participació activa per optimitzar el treball en equip",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.04"
     },
     {
       "nivell": "1r_3r",
@@ -1039,7 +1219,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Selecció de tècniques cooperatives per compartir i construir coneixement de manera col·lectiva",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.05"
     },
     {
       "nivell": "1r_3r",
@@ -1047,7 +1228,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Ús d’estratègies de gestió i presa de decisions adequades pera resoldre situacions pròpies del treball en equip. Quart curs Atès que aquesta matèria s’imparteix a l’educació secundària obligatòria s’ha optat per no diferenciar entre Matemàtiques A (de caràcter més general) i Matemàtiques B (de caràcter més acadèmic). Els sabers més acadèmics que no es consideren bàsics per a tothom s’han marcat amb (*)",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.06"
     },
     {
       "nivell": "4t",
@@ -1055,7 +1237,8 @@
       "subapartat": "Comptatge",
       "text": "Resolució de problemes i situacions de la vida quotidiana en els quals s’hagin de fer recomptes sistemàtics, utilitzant diferents estratègies (diagrames d’arbre, tècniques de combinatòria, etc.)",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.01"
     },
     {
       "nivell": "4t",
@@ -1063,7 +1246,8 @@
       "subapartat": "Quantitat",
       "text": "Expressió d’estimacions en diversos contextos analitzant l’error comès",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.02"
     },
     {
       "nivell": "4t",
@@ -1071,7 +1255,8 @@
       "subapartat": "Quantitat",
       "text": "Ús dels nombres reals per expressar quantitats en diferents contextos, inclosos els de la vida quotidiana, amb la precisió requerida",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.03"
     },
     {
       "nivell": "4t",
@@ -1079,7 +1264,8 @@
       "subapartat": "Quantitat",
       "text": "Reconeixement i aplicació de diferents formes de representació de nombres enters, racionals i reals, inclosa la recta numèrica, adequada a cada situació o problema",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.04"
     },
     {
       "nivell": "4t",
@@ -1087,7 +1273,8 @@
       "subapartat": "Quantitat",
       "text": "Identificació del conjunt numèric que serveix per respondre a diferents necessitats: comptar, mesurar, comparar, etc",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.05"
     },
     {
       "nivell": "4t",
@@ -1095,7 +1282,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Elecció de les operacions adequades amb nombres reals per resoldre situacions contextualitzades",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.06"
     },
     {
       "nivell": "4t",
@@ -1103,7 +1291,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Ús de les propietats de les operacions aritmètiques per realitzar càlculs amb nombres reals de manera eficient amb calculadora i, a vegades, manualment, adaptant les estratègies a cada situació",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.07"
     },
     {
       "nivell": "4t",
@@ -1111,7 +1300,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Reconeixement d’alguns nombres irracionals en situacions de la vida quotidiana",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.08"
     },
     {
       "nivell": "4t",
@@ -1119,7 +1309,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Evolució històrica de les diferents aproximacions al nombre pi",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.09"
     },
     {
       "nivell": "4t",
@@ -1127,7 +1318,8 @@
       "subapartat": "Sentit de les operacions",
       "text": "Identificació i anàlisi de patrons i regularitats numèriques en les quals intervinguin nombres reals",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.10"
     },
     {
       "nivell": "4t",
@@ -1135,7 +1327,8 @@
       "subapartat": "Relacions",
       "text": "Comparació i ordenació de nombres reals amb eficàcia trobant la seva situació exacta o aproximada en la recta numèrica",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.11"
     },
     {
       "nivell": "4t",
@@ -1143,7 +1336,8 @@
       "subapartat": "Relacions",
       "text": "Ús del triangle aritmètic al llarg de la història per a resoldre problemes",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.12"
     },
     {
       "nivell": "4t",
@@ -1151,7 +1345,8 @@
       "subapartat": "Educació financera",
       "text": "Desenvolupament, anàlisi i explicació de mètodes per a la resolució de problemes relacionats amb augments i disminucions percentuals, d’interessos i taxes en contextos financers",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b01.13"
     },
     {
       "nivell": "4t",
@@ -1159,7 +1354,8 @@
       "subapartat": "Mesurament",
       "text": "Deducció de les mesures dels elements d’un triangle en situacions que es poden modelitzar amb triangles rectangles",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b02.01"
     },
     {
       "nivell": "4t",
@@ -1167,7 +1363,8 @@
       "subapartat": "Mesurament",
       "text": "(*) Utilització de les raons trigonomètriques i les seves relacions en la resolució de problemes que es poden modelitzar amb triangles rectangles",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": true
+      "academic_avancat": true,
+      "id": "eso.mat.c4.s.b02.02"
     },
     {
       "nivell": "4t",
@@ -1175,7 +1372,8 @@
       "subapartat": "Mesurament",
       "text": "Origen i ús de la trigonometria al llarg de la història i en particular per mesurar la distància Terra-Sol i Terra-Lluna",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b02.03"
     },
     {
       "nivell": "4t",
@@ -1183,7 +1381,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Elaboració de conjectures i reconeixement de propietats geomètriques de figures planes i tridimensionals a través de la recerca amb programes de geometria dinàmica",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b03.01"
     },
     {
       "nivell": "4t",
@@ -1191,7 +1390,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Ús de propietats geomètriques de figures planes i tridimensionals que modelitzen situacions de la vida quotidiana",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b03.02"
     },
     {
       "nivell": "1r_3r",
@@ -1199,7 +1399,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Localització i sistemes de representació",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b04.09"
     },
     {
       "nivell": "4t",
@@ -1207,7 +1408,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Ús de nocions bàsiques de geometria analítica per a la representació de figures geomètriques de dues dimensions i l’anàlisi de les seves propietats",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b03.03"
     },
     {
       "nivell": "4t",
@@ -1215,7 +1417,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "Origen i evolució històrica de l’ús de les coordenades cartesianes",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b03.04"
     },
     {
       "nivell": "4t",
@@ -1223,7 +1426,8 @@
       "subapartat": "Formes geomètriques de dues i tres dimensions",
       "text": "(*) Reconeixement de diferents expressions algebraiques d’una recta i selecció de l’expressió més adequada en funció de la situació a resoldre",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": true
+      "academic_avancat": true,
+      "id": "eso.mat.c4.s.b03.05"
     },
     {
       "nivell": "4t",
@@ -1231,7 +1435,8 @@
       "subapartat": "Moviments i transformacions",
       "text": "Anàlisi de transformacions elementals incloent homotècies en situacions diverses utilitzant eines tecnològiques i/o manipulatives (*) o mitjançant l’ús de la geometria analítica",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": true
+      "academic_avancat": true,
+      "id": "eso.mat.c4.s.b03.06"
     },
     {
       "nivell": "4t",
@@ -1239,7 +1444,8 @@
       "subapartat": "Visualització i modelització geomètrica",
       "text": "Generació de models geomètrics per representar i explicar relacions numèriques i algebraiques en situacions diverses, incloent-hi les quotidianes",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b03.07"
     },
     {
       "nivell": "4t",
@@ -1247,7 +1453,8 @@
       "subapartat": "Patrons",
       "text": "Comprensió i anàlisi de patrons, determinant la regla de formació de diverses col·leccions numèriques o gràfiques",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.01"
     },
     {
       "nivell": "4t",
@@ -1255,7 +1462,8 @@
       "subapartat": "Model matemàtic",
       "text": "Modelització i resolució de problemes contextualitzats, també de la vida quotidiana, secundant-se en representacions matemàtiques i en el llenguatge algebraic, fent ús de diferents tipus de funcions",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.02"
     },
     {
       "nivell": "4t",
@@ -1263,7 +1471,8 @@
       "subapartat": "Model matemàtic",
       "text": "Obtenció i anàlisi de conclusions raonables d’una situació de la vida quotidiana una vegada modelitzada",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.03"
     },
     {
       "nivell": "4t",
@@ -1271,7 +1480,8 @@
       "subapartat": "Variable",
       "text": "Utilització dels diferents usos de variables associant expressions simbòliques al context del problema",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.04"
     },
     {
       "nivell": "4t",
@@ -1279,7 +1489,8 @@
       "subapartat": "Variable",
       "text": "Evolució històrica del concepte de variable i de l’ús de l’àlgebra simbòlica com a llenguatge de la ciència",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.05"
     },
     {
       "nivell": "4t",
@@ -1287,7 +1498,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Ús de l’àlgebra simbòlica per representar relacions funcionals en contextos diversos, també de la vida quotidiana",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.06"
     },
     {
       "nivell": "4t",
@@ -1295,7 +1507,8 @@
       "subapartat": "Igualtat i desigualtat",
       "text": "Utilització i generació de formes equivalents d’expressions algebraiques en la resolució d’inequacions lineals",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.07"
     },
     {
       "nivell": "4t",
@@ -1303,7 +1516,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Identificació i ús de la forma de representació més adequada de funcions elementals en la resolució de situacions contextualitzades, incloent la vida quotidiana",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.08"
     },
     {
       "nivell": "4t",
@@ -1311,7 +1525,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Identificació de relacions quantitatives en situacions contextualitzades, incloent la vida quotidiana i determinació dels tipus de funcions que les modelitzen (proporcionalitat inversa i exponencial)",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.09"
     },
     {
       "nivell": "4t",
@@ -1319,7 +1534,8 @@
       "subapartat": "Relacions i funcions",
       "text": "Interpretació de diferents característiques del canvi mitjançant la representació gràfica de les relacions funcionals estudiades",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.10"
     },
     {
       "nivell": "4t",
@@ -1327,7 +1543,8 @@
       "subapartat": "Pensament computacional",
       "text": "Identificació i anàlisi d’estratègies (seqüències de passos ordenats, esquemes, simulacions, patrons repetitius, bucles, instruccions niades i condicionals, representacions computacionals, programació per blocs, robòtica educativa...) per a la interpretació, modificació i creació d’algorismes",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.11"
     },
     {
       "nivell": "4t",
@@ -1335,7 +1552,8 @@
       "subapartat": "Pensament computacional",
       "text": "Identificació i anàlisi d’estratègies quan s’interpreten, modifiquen o creen algorismes de programació per blocs i/o programació textuals que incorporen: diferenciació entre processos seqüencials i paral·lels; comprensió de les instruccions de bucle, condicionals i instruccions niades; comprensió de la gestió de dades amb variables; ús d’operadors lògics i d’esdeveniments",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.12"
     },
     {
       "nivell": "4t",
@@ -1343,7 +1561,8 @@
       "subapartat": "Pensament computacional",
       "text": "Formulació i anàlisi de problemes de la vida quotidiana utilitzant programes i eines adequades",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b04.13"
     },
     {
       "nivell": "4t",
@@ -1351,7 +1570,8 @@
       "subapartat": "Distribució",
       "text": "Anàlisi i interpretació de taules i gràfics estadístics de dues variables qualitatives, quantitatives discretes i quantitatives contínues",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.01"
     },
     {
       "nivell": "4t",
@@ -1359,7 +1579,8 @@
       "subapartat": "Distribució",
       "text": "Recollida i organització de dades de situacions contextualitzades, incloent de la vida quotidiana que involucrin dues variables",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.02"
     },
     {
       "nivell": "4t",
@@ -1367,7 +1588,8 @@
       "subapartat": "Distribució",
       "text": "Generació de representacions gràfiques mitjançant l’ús de mitjans tecnològics adequats per a interpretar la informació estadística i obtenir conclusions raonades",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.03"
     },
     {
       "nivell": "4t",
@@ -1375,7 +1597,8 @@
       "subapartat": "Distribució",
       "text": "Comparació de distribucions de dades atenent mesures de posició i dispersió",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.04"
     },
     {
       "nivell": "4t",
@@ -1383,7 +1606,8 @@
       "subapartat": "Inferència",
       "text": "Disseny d’estudis estadístics reflexionant sobre les diferents etapes del procés estadístic",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.05"
     },
     {
       "nivell": "4t",
@@ -1391,7 +1615,8 @@
       "subapartat": "Inferència",
       "text": "Presentació i interpretació de dades rellevants en recerques estadístiques mitjançant la utilització de mètodes estadístics i eines digitals adequades",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.06"
     },
     {
       "nivell": "4t",
@@ -1399,7 +1624,8 @@
       "subapartat": "Inferència",
       "text": "Interpretació de la relació entre dues variables, valorant gràficament amb eines tecnològiques la pertinència d’una regressió lineal",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.07"
     },
     {
       "nivell": "4t",
@@ -1407,7 +1633,8 @@
       "subapartat": "Inferència",
       "text": "Evolució històrica de l’aplicació de l’estadística a les ciències socials",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.08"
     },
     {
       "nivell": "4t",
@@ -1415,7 +1642,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Planificació i realització d’experiments simples i compostos per a estudiar el comportament de fenòmens aleatoris",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.09"
     },
     {
       "nivell": "4t",
@@ -1423,7 +1651,8 @@
       "subapartat": "Predictibilitat i incertesa",
       "text": "Aplicació del càlcul de probabilitats per a prendre decisions fonamentades en diferents contextos, aplicant la regla de Laplace i tècniques de recompte en experiments simples i compostos",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b05.10"
     },
     {
       "nivell": "4t",
@@ -1431,7 +1660,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Desenvolupament de la curiositat, la iniciativa, la perseverança i la resiliència cap a l’aprenentatge de les matemàtiques",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b06.01"
     },
     {
       "nivell": "4t",
@@ -1439,7 +1669,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Gestió de les emocions que intervenen en l’aprenentatge com l’autoconsciència i l’autoregulació",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b06.02"
     },
     {
       "nivell": "4t",
@@ -1447,7 +1678,8 @@
       "subapartat": "Creences, actituds i emocions",
       "text": "Desenvolupament de la flexibilitat cognitiva per acceptar un canvi d’estratègia quan sigui necessari i transformar l’error en una oportunitat d’aprenentatge i al seu torn, interpretar cada problema resolt com una oportunitat per generar noves preguntes",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b06.03"
     },
     {
       "nivell": "4t",
@@ -1455,7 +1687,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Assumpció de responsabilitats i participació activa per optimitzar el treball en equip",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b06.04"
     },
     {
       "nivell": "4t",
@@ -1463,7 +1696,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Selecció de tècniques cooperatives per compartir i construir coneixement de manera col·lectiva",
       "nivell_norm": "ESO_C2",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c4.s.b06.05"
     },
     {
       "nivell": "1r_3r",
@@ -1471,7 +1705,8 @@
       "subapartat": "Treball en equip i presa de decisions",
       "text": "Ús d’estratègies de gestió i presa de decisions adequades pera resoldre situacions pròpies del treball en equip",
       "nivell_norm": "ESO_C1",
-      "academic_avancat": false
+      "academic_avancat": false,
+      "id": "eso.mat.c13.s.b07.07"
     }
   ]
 }
