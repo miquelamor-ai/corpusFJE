@@ -2,7 +2,7 @@
 modul: M10
 titol: "Currículum vertical de Competència Digital amb IA · proposta màrtir v1"
 tipus: curriculum-vertical
-descripcio: "Currículum vertical de Competència Digital amb IA per a l'alumnat de la xarxa FJE, d'I3 a 2n de Batxillerat i FP. Cinc grans aprenentatges progressius (saber què és, usar amb criteri, col·laborar, discernir els usos problemàtics, fer el que la IA no fa) amb el grau de maduresa esperat per etapa, condicions d'ús per etapa (sostres N0-N5 de la política d'ús de l'alumnat, regla dels 14 anys), indicadors per cicle, mapa per àrea curricular i condicions que s'apliquen sempre. Alineat amb les Orientacions per a l'ús de la IA als centres educatius del Departament (desembre de 2026: OIA-01, 21, 22, 23, 25, 31, 33, 36), amb DigComp 3.0 i amb el mètode del LAB d'IA del CPe. Versió 1 (desembre de 2026), que substitueix l'esbós de maig. Proposta màrtir per a la Direcció Pedagògica i el Consell Pedagògic."
+descripcio: "Currículum vertical de Competència Digital amb IA per a l'alumnat de la xarxa FJE, d'I3 a 2n de Batxillerat i FP. Cinc grans aprenentatges progressius (saber què és, usar amb criteri, col·laborar, discernir els usos problemàtics, fer el que la IA no fa) amb el grau de maduresa esperat per etapa, condicions d'ús per etapa (sostres N0-N5 de la política d'ús de l'alumnat, regla dels 14 anys), indicadors per cicle, mapa per àrea curricular i condicions que s'apliquen sempre. Alineat amb les Orientacions per a l'ús de la IA als centres educatius del Departament (1a edició, setembre de 2026: OIA-01, 21, 22, 23, 25, 31, 33, 36), amb DigComp 3.0 i amb el mètode del LAB d'IA del CPe. Versió 1 (setembre de 2026), que substitueix l'esbós de maig. Proposta màrtir per a la Direcció Pedagògica i el Consell Pedagògic."
 review_status: esborrany
 generat_at: 2026-05-26
 paraules_clau: ["currículum vertical", "competència digital", "DigComp", "IA educativa", "sobre per a amb", "etapes", "I3-Batx", "FP", "indicadors", "sostres N0-N5", "regla dels 14 anys", "Orientacions IA Departament", "OIA-25", "LAB d'IA", "tutoria", "proposta màrtir"]
@@ -10,9 +10,9 @@ paraules_clau: ["currículum vertical", "competència digital", "DigComp", "IA e
 
 # Currículum vertical de Competència Digital amb IA
 
-**Proposta màrtir · v1 · desembre de 2026 · per a la Direcció Pedagògica i el Consell Pedagògic**
+**Proposta màrtir · versió 1 · setembre de 2026 · per a la Direcció Pedagògica i el Consell Pedagògic**
 
-> Aquest document és una **proposta màrtir**. El Consell Pedagògic la revisarà durant el curs 2026-27 i la versió definitiva es validarà al CDX. Fins aleshores té caràcter orientatiu. La versió 1 substitueix l'esbós de maig de 2026: hi incorpora les condicions d'ús per etapa de la política d'ús de l'alumnat (revisada el novembre de 2026), les Orientacions del Departament (desembre de 2026) i el que ha avançat el LAB d'IA del CPe.
+> Aquest document és una **proposta màrtir**. El Consell Pedagògic la revisarà durant el curs 2026-27 i la versió definitiva es validarà al CDX. Fins aleshores té caràcter orientatiu. La versió 1 substitueix l'esbós de maig de 2026: hi incorpora les condicions d'ús per etapa de la política d'ús de l'alumnat (revisada el novembre de 2026), les Orientacions del Departament (setembre de 2026) i el que ha avançat el LAB d'IA del CPe.
 
 **Què canvia respecte de la versió de maig**
 
@@ -298,4 +298,4 @@ A cada escola, la concreció recau en:
 
 ---
 
-*Currículum vertical de Competència Digital amb IA · proposta màrtir v1 · desembre de 2026 · substitueix l'esbós de maig de 2026 · per a la DPe i el CPe.*
+*Currículum vertical de Competència Digital amb IA · proposta màrtir · versió 1 · setembre de 2026 · substitueix l'esbós de maig de 2026 · per a la DPe i el CPe.*

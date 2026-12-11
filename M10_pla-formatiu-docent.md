@@ -2,7 +2,7 @@
 modul: M10
 titol: "Pla formatiu docent per a la integració de la IA · tres etapes, set mòduls"
 tipus: pla-formatiu
-descripcio: "Pla formatiu del professorat de la xarxa FJE per a la integració de la IA, alineat amb les Orientacions per a l'ús de la IA als centres educatius del Departament (desembre de 2026: OIA-14, 20, 25, 26, 41-43) i amb les tres etapes de la Competència digital docent en IA (bàsica, intermèdia, avançada). Set mòduls repartits en les tres etapes i lligats a les tres línies de docència de FJE (millorar la docència, sobre i per a, amb). Inclou la diagnosi de cada docent i del centre, l'equivalència amb la formació del Departament, qui forma (cada escola amb el kit; la xarxa acompanya qui acompanya), el PAS i el PAE, l'avaluació de la formació i els punts oberts. Versió 1 (desembre de 2026), que substitueix la proposta de cinc nivells de maig. Proposta màrtir per a la Direcció Pedagògica, Persones i el Consell Pedagògic."
+descripcio: "Pla formatiu del professorat de la xarxa FJE per a la integració de la IA, alineat amb les Orientacions per a l'ús de la IA als centres educatius del Departament (1a edició, setembre de 2026: OIA-14, 20, 25, 26, 41-43) i amb les tres etapes de la Competència digital docent en IA (bàsica, intermèdia, avançada). Set mòduls repartits en les tres etapes i lligats a les tres línies de docència de FJE (millorar la docència, sobre i per a, amb). Inclou la diagnosi de cada docent i del centre, l'equivalència amb la formació del Departament, qui forma (cada escola amb el kit; la xarxa acompanya qui acompanya), el PAS i el PAE, l'avaluació de la formació i els punts oberts. Versió 1 (setembre de 2026), que substitueix la proposta de cinc nivells de maig. Proposta màrtir per a la Direcció Pedagògica, Persones i el Consell Pedagògic."
 review_status: esborrany
 generat_at: 2026-05-26
 paraules_clau: ["pla formatiu", "formació docent", "competència digital docent en IA", "etapa bàsica", "etapa intermèdia", "etapa avançada", "Orientacions IA Departament", "OIA-25", "diagnosi", "tres línies de docència", "LAB d'IA", "acompanyament intern d'escola", "equip motor", "Itinerarium", "PAS", "PAE", "Guskey", "15 hores"]
@@ -10,7 +10,7 @@ paraules_clau: ["pla formatiu", "formació docent", "competència digital docent
 
 # Pla formatiu docent per a la integració de la IA
 
-**Proposta màrtir · v1 · desembre de 2026 · per a la Direcció Pedagògica, Persones i el Consell Pedagògic**
+**Proposta màrtir · versió 1 · setembre de 2026 · per a la Direcció Pedagògica, Persones i el Consell Pedagògic**
 
 > Aquest document és una **proposta màrtir**. La Direcció Pedagògica, la Direcció de Persones i el Consell Pedagògic la revisaran per fer-ne la versió definitiva. Fins aleshores té caràcter orientatiu. La versió 1 substitueix la proposta de cinc nivells de maig de 2026: en conserva els continguts, però els reordena segons les etapes del Departament i la feina feta durant el primer trimestre del curs 2026-27.
 
@@ -18,7 +18,7 @@ paraules_clau: ["pla formatiu", "formació docent", "competència digital docent
 
 ## 1. Què canvia respecte de la versió de maig
 
-| Maig de 2026 (v0) | Desembre de 2026 (v1) | Per què |
+| Maig de 2026 (v0) | Setembre de 2026 (versió 1) | Per què |
 |---|---|---|
 | Cinc nivells lineals (N1 a N5) | Set mòduls agrupats en les **tres etapes** del Departament (bàsica, intermèdia, avançada) | Les *Orientacions* (OIA-25) i la *Competència digital docent en IA* fixen l'etapa bàsica com a condició prèvia de qualsevol ús a l'aula. Cal que un docent sàpiga on és en el marc del Departament |
 | Una sola línia docent | Mòduls lligats a les **tres línies de docència** (millorar la docència, sobre i per a, amb) | Decisió presentada al CPe el 26-11-2026: ordre 1 → 2 → 3, i cap línia d'alumnat sense un nucli docent que ja treballi en la primera |
@@ -343,7 +343,7 @@ Amb el model de la versió 1, el cost es reparteix així:
 
 ## ANNEX A · Correspondència amb la versió de maig i amb Itinerarium
 
-| Maig de 2026 | Desembre de 2026 | Fitxa d'Itinerarium |
+| Maig de 2026 (v0) | Versió 1 | Fitxa d'Itinerarium |
 |---|---|---|
 | N1 · IA genèrica | Mòdul 1 · Eines comunes i ús segur | Eines comunes |
 | N2 · Marc i polítiques FJE | Mòdul 2 · Marc i polítiques de FJE | Marc i polítiques |
@@ -383,4 +383,4 @@ Criteris de la *Competència digital docent en IA* (Departament, desembre de 202
 
 ---
 
-*Pla formatiu docent per a la integració de la IA · proposta màrtir v1 · desembre de 2026 · substitueix la v0 de maig de 2026 · per a la DPe, Persones i el CPe.*
+*Pla formatiu docent per a la integració de la IA · proposta màrtir · versió 1 · setembre de 2026 · substitueix la v0 de maig de 2026 · per a la DPe, Persones i el CPe.*
