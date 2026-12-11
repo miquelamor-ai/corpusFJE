@@ -3,12 +3,12 @@
   "generat": "2026-06-12",
   "font": "Derivat del front-matter i les seccions ## Fonts dels docs de corpusFJE. Índex de relacions (no graph). Graph-upgradable. Join amb l'app per slug de tema i id de dinàmica. Universe = _manifest.json.",
   "stats": {
-    "documents": 875,
+    "documents": 876,
     "contingut": 245,
-    "curriculum": 630,
+    "curriculum": 631,
     "amb_fonts": 173,
     "amb_relacionats": 99,
-    "temes": 1285,
+    "temes": 1298,
     "objectius_A-D-D": 12
   },
   "documents": [
@@ -847,17 +847,20 @@
         "competència digital",
         "DigComp",
         "IA educativa",
-        "4 vessants",
         "sobre per a amb",
-        "MIHIA",
         "etapes",
         "I3-Batx",
         "FP",
         "indicadors",
+        "sostres N0-N5",
+        "regla dels 14 anys",
+        "Orientacions IA Departament",
+        "OIA-25",
+        "LAB d'IA",
+        "tutoria",
         "proposta màrtir"
       ],
       "temes": [
-        "4-vessants",
         "competencia-digital",
         "curriculum-vertical",
         "curriculum-vertical-cd-ia",
@@ -867,12 +870,18 @@
         "i3-batx",
         "ia-educativa",
         "indicadors",
-        "mihia",
+        "lab-d-ia",
+        "oia-25",
+        "orientacions-ia-departament",
         "proposta-martir",
-        "sobre-per-a-amb"
+        "regla-dels-14-anys",
+        "sobre-per-a-amb",
+        "sostres-n0-n5",
+        "tutoria"
       ],
       "fonts": [],
       "relacionats": [
+        "M10_pla-formatiu-docent",
         "M10_politica-integracio-curricular-ia"
       ]
     },
@@ -1202,8 +1211,7 @@
       ],
       "fonts": [],
       "relacionats": [
-        "M10_mapa-ecosistema-digital-ia",
-        "M10_pla-formatiu-docent"
+        "M10_mapa-ecosistema-digital-ia"
       ]
     },
     {
@@ -1320,8 +1328,7 @@
       ],
       "fonts": [],
       "relacionats": [
-        "M10_llista-eines-homologades",
-        "M10_pla-formatiu-docent"
+        "M10_llista-eines-homologades"
       ]
     },
     {
@@ -1497,37 +1504,48 @@
       "fase": null,
       "tags": [
         "pla formatiu",
-        "5 nivells",
         "formació docent",
-        "15h estructurals",
-        "claustre setembre",
-        "marc IA",
-        "ATNE",
-        "CREATIVIA",
-        "MAGINIA",
-        "CD alumnat",
-        "disseny aula",
-        "referent IA"
+        "competència digital docent en IA",
+        "etapa bàsica",
+        "etapa intermèdia",
+        "etapa avançada",
+        "Orientacions IA Departament",
+        "OIA-25",
+        "diagnosi",
+        "tres línies de docència",
+        "LAB d'IA",
+        "acompanyament intern d'escola",
+        "equip motor",
+        "Itinerarium",
+        "PAS",
+        "PAE",
+        "Guskey",
+        "15 hores"
       ],
       "temes": [
-        "15h-estructurals",
-        "5-nivells",
-        "atne",
-        "cd-alumnat",
-        "claustre-setembre",
-        "creativia",
-        "disseny-aula",
+        "15-hores",
+        "acompanyament-intern-d-escola",
+        "competencia-digital-docent-en-ia",
+        "diagnosi",
+        "equip-motor",
+        "etapa-avancada",
+        "etapa-basica",
+        "etapa-intermedia",
         "formacio-docent",
-        "maginia",
-        "marc-ia",
+        "guskey",
+        "itinerarium",
+        "lab-d-ia",
+        "oia-25",
+        "orientacions-ia-departament",
+        "pae",
+        "pas",
         "pla-formatiu",
         "pla-formatiu-docent",
-        "referent-ia"
+        "tres-linies-de-docencia"
       ],
       "fonts": [],
       "relacionats": [
-        "M10_llista-eines-homologades",
-        "M10_mapa-ecosistema-digital-ia"
+        "M10_curriculum-vertical-cd-ia"
       ]
     },
     {
@@ -16645,6 +16663,23 @@
       "relacionats": []
     },
     {
+      "id": "emprenedoria_1r3r_eso",
+      "path": "curriculum/eso/emprenedoria/emprenedoria_1r3r_eso.json",
+      "modul": "curriculum-eso",
+      "tipus": "eso",
+      "titol": "Emprenedoria (1r a 3r)",
+      "fase": null,
+      "tags": [],
+      "temes": [
+        "emprenedoria",
+        "emprenedoria-1r-a-3r",
+        "emprenedoria-1r3r-eso",
+        "eso"
+      ],
+      "fonts": [],
+      "relacionats": []
+    },
+    {
       "id": "emprenedoria_eso",
       "path": "curriculum/eso/emprenedoria/emprenedoria_eso.json",
       "modul": "curriculum-eso",
@@ -17591,7 +17626,7 @@
     "14-18-anys": [
       "M10_casuistica-2eb"
     ],
-    "15h-estructurals": [
+    "15-hores": [
       "M10_pla-formatiu-docent"
     ],
     "2n-cicle-eso": [
@@ -17604,7 +17639,6 @@
       "M3_protocol-observacio-4destreses"
     ],
     "4-vessants": [
-      "M10_curriculum-vertical-cd-ia",
       "M10_politica-integracio-curricular-ia"
     ],
     "4c": [
@@ -17620,9 +17654,6 @@
     ],
     "5-fases": [
       "M2_sequencia-aprenentatge-FJE"
-    ],
-    "5-nivells": [
-      "M10_pla-formatiu-docent"
     ],
     "8-centres": [
       "M10_memo-figura-referent-ia"
@@ -17697,6 +17728,9 @@
     ],
     "acompanyament-docent": [
       "M11_acompanyament-mentoria-docent"
+    ],
+    "acompanyament-intern-d-escola": [
+      "M10_pla-formatiu-docent"
     ],
     "acompanyament-mentoria-docent": [
       "M11_acompanyament-mentoria-docent"
@@ -17987,8 +18021,7 @@
     ],
     "atne": [
       "M10_llista-eines-homologades",
-      "M10_mapa-ecosistema-digital-ia",
-      "M10_pla-formatiu-docent"
+      "M10_mapa-ecosistema-digital-ia"
     ],
     "au": [
       "MP01_manteniment_de_les_installacions_i_maquines_electr",
@@ -18218,9 +18251,6 @@
     "cc-educacio-basica": [
       "cc_educacio_basica"
     ],
-    "cd-alumnat": [
-      "M10_pla-formatiu-docent"
-    ],
     "cd-educacio-basica-criteris": [
       "cd_educacio_basica_criteris"
     ],
@@ -18331,9 +18361,6 @@
     "claude-ai": [
       "M10_llista-eines-no-homologades"
     ],
-    "claustre-setembre": [
-      "M10_pla-formatiu-docent"
-    ],
     "clt": [
       "M2_carrega-friccio-cognitiva"
     ],
@@ -18406,6 +18433,9 @@
     "competencia-digital": [
       "M10_curriculum-vertical-cd-ia",
       "M10_politica-integracio-curricular-ia"
+    ],
+    "competencia-digital-docent-en-ia": [
+      "M10_pla-formatiu-docent"
     ],
     "competencia-linguistica": [
       "M3_MECR-descriptors-llengua"
@@ -18510,8 +18540,7 @@
     ],
     "creativia": [
       "M10_llista-eines-homologades",
-      "M10_mapa-ecosistema-digital-ia",
-      "M10_pla-formatiu-docent"
+      "M10_mapa-ecosistema-digital-ia"
     ],
     "creuament-variables-dependencies": [
       "M1_creuament-variables-dependencies"
@@ -18732,6 +18761,9 @@
       "curriculum/fp/sanitat/DI/MP13_projecte_dhigiene_bucodental",
       "curriculum/fp/sanitat/DI/MP14_formacio_en_centres_de_treball"
     ],
+    "diagnosi": [
+      "M10_pla-formatiu-docent"
+    ],
     "diagnostic-honest-de-la-realitat": [
       "M11_dinamica-analisi-causes",
       "M11_dinamica-dafo",
@@ -18819,9 +18851,6 @@
     ],
     "disseny": [
       "disseny_batxillerat"
-    ],
-    "disseny-aula": [
-      "M10_pla-formatiu-docent"
     ],
     "disseny-batxillerat": [
       "disseny_batxillerat"
@@ -19046,7 +19075,14 @@
       "curriculum/fp/electricitat/iea/MP15_formacio_en_centres_de_treball"
     ],
     "emprenedoria": [
+      "emprenedoria_1r3r_eso",
       "emprenedoria_eso"
+    ],
+    "emprenedoria-1r-a-3r": [
+      "emprenedoria_1r3r_eso"
+    ],
+    "emprenedoria-1r3r-eso": [
+      "emprenedoria_1r3r_eso"
     ],
     "emprenedoria-eso": [
       "emprenedoria_eso"
@@ -19102,6 +19138,9 @@
     "eo": [
       "M10_casuistica-dops",
       "M10_protocol-governanca-dades-dop"
+    ],
+    "equip-motor": [
+      "M10_pla-formatiu-docent"
     ],
     "equips-directius": [
       "M10_carta-dg-dtd-equips-directius"
@@ -19263,6 +19302,7 @@
       "digitalitzacio_eso",
       "educacio_fisica_eso",
       "educacio_visual_plastica_eso",
+      "emprenedoria_1r3r_eso",
       "emprenedoria_eso",
       "filosofia_eso",
       "fisica_quimica_eso",
@@ -19301,6 +19341,15 @@
     ],
     "estrategies-catala-l2": [
       "M3_estrategies-catala-L2"
+    ],
+    "etapa-avancada": [
+      "M10_pla-formatiu-docent"
+    ],
+    "etapa-basica": [
+      "M10_pla-formatiu-docent"
+    ],
+    "etapa-intermedia": [
+      "M10_pla-formatiu-docent"
     ],
     "etapes": [
       "M10_curriculum-vertical-cd-ia"
@@ -20217,6 +20266,7 @@
       "M10_guia-marc-menof"
     ],
     "guskey": [
+      "M10_pla-formatiu-docent",
       "M11_desenvolupament-professional-docent"
     ],
     "halliday": [
@@ -20769,6 +20819,9 @@
     "itinerari-formatiu": [
       "M11_induccio-nous-educadors"
     ],
+    "itinerarium": [
+      "M10_pla-formatiu-docent"
+    ],
     "jesedu": [
       "M0_identitat-missio-valors"
     ],
@@ -20796,6 +20849,10 @@
       "M3_marc-observacio-linguistica-acollida",
       "M3_protocol-observacio-4destreses",
       "M3_protocol-observacio-matematica-L2"
+    ],
+    "lab-d-ia": [
+      "M10_curriculum-vertical-cd-ia",
+      "M10_pla-formatiu-docent"
     ],
     "laia": [
       "M10_mapa-ecosistema-digital-ia"
@@ -20961,8 +21018,7 @@
     ],
     "maginia": [
       "M10_llista-eines-homologades",
-      "M10_mapa-ecosistema-digital-ia",
-      "M10_pla-formatiu-docent"
+      "M10_mapa-ecosistema-digital-ia"
     ],
     "magis": [
       "M0_exit-educatiu-inclusiu"
@@ -21010,9 +21066,6 @@
       "M10_politica-us-ia-professorat",
       "M10_sintesi-compacta",
       "M10_sintesi-extensa"
-    ],
-    "marc-ia": [
-      "M10_pla-formatiu-docent"
     ],
     "marc-institucional": [
       "M11_competencies-educador-FJE",
@@ -21164,7 +21217,6 @@
       "M10_llista-eines-homologades"
     ],
     "mihia": [
-      "M10_curriculum-vertical-cd-ia",
       "M10_marc-general-ia",
       "M10_marc-institucional-IA",
       "M10_politica-integracio-curricular-ia",
@@ -22591,6 +22643,10 @@
     "observacio-matematica-l2": [
       "M3_protocol-observacio-matematica-L2"
     ],
+    "oia-25": [
+      "M10_curriculum-vertical-cd-ia",
+      "M10_pla-formatiu-docent"
+    ],
     "opcio-pels-mes-vulnerables": [
       "M0_exit-educatiu-inclusiu"
     ],
@@ -22600,11 +22656,16 @@
     "orientacio-pedagogica": [
       "M10_casuistica-dops"
     ],
+    "orientacions-ia-departament": [
+      "M10_curriculum-vertical-cd-ia",
+      "M10_pla-formatiu-docent"
+    ],
     "p-r-n": [
       "M5_disseny-instruccional-amb-IA",
       "M5_proposits-aprenentatge"
     ],
     "pae": [
+      "M10_pla-formatiu-docent",
       "MP01_planificacio_de_projectes_audiovisuals",
       "MP02_gestio_de_projectes_de_cinema_video_i_multimedia",
       "MP03_gestio_de_projectes_de_televisio_i_radio",
@@ -22628,6 +22689,9 @@
     ],
     "participacio-families": [
       "M7_participacio-families"
+    ],
+    "pas": [
+      "M10_pla-formatiu-docent"
     ],
     "pau": [
       "M0_preferencies-apostoliques-universals"
@@ -22879,8 +22943,7 @@
     ],
     "referent-ia": [
       "M10_brief-cdx-juny-26",
-      "M10_carta-dg-dtd-equips-directius",
-      "M10_pla-formatiu-docent"
+      "M10_carta-dg-dtd-equips-directius"
     ],
     "referent-ia-d-escola": [
       "M10_memo-figura-referent-ia"
@@ -22900,6 +22963,9 @@
     ],
     "regla-d-edat": [
       "M10_politica-us-ia-alumnat"
+    ],
+    "regla-dels-14-anys": [
+      "M10_curriculum-vertical-cd-ia"
     ],
     "reglament-d-ia": [
       "M10_politica-proteccio-dades-ia"
@@ -23237,6 +23303,9 @@
     "sosa": [
       "M0_identitat-missio-valors"
     ],
+    "sostres-n0-n5": [
+      "M10_curriculum-vertical-cd-ia"
+    ],
     "sr": [
       "MP02_operacions_basiques_al_bar_cafeteria",
       "MP03_operacions_basiques_al_restaurant",
@@ -23463,8 +23532,14 @@
     "treball-de-recerca-batxillerat": [
       "treball_de_recerca_batxillerat"
     ],
+    "tres-linies-de-docencia": [
+      "M10_pla-formatiu-docent"
+    ],
     "trobada-novembre-2026": [
       "M10_carta-dg-dtd-equips-directius"
+    ],
+    "tutoria": [
+      "M10_curriculum-vertical-cd-ia"
     ],
     "une-153101": [
       "M3_lectura-facil-comunicacio-clara"
