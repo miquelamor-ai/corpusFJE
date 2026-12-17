@@ -95,7 +95,7 @@ El docent pren cinc decisions en cascada. L'evolució v2 incorpora l'**estructur
 | 2 | **"On poso la fricció i on la IA?"** | Dissenya l'**estructura temporal**: Fase 1 (sense IA: l'alumnat genera sol) → Fase 2 (amb IA: desafia, contrasta) → Fase 3 (sense IA: sintetitza, integra) | Vendrell & Johnston (2026) |
 | 3 | **"Com ha d'actuar la IA a la Fase 2?"** | Tria un **Rol** compatible (matriu d'afinitats) | `M5_rols-IA-educacio` |
 | 4 | **"Quanta autonomia a la Fase 2?"** | Tria un **Nivell** (rang nadiu × sostre d'etapa) | `M5_nivells-delegacio-mihia` |
-| 5 | **"L'activitat preserva el pensament crític?"** | **Checklist de verificació** (8 preguntes basades en Vendrell P1-P8) | `M2_carrega-friccio-cognitiva` + ADR |
+| 5 | **"L'activitat preserva el pensament crític?"** | **Checklist de verificació** (les 8 preguntes d'auditoria de `M2_carrega-friccio-cognitiva`, §7.2) | `M2_carrega-friccio-cognitiva` + ADR |
 
 No tota activitat requereix les tres fases. Una exploració (Anchor, N1) pot ser tota Fase 2. Però quan l'objectiu és aprenentatge profund (Critique, Perspective, Mission), la seqüència completa protegeix l'autonomia cognitiva.
 
@@ -198,7 +198,7 @@ Activar aquest document quan:
 
 - Dakan, A. & Feller, S. (2026) — *AI Fluency Framework* (Model 4D: Delegació, Descripció, Discerniment, Diligència)
 - Wiggins, G. & McTighe, J. (2005) — *Understanding by Design* (backward design)
-- Vendrell, M. & Johnston, S.-K. (2026) — Estructura temporal en tres fases; *Checklist* P1-P8
+- Vendrell, M. & Johnston, S.-K. (2026) — Estructura temporal en tres fases (principi P8: fases amb IA i sense IA)
 - Zimmerman, B. — Metacognició compartida i aprenentatge autoregulat (SRL)
 - Shaw, G. & Nave, E. (2026) — Judici avaluatiu i rendició cognitiva
 - Font interna: ADR Xat 4 (abril 2026) — decisions d'arquitectura P>R>N v1 i v2

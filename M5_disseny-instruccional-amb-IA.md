@@ -81,7 +81,7 @@ El disseny d'una activitat amb IA segueix cinc decisions en cascada (arquitectur
 | **2** | "On poso la fricció i on la IA?" | Dissenyar l'**estructura temporal**: Fase 1 (sense IA: l'alumnat genera sol) → Fase 2 (amb IA: desafia, contrasta) → Fase 3 (sense IA: sintetitza, integra) | Vendrell & Johnston (2026) |
 | **3** | "Com ha d'actuar la IA a la Fase 2?" | Triar un **Rol** compatible | `M5_rols-IA-educacio` — matriu d'afinitats |
 | **4** | "Quanta autonomia a la Fase 2?" | Triar un **Nivell** | `M5_nivells-delegacio-mihia` — rang nadiu × sostre |
-| **5** | "L'activitat preserva el pensament crític?" | **Checklist de verificació** (7 criteris cognitius + 8 principis Vendrell) | `M2_carrega-friccio-cognitiva` + ADR |
+| **5** | "L'activitat preserva el pensament crític?" | **Checklist de verificació** (7 criteris de disseny i 8 preguntes d'auditoria de `M2_carrega-friccio-cognitiva`, §7) | `M2_carrega-friccio-cognitiva` + ADR |
 
 No tota activitat requereix les tres fases: una exploració breu (Propòsit: Anchor, N1) pot ser tota Fase 2. Però quan l'objectiu és aprenentatge profund (Critique, Perspective, Mission), la seqüència completa protegeix l'autonomia cognitiva.
 
@@ -291,7 +291,7 @@ Activar aquest document quan:
 
 ## 5. Fonts
 
-- Vendrell, M. & Johnston, S.-K. (2026) — Estructura temporal Sense-Amb-Sense IA; *checklist* P1-P8
+- Vendrell, M. & Johnston, S.-K. (2026) — Estructura temporal Sense-Amb-Sense IA (principi P8); avaluació durant la interacció (principi P3)
 - Fisher, D. & Frey, N. — GRR (Gradual Release of Responsibility)
 - Chase, J. & Galvin, T. (2026) — Disseny = Avaluació
 - Griffin, P., Francis, M. & Robertson, P. (2017) — Marc operatiu de 5 passos per alinear objectius i avaluació

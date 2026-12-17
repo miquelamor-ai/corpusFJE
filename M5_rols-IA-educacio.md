@@ -127,7 +127,7 @@ Els rols s'organitzen en **tres famílies** segons el rang de delegació MIHIA o
 | Argumentar i defensar | Contrincant | Procesual |
 | Adaptar a necessitats | Traductor / Adaptador | Productiu |
 
-**Pas 4 — Seqüenciar rols.** Es poden combinar rols dins una mateixa activitat: Fase 1 (Generador → material) → Fase 2 (Mentor Socràtic → anàlisi) → Fase 3 (Crític → refinament).
+**Pas 4 — Seqüenciar rols.** Es poden combinar rols dins la fase amb IA (Fase 2) d'una mateixa activitat: Generador de Casos → material per analitzar; Mentor Socràtic → anàlisi; Crític → refinament de la producció de l'alumne. Les fases 1 i 3 es fan sense IA: a la Fase 1 l'alumne genera la seva proposta i a la Fase 3 sintetitza (estructura temporal de Vendrell i Johnston, 2026; vegeu `M5_arquitectura-proposit-rol-nivell`).
 
 **Per etapa educativa:**
 

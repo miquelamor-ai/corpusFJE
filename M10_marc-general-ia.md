@@ -944,7 +944,7 @@ Els sis graus de delegació (N0–N5) definits al marc s'apliquen també a la ge
 
 **UNESCO. (2025).** *Marco de competencias para estudiantes en materia de IA* \[AI competency framework for students, trad. L. Pavón\]. UNESCO. https://doi.org/10.54675/EKCU4552
 
-**Vendrell, M., i Johnston, S.-K. (2026).** Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education. *Computers and Education: Artificial Intelligence, 10*, 100572. https://doi.org/10.1016/j.caeai.2026.100572 https://doi.org/10.1016/j.caeai.2026.100572
+**Vendrell, M., i Johnston, S.-K. (2026).** Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education. *Computers and Education: Artificial Intelligence, 10*, 100572. https://doi.org/10.1016/j.caeai.2026.100572
 
 **Wiggins, G., i McTighe, J. (2005).** *Understanding by Design* (2a ed.). Association for Supervision and Curriculum Development.
 
@@ -997,7 +997,7 @@ Els sis graus de delegació (N0–N5) definits al marc s'apliquen també a la ge
 - Casner, S. M., et al. (2014). The retention of manual flying skills in the automated cockpit. *Human Factors, 56*(8), 1506–1516.
 - Budzyń, K., et al. (2025). Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy. *The Lancet Gastroenterology & Hepatology, 10*(10), 896–903.
 - Sweller, J. (2011). Cognitive load theory. A J. P. Mestre i B. H. Ross (Eds.), *The psychology of learning and motivation* (Vol. 55, pp. 37–76). Academic Press.
-- Vendrell, M., i Johnston, S.-K. (2026). Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education. *Computers and Education: Artificial Intelligence*.
+- Vendrell, M., i Johnston, S.-K. (2026). Scaffolding critical thinking with generative AI: Design principles for integrating large language models in higher education. *Computers and Education: Artificial Intelligence, 10*, 100572. https://doi.org/10.1016/j.caeai.2026.100572
 - UNESCO (2023). *Guidance for generative AI in education and research.* UNESCO Publishing.
 - Govern d'Espanya (2024). *Estrategia de Inteligencia Artificial 2024.* Ministeri per a la Transformació Digital i de la Funció Pública.
 - Arturo Sosa (2017, 2019). *Discursos sobre tecnologia digital i transformació cultural.* Companyia de Jesús.
